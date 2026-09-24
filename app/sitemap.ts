@@ -1,47 +1,26 @@
 import type { MetadataRoute } from "next"
-import portfolioData from "@/data/portfolio.json"
-
-const BASE_URL = "https://moitinho.dev"
+import { getPortfolioData } from "@/lib/portfolio-data"
+import { SITE_URL } from "@/lib/site"
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const projects = portfolioData.projects.map((project) => ({
-    url: `${BASE_URL}/work/${project.id}`,
-    lastModified: new Date(),
-    changeFrequency: "monthly" as const,
-    priority: 0.7,
-  }))
+  const { projects } = getPortfolioData()
+  const now = new Date()
+
+  const pages: MetadataRoute.Sitemap = [
+    { url: SITE_URL, lastModified: now, changeFrequency: "weekly", priority: 1 },
+    { url: `${SITE_URL}/work`, lastModified: now, changeFrequency: "weekly", priority: 0.9 },
+    { url: `${SITE_URL}/about`, lastModified: now, changeFrequency: "monthly", priority: 0.8 },
+    { url: `${SITE_URL}/contact`, lastModified: now, changeFrequency: "monthly", priority: 0.6 },
+    { url: `${SITE_URL}/bio`, lastModified: now, changeFrequency: "yearly", priority: 0.5 },
+  ]
 
   return [
-    {
-      url: BASE_URL,
-      lastModified: new Date(),
-      changeFrequency: "weekly",
-      priority: 1,
-    },
-    {
-      url: `${BASE_URL}/work`,
-      lastModified: new Date(),
-      changeFrequency: "weekly",
-      priority: 0.9,
-    },
-    {
-      url: `${BASE_URL}/info`,
-      lastModified: new Date(),
-      changeFrequency: "monthly",
-      priority: 0.8,
-    },
-    {
-      url: `${BASE_URL}/bio`,
-      lastModified: new Date(),
-      changeFrequency: "monthly",
-      priority: 0.6,
-    },
-    {
-      url: `${BASE_URL}/contact`,
-      lastModified: new Date(),
-      changeFrequency: "monthly",
-      priority: 0.7,
-    },
-    ...projects,
+    ...pages,
+    ...projects.map((p) => ({
+      url: `${SITE_URL}/work/${p.id}`,
+      lastModified: now,
+      changeFrequency: "monthly" as const,
+      priority: p.featured ? 0.8 : 0.6,
+    })),
   ]
 }

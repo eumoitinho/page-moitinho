@@ -16,7 +16,10 @@ export function LanguageProvider({ children }: { children: ReactNode }) {
   const [locale, setLocaleState] = useState<Locale>("en")
 
   useEffect(() => {
-    const saved = localStorage.getItem("locale") as Locale
+    let saved: Locale | null = null
+    try {
+      saved = localStorage.getItem("locale") as Locale | null
+    } catch {}
     if (saved && (saved === "en" || saved === "pt")) {
       setLocaleState(saved)
     } else {
@@ -26,9 +29,15 @@ export function LanguageProvider({ children }: { children: ReactNode }) {
     }
   }, [])
 
+  useEffect(() => {
+    document.documentElement.lang = locale === "pt" ? "pt-BR" : "en"
+  }, [locale])
+
   const setLocale = (newLocale: Locale) => {
     setLocaleState(newLocale)
-    localStorage.setItem("locale", newLocale)
+    try {
+      localStorage.setItem("locale", newLocale)
+    } catch {}
   }
 
   const t = (key: TranslationKeys) => getTranslation(locale, key)

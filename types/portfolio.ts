@@ -45,6 +45,25 @@ export interface Project {
   skills: string[]
   highlight?: LocalizedText
   gifImage?: string
+  /** Year or range shown in project metadata. Only set when sourced. */
+  year?: string
+  /** What I did on the project, e.g. "Sole engineer" or "Design". */
+  role?: LocalizedText
+  /** Short list of disciplines, e.g. ["Product", "Frontend", "Backend"]. */
+  areas?: string[]
+  /** Extra screenshots shown in the case study. */
+  gallery?: string[]
+  caseStudy?: CaseStudy
+}
+
+export interface CaseStudy {
+  context?: LocalizedText
+  problem?: LocalizedText
+  owned?: LocalizedText
+  engineering?: LocalizedText
+  outcome?: LocalizedText
+  /** Architecture diagram, top to bottom. Each tier holds one or more nodes. */
+  architecture?: { label: string; detail?: string }[][]
 }
 
 export interface Article {

@@ -1,11 +1,11 @@
 import { ImageResponse } from "next/og"
 
-export const runtime = "edge"
-export const alt = "João Vitor Moitinho — Tech Lead & Full-stack Developer"
+export const alt = "João Moitinho — Design Engineer & Creative Full-stack Developer"
 export const size = { width: 1200, height: 630 }
 export const contentType = "image/png"
 
 export default async function Image() {
+  const line = { fontSize: 120, fontWeight: 700, lineHeight: 0.86, letterSpacing: "-0.05em" } as const
   return new ImageResponse(
     (
       <div
@@ -14,74 +14,30 @@ export default async function Image() {
           height: "100%",
           display: "flex",
           flexDirection: "column",
-          justifyContent: "center",
-          padding: "80px",
-          backgroundColor: "#0f0f0f",
-          color: "#fafafa",
+          justifyContent: "space-between",
+          padding: "56px 64px",
+          backgroundColor: "#f2efe9",
+          color: "#0e0d0b",
           fontFamily: "sans-serif",
         }}
       >
-        <div
-          style={{
-            display: "flex",
-            flexDirection: "column",
-            gap: "16px",
-          }}
-        >
-          <div
-            style={{
-              fontSize: 24,
-              color: "#0130B4",
-              letterSpacing: "0.15em",
-              textTransform: "uppercase",
-            }}
-          >
-            Portfolio
-          </div>
-          <div
-            style={{
-              fontSize: 72,
-              fontWeight: 700,
-              lineHeight: 1.1,
-              letterSpacing: "-0.03em",
-            }}
-          >
-            João Vitor
-          </div>
-          <div
-            style={{
-              fontSize: 72,
-              fontWeight: 700,
-              lineHeight: 1.1,
-              letterSpacing: "-0.03em",
-              color: "#a3a3a3",
-            }}
-          >
-            Moitinho
-          </div>
-          <div
-            style={{
-              fontSize: 28,
-              color: "#737373",
-              marginTop: "16px",
-            }}
-          >
-            Tech Lead & Full-stack Developer — Curitiba, Brazil
-          </div>
+        <div style={{ display: "flex", justifyContent: "space-between", fontSize: 20, letterSpacing: "0.06em", textTransform: "uppercase", color: "#57534b", borderBottom: "1px solid #d6d0c4", paddingBottom: 16 }}>
+          <span>João Moitinho</span>
+          <span>Design Engineer / Creative Full-stack Developer</span>
         </div>
-        <div
-          style={{
-            position: "absolute",
-            bottom: 80,
-            right: 80,
-            fontSize: 20,
-            color: "#525252",
-          }}
-        >
-          moitinho.dev
+        <div style={{ display: "flex", flexDirection: "column", textTransform: "uppercase" }}>
+          <div style={{ ...line, display: "flex" }}>I design</div>
+          <div style={{ ...line, display: "flex", paddingLeft: 180 }}>
+            <span style={{ color: "#0130b4" }}>&amp;</span>&nbsp;ship
+          </div>
+          <div style={{ ...line, display: "flex" }}>digital products.</div>
+        </div>
+        <div style={{ display: "flex", justifyContent: "space-between", fontSize: 20, letterSpacing: "0.06em", textTransform: "uppercase", color: "#57534b" }}>
+          <span>Product · Interfaces · AI · Interactive</span>
+          <span>moitinho.dev</span>
         </div>
       </div>
     ),
-    { ...size }
+    { ...size },
   )
 }

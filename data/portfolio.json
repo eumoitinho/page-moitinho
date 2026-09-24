@@ -323,6 +323,99 @@
   ],
   "projects": [
     {
+      "id": "relator-digital",
+      "title": {
+        "en": "Relator Digital",
+        "pt": "Relator Digital"
+      },
+      "image": "/screenshots/34_relator_digital.png",
+      "url": "",
+      "category": "PRODUCT",
+      "type": "Multi-tenant SaaS",
+      "featured": true,
+      "description": {
+        "en": "Relator Digital connects Meta Ads, Google Ads, and GA4 accounts, syncs campaign data through Fivetran into a dedicated PostgreSQL warehouse, and presents performance dashboards to agency clients. Multi-tenant with dual modes: agency (multiple workspaces per client) and company (single workspace).",
+        "pt": "O Relator Digital conecta contas de Meta Ads, Google Ads e GA4, sincroniza os dados de campanha via Fivetran em um warehouse PostgreSQL dedicado e apresenta dashboards de performance para clientes de agências. Multi-tenant com dois modos: agência (vários workspaces por cliente) e empresa (workspace único)."
+      },
+      "highlight": {
+        "en": "All your paid media data in one place — a multi-tenant SaaS for marketing agencies",
+        "pt": "Todos os dados de mídia paga num lugar só — SaaS multi-tenant para agências de marketing"
+      },
+      "skills": [
+        "Bun",
+        "Elysia",
+        "Next.js",
+        "Drizzle",
+        "PostgreSQL",
+        "Clerk",
+        "Cube.dev",
+        "Fivetran",
+        "Stripe"
+      ],
+      "role": {
+        "en": "Product, design & engineering",
+        "pt": "Produto, design & engenharia"
+      },
+      "areas": [
+        "Product",
+        "Interface",
+        "Frontend",
+        "Backend",
+        "Data"
+      ],
+      "caseStudy": {
+        "context": {
+          "en": "Agencies managing paid media juggle Meta Ads, Google Ads and GA4 in separate tools. Relator Digital consolidates those sources into one performance view for agencies and their clients.",
+          "pt": "Agências que gerenciam mídia paga alternam entre Meta Ads, Google Ads e GA4 em ferramentas separadas. O Relator Digital consolida essas fontes numa única visão de performance para agências e seus clientes."
+        },
+        "engineering": {
+          "en": "Multi-tenant by design, with two modes: agency (multiple workspaces per client) and company (single workspace). Campaign data is synced through Fivetran into a dedicated PostgreSQL warehouse and exposed through a typed Bun + Elysia API to the Next.js dashboards.",
+          "pt": "Multi-tenant desde a base, com dois modos: agência (vários workspaces por cliente) e empresa (workspace único). Os dados de campanha são sincronizados via Fivetran em um warehouse PostgreSQL dedicado e expostos por uma API tipada em Bun + Elysia para os dashboards em Next.js."
+        },
+        "architecture": [
+          [
+            {
+              "label": "Meta Ads"
+            },
+            {
+              "label": "Google Ads"
+            },
+            {
+              "label": "GA4"
+            }
+          ],
+          [
+            {
+              "label": "Fivetran",
+              "detail": "ELT sync"
+            }
+          ],
+          [
+            {
+              "label": "PostgreSQL",
+              "detail": "warehouse · Drizzle"
+            },
+            {
+              "label": "Cube.dev",
+              "detail": "semantic layer"
+            }
+          ],
+          [
+            {
+              "label": "Elysia API",
+              "detail": "Bun"
+            }
+          ],
+          [
+            {
+              "label": "Next.js dashboards",
+              "detail": "Clerk orgs · Stripe"
+            }
+          ]
+        ]
+      }
+    },
+    {
       "id": "26",
       "title": {
         "en": "Pesados Web",
@@ -350,7 +443,69 @@
         "Asaas",
         "Sanity CMS",
         "Azure"
-      ]
+      ],
+      "year": "2025",
+      "role": {
+        "en": "Lead developer — sole engineer",
+        "pt": "Desenvolvedor líder — único engenheiro"
+      },
+      "areas": [
+        "Product",
+        "Frontend",
+        "Backend",
+        "Infrastructure"
+      ],
+      "caseStudy": {
+        "context": {
+          "en": "Brazil's largest heavy-vehicles classifieds platform, online since 2021 and co-founded with Wanderlei Silva.",
+          "pt": "O maior classificados de veículos pesados do Brasil, no ar desde 2021 e co-fundado com Wanderlei Silva."
+        },
+        "problem": {
+          "en": "The platform ran on a WordPress setup hosted on Hostinger, which limited search, payments, seller tooling and long-term maintainability.",
+          "pt": "A plataforma rodava em WordPress hospedado na Hostinger, o que limitava busca, pagamentos, ferramentas para vendedores e a manutenção no longo prazo."
+        },
+        "owned": {
+          "en": "The complete technical rebuild as the sole engineer: architecture, planning, development, testing and deployment — including database modeling, checkout, seller dashboard, admin panel and automation scripts for listing workflows.",
+          "pt": "A reconstrução técnica completa como único engenheiro: arquitetura, planejamento, desenvolvimento, testes e deploy — incluindo modelagem de banco, checkout, dashboard do vendedor, painel admin e scripts de automação para o fluxo de anúncios."
+        },
+        "engineering": {
+          "en": "Next.js 14 App Router with SSR/ISR for SEO, PostgreSQL with Drizzle ORM, Sanity CMS for content, Asaas checkout (PIX, boleto and card), geolocation search and protected seller contacts. Infrastructure built from scratch with CI/CD pipelines and Azure Container Registry.",
+          "pt": "Next.js 14 App Router com SSR/ISR para SEO, PostgreSQL com Drizzle ORM, Sanity CMS para conteúdo, checkout Asaas (PIX, boleto e cartão), busca por geolocalização e contato protegido do vendedor. Infraestrutura construída do zero com pipelines de CI/CD e Azure Container Registry."
+        },
+        "architecture": [
+          [
+            {
+              "label": "Browser"
+            }
+          ],
+          [
+            {
+              "label": "Next.js 14",
+              "detail": "App Router · SSR/ISR"
+            }
+          ],
+          [
+            {
+              "label": "PostgreSQL",
+              "detail": "Drizzle ORM"
+            },
+            {
+              "label": "Sanity CMS",
+              "detail": "content"
+            },
+            {
+              "label": "Asaas",
+              "detail": "PIX · boleto · card"
+            }
+          ],
+          [
+            {
+              "label": "Azure",
+              "detail": "ACR · CI/CD"
+            }
+          ]
+        ]
+      }
     },
     {
       "id": "tractian-industries",
@@ -378,7 +533,72 @@
         "SEO",
         "Landing Pages",
         "Content Architecture"
-      ]
+      ],
+      "year": "2026",
+      "role": {
+        "en": "Sr. Full Stack Engineer, Growth",
+        "pt": "Engenheiro Full Stack Sênior, Growth"
+      },
+      "areas": [
+        "Frontend",
+        "SEO",
+        "i18n",
+        "CRO"
+      ],
+      "gallery": [
+        "/screenshots/Screenshot 2026-05-07 at 16.15.18.png",
+        "/screenshots/Screenshot 2026-05-07 at 16.16.06.png"
+      ],
+      "caseStudy": {
+        "context": {
+          "en": "On TRACTIAN's Growth team I owned core public web properties — tractian.com, Academy, Events and Careers — serving global B2B traffic.",
+          "pt": "No time de Growth da TRACTIAN fui responsável pelas principais propriedades web públicas — tractian.com, Academy, Events e Careers — com tráfego B2B global."
+        },
+        "owned": {
+          "en": "Industry category pages for energy/agriculture, automotive, mining, pulp & paper and chemical, delivered in pt-BR, en-US and es-MX with a consistent SEO structure and conversion-oriented content flow.",
+          "pt": "Páginas de categoria por indústria para usinas/agro, automotivo, mineração, papel e celulose e química, entregues em pt-BR, en-US e es-MX com estrutura de SEO consistente e fluxo de conteúdo orientado à conversão."
+        },
+        "engineering": {
+          "en": "A/B tests and CRO experiments with PostHog, a lead-to-deal analytics pipeline across PostHog, HubSpot and GA4, and multi-source content delivery across Ghost, Strapi, Builder.io and Airtable.",
+          "pt": "Testes A/B e experimentos de CRO com PostHog, pipeline de analytics lead-to-deal entre PostHog, HubSpot e GA4 e entrega de conteúdo multi-fonte via Ghost, Strapi, Builder.io e Airtable."
+        },
+        "outcome": {
+          "en": "+15% conversion rate on inbound leads from industry pages after a full revamp of all PT pages.",
+          "pt": "+15% na taxa de conversão de leads inbound das páginas de indústria após o revamp completo de todas as páginas em PT."
+        },
+        "architecture": [
+          [
+            {
+              "label": "pt-BR"
+            },
+            {
+              "label": "en-US"
+            },
+            {
+              "label": "es-MX"
+            }
+          ],
+          [
+            {
+              "label": "Next.js",
+              "detail": "industry templates"
+            }
+          ],
+          [
+            {
+              "label": "PostHog",
+              "detail": "A/B · CRO"
+            },
+            {
+              "label": "HubSpot",
+              "detail": "lead-to-deal"
+            },
+            {
+              "label": "GA4"
+            }
+          ]
+        ]
+      }
     },
     {
       "id": "clinimais",
@@ -407,6 +627,272 @@
         "Azure AD B2C",
         "NextAuth v5",
         "Pagar.me"
+      ],
+      "role": {
+        "en": "Tech lead",
+        "pt": "Tech lead"
+      },
+      "areas": [
+        "Product",
+        "Frontend",
+        "Backend",
+        "Compliance"
+      ],
+      "caseStudy": {
+        "context": {
+          "en": "An enterprise telemedicine ecosystem connecting patients and healthcare professionals, built security-first and architected around CFM Resolution 2.314/2022 and LGPD.",
+          "pt": "Um ecossistema de telemedicina corporativo que conecta pacientes e profissionais de saúde, construído com segurança em primeiro lugar e arquitetado em torno da Resolução CFM 2.314/2022 e da LGPD."
+        },
+        "owned": {
+          "en": "Patients get streamlined access to specialist care, providers get one workstation for patient flow, calendars and records, and administrators get reporting and full platform governance.",
+          "pt": "Pacientes têm acesso simplificado a especialistas, profissionais têm uma estação única para fluxo de pacientes, agenda e prontuários, e administradores têm relatórios e governança completa da plataforma."
+        },
+        "engineering": {
+          "en": "Encrypted HD teleconsultations with Twilio Video, real-time chat and notifications over Azure SignalR, identity with Azure AD B2C and NextAuth v5, a scheduling engine with dynamic availability, Pagar.me billing (PIX, card, boleto) and records in encrypted Azure Blob Storage.",
+          "pt": "Teleconsultas HD criptografadas com Twilio Video, chat e notificações em tempo real via Azure SignalR, identidade com Azure AD B2C e NextAuth v5, motor de agendamento com disponibilidade dinâmica, cobrança Pagar.me (PIX, cartão, boleto) e prontuários no Azure Blob Storage criptografado."
+        },
+        "architecture": [
+          [
+            {
+              "label": "Patient"
+            },
+            {
+              "label": "Provider"
+            },
+            {
+              "label": "Admin"
+            }
+          ],
+          [
+            {
+              "label": "Next.js",
+              "detail": "NextAuth v5"
+            }
+          ],
+          [
+            {
+              "label": "Azure AD B2C",
+              "detail": "identity"
+            },
+            {
+              "label": "Twilio Video",
+              "detail": "teleconsultation"
+            },
+            {
+              "label": "Azure SignalR",
+              "detail": "real-time"
+            }
+          ],
+          [
+            {
+              "label": "Pagar.me",
+              "detail": "PIX · card · boleto"
+            },
+            {
+              "label": "Azure Blob",
+              "detail": "encrypted records"
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "id": "33",
+      "title": {
+        "en": "NineTwo Insights",
+        "pt": "NineTwo Insights"
+      },
+      "image": "/screenshots/28_frontend_1.png",
+      "gifImage": "/screenshots/ninetwo_scroll.gif",
+      "url": "https://insights.ninetwo.com.br",
+      "category": "WEB DEVELOPMENT",
+      "type": "Multi-tenant SaaS",
+      "featured": true,
+      "highlight": {
+        "en": "Multi-tenant analytics platform — Google Ads, Meta Ads & GA4 in one place",
+        "pt": "Plataforma analytics multi-tenant — Google Ads, Meta Ads & GA4 em um só lugar"
+      },
+      "description": {
+        "en": "Multi-tenant marketing analytics platform built from scratch. Each agency creates client workspaces with isolated dashboards. Integrates Google Ads, Meta Ads, and GA4 data sources with real-time sync. Custom proprietary user tracking SDK published to npm. Role-based access control, data source management, and campaign performance analysis across channels.",
+        "pt": "Plataforma de analytics de marketing multi-tenant construída do zero. Cada agência cria workspaces de clientes com dashboards isolados. Integra fontes de dados Google Ads, Meta Ads e GA4 com sincronização em tempo real. SDK proprietário de rastreamento publicado no npm. Controle de acesso por papel, gestão de fontes de dados e análise de performance de campanhas cross-channel."
+      },
+      "skills": [
+        "Next.js",
+        "TypeScript",
+        "Prisma",
+        "Azure",
+        "Google Ads API",
+        "Meta API",
+        "GA4"
+      ],
+      "year": "2025",
+      "role": {
+        "en": "Tech lead",
+        "pt": "Tech lead"
+      },
+      "areas": [
+        "Product",
+        "Frontend",
+        "Backend",
+        "Data"
+      ],
+      "gallery": [
+        "/screenshots/28_frontend_2.png",
+        "/screenshots/28_frontend_3.png",
+        "/screenshots/28_frontend_4.png",
+        "/screenshots/28_frontend_5.png",
+        "/screenshots/28_frontend_6.png"
+      ],
+      "caseStudy": {
+        "context": {
+          "en": "An in-house martech product for a performance agency: each agency creates client workspaces with isolated dashboards.",
+          "pt": "Um produto martech interno para uma agência de performance: cada agência cria workspaces de clientes com dashboards isolados."
+        },
+        "engineering": {
+          "en": "Google Ads, Meta Ads and GA4 integrations with real-time sync, role-based access control, data source management and cross-channel campaign analysis — plus a proprietary user-tracking SDK published to npm.",
+          "pt": "Integrações com Google Ads, Meta Ads e GA4 com sincronização em tempo real, controle de acesso por papéis, gestão de fontes de dados e análise de campanhas entre canais — além de um SDK proprietário de rastreamento de usuários publicado no npm."
+        },
+        "architecture": [
+          [
+            {
+              "label": "Google Ads API"
+            },
+            {
+              "label": "Meta API"
+            },
+            {
+              "label": "GA4"
+            }
+          ],
+          [
+            {
+              "label": "Sync workers",
+              "detail": "real-time"
+            }
+          ],
+          [
+            {
+              "label": "Prisma",
+              "detail": "Azure"
+            }
+          ],
+          [
+            {
+              "label": "Next.js",
+              "detail": "workspaces · RBAC"
+            },
+            {
+              "label": "Tracking SDK",
+              "detail": "npm"
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "id": "29",
+      "title": {
+        "en": "Live Academia",
+        "pt": "Live Academia"
+      },
+      "image": "/screenshots/24_liveacademia.png",
+      "gifImage": "/screenshots/live_scroll.gif",
+      "url": "https://liveacademia.m2z.com.br",
+      "category": "WEB DEVELOPMENT",
+      "type": "Fitness / Headless CMS",
+      "featured": true,
+      "highlight": {
+        "en": "Gym chain platform with Sanity CMS — per-unit plan filtering and integrated checkout",
+        "pt": "Plataforma de rede de academias com Sanity CMS — filtro de planos por unidade e checkout integrado"
+      },
+      "description": {
+        "en": "The largest gym chain in Manaus. Built with Sanity CMS integration to filter and manage gym plans per unit — data comes from their internal system, is editable in Sanity, and displays with live preview. Features integrated checkout directly on the site. Content editors manage plans, pricing and unit-specific offerings without touching code.",
+        "pt": "A maior rede de academias de Manaus. Construído com integração Sanity CMS para filtrar e gerenciar planos por unidade — dados vêm do sistema interno, são editáveis no Sanity e exibidos com preview ao vivo. Checkout integrado diretamente no site. Editores de conteúdo gerenciam planos, preços e ofertas por unidade sem tocar no código."
+      },
+      "skills": [
+        "Next.js",
+        "Sanity CMS",
+        "TypeScript",
+        "Checkout",
+        "Headless"
+      ],
+      "areas": [
+        "Frontend",
+        "CMS",
+        "Checkout"
+      ],
+      "caseStudy": {
+        "context": {
+          "en": "Live Academia is the largest gym network in Manaus, with multiple locations across the city.",
+          "pt": "A Live Academia é a maior rede de academias de Manaus, com várias unidades espalhadas pela cidade."
+        },
+        "problem": {
+          "en": "Each location has its own plans, prices and promotions, and the marketing team needed to update everything without relying on developers.",
+          "pt": "Cada unidade tem seus próprios planos, preços e promoções, e o time de marketing precisava atualizar tudo sem depender de desenvolvedores."
+        },
+        "engineering": {
+          "en": "Plan data comes from the network's internal system, is editable in Sanity and rendered on the site with live preview — when an editor changes a price, they see it instantly before publishing. Checkout is integrated directly on the site.",
+          "pt": "Os dados dos planos vêm do sistema interno da rede, são editáveis no Sanity e renderizados no site com live preview — quando um editor muda um preço, vê a alteração na hora antes de publicar. O checkout é integrado direto no site."
+        },
+        "architecture": [
+          [
+            {
+              "label": "Internal gym system"
+            }
+          ],
+          [
+            {
+              "label": "Sanity CMS",
+              "detail": "editable · live preview"
+            }
+          ],
+          [
+            {
+              "label": "Next.js",
+              "detail": "per-unit plans"
+            },
+            {
+              "label": "Checkout"
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "id": "34",
+      "title": {
+        "en": "Silver Panda",
+        "pt": "Silver Panda"
+      },
+      "image": "/screenshots/29_silverpanda.png",
+      "gifImage": "/screenshots/silverpanda_scroll.gif",
+      "url": "https://silverpanda.moitinho.dev",
+      "category": "WEB DEVELOPMENT",
+      "type": "Music / Digital Presskit",
+      "featured": true,
+      "highlight": {
+        "en": "Digital presskit for DJ duo Silver Panda — 3M+ monthly Spotify listeners",
+        "pt": "Presskit digital para a dupla Silver Panda — 3M+ ouvintes mensais no Spotify"
+      },
+      "description": {
+        "en": "Presskit digital for the Brazilian and Israeli DJ duo, Leonardo and Shalomi Berg: Silver Panda. 3 million monthly listeners on Spotify.",
+        "pt": "Presskit digital para a dupla de DJ's Brasileiro e Israelense, Leonardo e Shalomi Berg: Silver Panda. 3 Milhões de ouvintes mensais no Spotify."
+      },
+      "skills": [
+        "Next.js",
+        "Strapi CMS",
+        "Spotify API",
+        "Music"
+      ],
+      "areas": [
+        "Interface",
+        "Frontend",
+        "CMS"
+      ],
+      "gallery": [
+        "/screenshots/silverpanda_frames/frame_003.png",
+        "/screenshots/silverpanda_frames/frame_007.png",
+        "/screenshots/silverpanda_frames/frame_011.png"
       ]
     },
     {
@@ -438,64 +924,6 @@
       ]
     },
     {
-      "id": "29",
-      "title": {
-        "en": "Live Academia",
-        "pt": "Live Academia"
-      },
-      "image": "/screenshots/24_liveacademia.png",
-      "gifImage": "/screenshots/live_scroll.gif",
-      "url": "https://liveacademia.m2z.com.br",
-      "category": "WEB DEVELOPMENT",
-      "type": "Fitness / Headless CMS",
-      "featured": false,
-      "highlight": {
-        "en": "Gym chain platform with Sanity CMS — per-unit plan filtering and integrated checkout",
-        "pt": "Plataforma de rede de academias com Sanity CMS — filtro de planos por unidade e checkout integrado"
-      },
-      "description": {
-        "en": "The largest gym chain in Manaus. Built with Sanity CMS integration to filter and manage gym plans per unit — data comes from their internal system, is editable in Sanity, and displays with live preview. Features integrated checkout directly on the site. Content editors manage plans, pricing and unit-specific offerings without touching code.",
-        "pt": "A maior rede de academias de Manaus. Construído com integração Sanity CMS para filtrar e gerenciar planos por unidade — dados vêm do sistema interno, são editáveis no Sanity e exibidos com preview ao vivo. Checkout integrado diretamente no site. Editores de conteúdo gerenciam planos, preços e ofertas por unidade sem tocar no código."
-      },
-      "skills": [
-        "Next.js",
-        "Sanity CMS",
-        "TypeScript",
-        "Checkout",
-        "Headless"
-      ]
-    },
-    {
-      "id": "33",
-      "title": {
-        "en": "NineTwo Insights",
-        "pt": "NineTwo Insights"
-      },
-      "image": "/screenshots/28_frontend_1.png",
-      "gifImage": "/screenshots/ninetwo_scroll.gif",
-      "url": "https://insights.ninetwo.com.br",
-      "category": "WEB DEVELOPMENT",
-      "type": "Multi-tenant SaaS",
-      "featured": true,
-      "highlight": {
-        "en": "Multi-tenant analytics platform — Google Ads, Meta Ads & GA4 in one place",
-        "pt": "Plataforma analytics multi-tenant — Google Ads, Meta Ads & GA4 em um só lugar"
-      },
-      "description": {
-        "en": "Multi-tenant marketing analytics platform built from scratch. Each agency creates client workspaces with isolated dashboards. Integrates Google Ads, Meta Ads, and GA4 data sources with real-time sync. Custom proprietary user tracking SDK published to npm. Role-based access control, data source management, and campaign performance analysis across channels.",
-        "pt": "Plataforma de analytics de marketing multi-tenant construída do zero. Cada agência cria workspaces de clientes com dashboards isolados. Integra fontes de dados Google Ads, Meta Ads e GA4 com sincronização em tempo real. SDK proprietário de rastreamento publicado no npm. Controle de acesso por papel, gestão de fontes de dados e análise de performance de campanhas cross-channel."
-      },
-      "skills": [
-        "Next.js",
-        "TypeScript",
-        "Prisma",
-        "Azure",
-        "Google Ads API",
-        "Meta API",
-        "GA4"
-      ]
-    },
-    {
       "id": "20",
       "title": {
         "en": "Roberto Navarro | Transforme sua Mentalidade",
@@ -506,7 +934,7 @@
       "url": "https://robertonavarrooficial.com.br",
       "category": "WEB DEVELOPMENT",
       "type": "Financial Coaching / Education",
-      "featured": true,
+      "featured": false,
       "description": {
         "en": "Institutional platform for Roberto Navarro's Financial Coaching Institute (ICF), built with Payload CMS for full content autonomy. Integrated e-commerce for books, online courses and mentoring programs with secure checkout. Over 300,000 lives transformed through exclusive mindset methods.",
         "pt": "Plataforma institucional do Instituto de Coaching Financeiro (ICF) de Roberto Navarro, construída com Payload CMS para autonomia total de conteúdo. E-commerce integrado para livros, cursos online e programas de mentoria com checkout seguro. Mais de 300.000 vidas transformadas através de métodos exclusivos de mentalidade."
@@ -567,7 +995,12 @@
         "Photography",
         "Graphic Design",
         "Branding"
-      ]
+      ],
+      "year": "2024",
+      "role": {
+        "en": "Design",
+        "pt": "Design"
+      }
     },
     {
       "id": "2",
@@ -592,7 +1025,12 @@
         "Advertising",
         "Product Design",
         "Graphic Design"
-      ]
+      ],
+      "year": "2024",
+      "role": {
+        "en": "Design",
+        "pt": "Design"
+      }
     },
     {
       "id": "3",
@@ -612,7 +1050,12 @@
       "skills": [
         "Graphic Design",
         "Poster Design"
-      ]
+      ],
+      "year": "2023",
+      "role": {
+        "en": "Design",
+        "pt": "Design"
+      }
     },
     {
       "id": "4",
@@ -633,7 +1076,8 @@
         "Web Design",
         "Photography",
         "Next.js"
-      ]
+      ],
+      "year": "2025"
     },
     {
       "id": "5",
@@ -658,7 +1102,12 @@
         "Graphic Design",
         "Illustration",
         "Advertising"
-      ]
+      ],
+      "year": "2023",
+      "role": {
+        "en": "Design",
+        "pt": "Design"
+      }
     },
     {
       "id": "6",
@@ -1119,33 +1568,6 @@
       "skills": [
         "Next.js",
         "E-commerce"
-      ]
-    },
-    {
-      "id": "34",
-      "title": {
-        "en": "Silver Panda",
-        "pt": "Silver Panda"
-      },
-      "image": "/screenshots/29_silverpanda.png",
-      "gifImage": "/screenshots/silverpanda_scroll.gif",
-      "url": "https://silverpanda.moitinho.dev",
-      "category": "WEB DEVELOPMENT",
-      "type": "Music / Digital Presskit",
-      "featured": true,
-      "highlight": {
-        "en": "Digital presskit for DJ duo Silver Panda — 3M+ monthly Spotify listeners",
-        "pt": "Presskit digital para a dupla Silver Panda — 3M+ ouvintes mensais no Spotify"
-      },
-      "description": {
-        "en": "Presskit digital for the Brazilian and Israeli DJ duo, Leonardo and Shalomi Berg: Silver Panda. 3 million monthly listeners on Spotify.",
-        "pt": "Presskit digital para a dupla de DJ's Brasileiro e Israelense, Leonardo e Shalomi Berg: Silver Panda. 3 Milhões de ouvintes mensais no Spotify."
-      },
-      "skills": [
-        "Next.js",
-        "Strapi CMS",
-        "Spotify API",
-        "Music"
       ]
     }
   ],

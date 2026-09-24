@@ -1,73 +1,55 @@
 import type React from "react"
-import type { Metadata } from "next"
-import { Inter, Playfair_Display, Space_Grotesk, Space_Mono } from "next/font/google"
+import type { Metadata, Viewport } from "next"
+import { Instrument_Sans, Geist_Mono } from "next/font/google"
 import "./globals.css"
 import { LanguageProvider } from "@/contexts/language-context"
 import { ThemeProvider } from "@/components/theme-provider"
+import { MotionProvider } from "@/components/motion/motion-provider"
+import { getPortfolioData } from "@/lib/portfolio-data"
+import { SITE_URL } from "@/lib/site"
 
-const inter = Inter({
+const instrument = Instrument_Sans({
   subsets: ["latin"],
   display: "swap",
-  variable: "--font-inter",
+  axes: ["wdth"],
+  variable: "--font-instrument",
 })
 
-const playfairDisplay = Playfair_Display({
+const geistMono = Geist_Mono({
   subsets: ["latin"],
   display: "swap",
-  variable: "--font-playfair",
-  weight: ["400", "500", "600", "700"],
+  variable: "--font-geist-mono",
+  weight: ["400", "500"],
 })
 
-const spaceGrotesk = Space_Grotesk({
-  subsets: ["latin"],
-  display: "swap",
-  variable: "--font-space-grotesk",
-})
-
-const spaceMono = Space_Mono({
-  subsets: ["latin"],
-  display: "swap",
-  variable: "--font-space-mono",
-  weight: ["400", "700"],
-})
-
-const BASE_URL = "https://moitinho.dev"
+const TITLE = "João Moitinho — Design Engineer & Creative Full-stack Developer"
+const DESCRIPTION =
+  "João Moitinho designs and ships digital products — product thinking, interface design, full-stack engineering, AI and interactive experiences, from idea to production."
 
 export const metadata: Metadata = {
-  metadataBase: new URL(BASE_URL),
+  metadataBase: new URL(SITE_URL),
   title: {
-    default: "João Vitor Moitinho — Fullstack Web Developer",
-    template: "%s | Moitinho",
+    default: TITLE,
+    template: "%s — João Moitinho",
   },
-  description:
-    "Fullstack Web Developer from Brazil. Building high-performance web applications with Next.js, React, TypeScript and Node.js.",
-  keywords: [
-    "João Vitor Moitinho",
-    "Fullstack Web Developer",
-    "TRACTIAN",
-    "React",
-    "Next.js",
-    "TypeScript",
-    "Portfolio",
-    "Web Developer Brazil",
-  ],
-  authors: [{ name: "João Vitor Moitinho", url: BASE_URL }],
-  creator: "João Vitor Moitinho",
+  description: DESCRIPTION,
+  applicationName: "João Moitinho",
+  authors: [{ name: "João Moitinho", url: SITE_URL }],
+  creator: "João Moitinho",
+  alternates: { canonical: "/" },
   openGraph: {
     type: "website",
     locale: "en_US",
     alternateLocale: "pt_BR",
-    url: BASE_URL,
-    siteName: "Moitinho — Portfolio",
-    title: "João Vitor Moitinho — Fullstack Web Developer",
-    description:
-      "Fullstack Web Developer from Brazil. Building high-performance web applications with Next.js, React, TypeScript and Node.js.",
+    url: SITE_URL,
+    siteName: "João Moitinho",
+    title: TITLE,
+    description: DESCRIPTION,
   },
   twitter: {
     card: "summary_large_image",
-    title: "João Vitor Moitinho — Fullstack Web Developer",
-    description:
-      "Fullstack Web Developer from Brazil. Building high-performance web applications.",
+    title: TITLE,
+    description: DESCRIPTION,
   },
   robots: {
     index: true,
@@ -76,60 +58,60 @@ export const metadata: Metadata = {
   },
 }
 
-export const viewport = {
+export const viewport: Viewport = {
   width: "device-width",
   initialScale: 1,
   maximumScale: 5,
+  themeColor: [
+    { media: "(prefers-color-scheme: light)", color: "#f2efe9" },
+    { media: "(prefers-color-scheme: dark)", color: "#0f0e0c" },
+  ],
 }
 
-export default function RootLayout({
-  children,
-}: Readonly<{
-  children: React.ReactNode
-}>) {
+export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
+  const { personalInfo, socials } = getPortfolioData()
+
+  const jsonLd = {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    name: "João Moitinho",
+    alternateName: `${personalInfo.name} ${personalInfo.lastName}`,
+    url: SITE_URL,
+    image: `${SITE_URL}${personalInfo.photoUrl ?? "/profile-photo.jpg"}`,
+    jobTitle: "Design Engineer",
+    worksFor: { "@type": "Organization", name: personalInfo.currentCompany },
+    address: {
+      "@type": "PostalAddress",
+      addressLocality: "Curitiba",
+      addressRegion: "Paraná",
+      addressCountry: "BR",
+    },
+    alumniOf: { "@type": "CollegeOrUniversity", name: "Universidade Federal da Grande Dourados" },
+    sameAs: socials.map((s) => s.url),
+    knowsAbout: [
+      "Product engineering",
+      "Interface design",
+      "Design systems",
+      "Next.js",
+      "TypeScript",
+      "AI / LLM products",
+      "Growth engineering",
+      "Graphic design",
+    ],
+  }
+
   return (
-    <html lang="en" className={`${inter.variable} ${playfairDisplay.variable} ${spaceGrotesk.variable} ${spaceMono.variable}`} suppressHydrationWarning>
+    <html
+      lang="en"
+      className={`${instrument.variable} ${geistMono.variable}`}
+      suppressHydrationWarning
+    >
       <body className="font-sans antialiased">
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{
-            __html: JSON.stringify({
-              "@context": "https://schema.org",
-              "@type": "Person",
-              name: "João Vitor Moitinho",
-              url: BASE_URL,
-              image: `${BASE_URL}/profile-photo.jpg`,
-              jobTitle: "Mid Fullstack Web Developer",
-              worksFor: {
-                "@type": "Organization",
-                name: "TRACTIAN",
-              },
-              address: {
-                "@type": "PostalAddress",
-                addressLocality: "Curitiba",
-                addressRegion: "Paraná",
-                addressCountry: "BR",
-              },
-              sameAs: [
-                "https://github.com/eumoitinho",
-                "https://linkedin.com/in/joaovitormoitinho",
-                "https://behance.net/eumoitinho",
-              ],
-              knowsAbout: [
-                "React", "Next.js", "TypeScript", "Node.js",
-                "Vue.js", "Java", "Azure", "Docker",
-                "PostgreSQL", "Tailwind CSS",
-              ],
-            }),
-          }}
-        />
-        <ThemeProvider
-          attribute="class"
-          defaultTheme="system"
-          enableSystem
-          disableTransitionOnChange
-        >
-          <LanguageProvider>{children}</LanguageProvider>
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
+        <ThemeProvider attribute="class" defaultTheme="system" enableSystem disableTransitionOnChange>
+          <LanguageProvider>
+            <MotionProvider>{children}</MotionProvider>
+          </LanguageProvider>
         </ThemeProvider>
       </body>
     </html>
