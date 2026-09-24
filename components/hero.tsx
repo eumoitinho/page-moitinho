@@ -35,8 +35,8 @@ export function Hero({ personalInfo }: HeroProps) {
              </p>
              <p className="text-lg md:text-xl text-muted-foreground leading-relaxed max-w-2xl hidden md:block">
                {locale === 'en' 
-                 ? "Specializing in building exceptional digital experiences. Currently focused on accessible, human-centered products at Ninetwo Performance."
-                 : "Especializado em construir experiências digitais excepcionais. Atualmente focado em produtos acessíveis e centrados no ser humano na Ninetwo Performance."}
+                 ? `Currently ${getLocalizedText(personalInfo.currentRole, "en")} at ${personalInfo.currentCompany}.`
+                 : `Atualmente ${getLocalizedText(personalInfo.currentRole, "pt")} na ${personalInfo.currentCompany}.`}
              </p>
           </div>
           <div className="pt-8 flex flex-col sm:flex-row gap-4">

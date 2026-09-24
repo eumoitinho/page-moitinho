@@ -3,22 +3,22 @@
     "name": "João Vitor",
     "lastName": "Moitinho",
     "title": {
-      "en": "Mid Fullstack Web Developer",
-      "pt": "Desenvolvedor Web Fullstack Pleno"
+      "en": "Growth Web & AI Analyst · Full Stack Developer",
+      "pt": "Growth Web & AI Analyst · Desenvolvedor Full Stack"
     },
     "description": {
-      "en": "Full‑stack developer with a degree in Computer Engineering and a background spanning web development, system architecture, and design. I build end‑to‑end solutions from technical planning to production deployment with a focus on performance, clarity, and maintainability.",
-      "pt": "Desenvolvedor full‑stack com formação em Engenharia da Computação e experiência em desenvolvimento web, arquitetura de sistemas e design. Construo soluções de ponta a ponta, do planejamento técnico ao deploy em produção, com foco em performance, clareza e manutenibilidade."
+      "en": "Full‑stack developer with a degree in Computer Engineering, working at the intersection of web engineering, growth, and applied AI. I build websites, martech instrumentation, and AI agents end to end, from technical planning to production, with a focus on conversion, performance, and maintainability.",
+      "pt": "Desenvolvedor full‑stack com formação em Engenharia da Computação, atuando na interseção entre engenharia web, growth e IA aplicada. Construo sites, instrumentação de martech e agentes de IA de ponta a ponta, do planejamento técnico à produção, com foco em conversão, performance e manutenibilidade."
     },
     "email": "joao@moitinho.dev",
     "location": "Curitiba, Paraná, Brazil",
     "availableForWork": true,
     "currentRole": {
-      "en": "Mid Fullstack Web Developer",
-      "pt": "Desenvolvedor Web Fullstack Pleno"
+      "en": "Growth Web & AI Analyst III",
+      "pt": "Growth Web & AI Analyst III"
     },
-    "currentCompany": "TRACTIAN",
-    "currentPeriod": "Mar 2026 — Present",
+    "currentCompany": "OmniChat",
+    "currentPeriod": "Jul 2026 — Present",
     "photoUrl": "/profile-photo.jpg"
   },
   "skills": [
@@ -35,7 +35,11 @@
     "GraphQL",
     "Prisma",
     "Tailwind CSS",
-    "Figma"
+    "Figma",
+    "PostHog",
+    "Sanity CMS",
+    "MCP",
+    "Google Cloud Run"
   ],
   "socials": [
     {
@@ -61,17 +65,44 @@
   ],
   "experiences": [
     {
-      "id": "tractian",
-      "year": "Mar 2026 — Present",
+      "id": "omnichat",
+      "year": "Jul 2026 — Present",
       "role": {
-        "en": "Mid Fullstack Web Developer",
-        "pt": "Desenvolvedor Web Fullstack Pleno"
+        "en": "Growth Web & AI Analyst III",
+        "pt": "Growth Web & AI Analyst III"
+      },
+      "company": "OmniChat",
+      "location": "Curitiba, Brasil • Remote",
+      "description": {
+        "en": "Own website conversion and the growth layer connecting paid media, the site, and the sales funnel at OmniChat, a conversational commerce platform that turns WhatsApp conversations into revenue, focused on MQLs that progress to SAL.\nDRI for the omni.chat migration from WordPress to Next.js and Sanity CMS, from architecture to a coded design system with custom tokens, Tailwind, and automated linting that keeps every new page on brand.\nBuilt a self-hosted MCP server on Google Cloud Run connecting Search Console and GA4 to the company's internal agent platform, powering an SEO/GEO analyst agent that generates daily organic performance briefings with period comparisons.\nFull-funnel instrumentation across PostHog, Google Tag Manager, GA4, Meta Pixel, and HubSpot, including conversions sent to Meta via API; set the attribution and reporting rules the team uses to read campaigns, pages, and events.\nA/B tests with hypothesis, metric, and success criteria defined before launch; the latest, a demo capture test, became the permanent solution across five site pages.\nMeta Ads and Google Ads as the traffic layer for the surfaces I build, plus management of the media agency partner.\nDigital strategy and post-event data retrospective for OmniChat Connection 2026, the company's proprietary event; designing an AI agent-based ABM automation for the enterprise team.",
+        "pt": "Responsável pela conversão do site e pela camada de growth que conecta mídia paga, site e funil de vendas na OmniChat, plataforma de conversational commerce que transforma conversas no WhatsApp em receita, com foco em MQLs que avançam para SAL.\nDRI da migração do omni.chat de WordPress para Next.js e Sanity CMS, da arquitetura a um design system codificado com tokens próprios, Tailwind e lint automatizado que mantém toda nova página dentro da marca.\nConstruí um servidor MCP self-hosted no Google Cloud Run que conecta Search Console e GA4 à plataforma interna de agentes da empresa, alimentando um agente analista de SEO/GEO que gera briefings diários de performance orgânica com comparação entre períodos.\nInstrumentação de funil completo em PostHog, Google Tag Manager, GA4, Meta Pixel e HubSpot, incluindo conversões enviadas à Meta via API; defini as regras de atribuição e reporte que o time usa para ler campanhas, páginas e eventos.\nTestes A/B com hipótese, métrica e critério de sucesso definidos antes do lançamento; o mais recente, um teste de captura de demo, virou a solução permanente em cinco páginas do site.\nMeta Ads e Google Ads como camada de tráfego das superfícies que construo, além da gestão da agência parceira de mídia.\nEstratégia digital e retrospectiva de dados pós-evento do OmniChat Connection 2026, evento proprietário da empresa; desenho de uma automação de ABM baseada em agentes de IA para o time enterprise."
+      },
+      "tech": [
+        "Next.js",
+        "Sanity CMS",
+        "Tailwind CSS",
+        "MCP",
+        "Google Cloud Run",
+        "PostHog",
+        "GTM",
+        "GA4",
+        "HubSpot",
+        "Meta Ads",
+        "Google Ads"
+      ]
+    },
+    {
+      "id": "tractian",
+      "year": "Feb 2026 — May 2026",
+      "role": {
+        "en": "Sr. Full Stack Engineer, Growth Team",
+        "pt": "Engenheiro Full Stack Sênior, Time de Growth"
       },
       "company": "TRACTIAN",
       "location": "São Paulo, Brasil • Remote",
       "description": {
-        "en": "Develop and maintain core web properties including tractian.com, Academy, Events, and Careers pages.\nImplement A/B tests and CRO experiments via PostHog, tracking results and communicating insights to stakeholders.\nBuild analytics dashboards and monitor the full lead-to-deal pipeline using PostHog, HubSpot, and GA4.\nManage content delivery across Ghost, Strapi, Builder.io, and Airtable.\nServe as CRO/Fullstack technical reference for troubleshooting, configurations, and platform improvements.\nCollaborate cross-functionally with Creative, Content, Paid Media, and Product Enablement teams.\nDrive workflow optimization through AI tooling and scalable architecture patterns with OpenTelemetry observability.",
-        "pt": "Desenvolvo e mantenho as principais propriedades web incluindo tractian.com, Academy, Events e Careers.\nImplemento testes A/B e experimentos de CRO via PostHog, rastreando resultados e comunicando insights aos stakeholders.\nConstruo dashboards de analytics e monitoro o pipeline completo de lead-to-deal usando PostHog, HubSpot e GA4.\nGerencio entrega de conteúdo via Ghost, Strapi, Builder.io e Airtable.\nAtuo como referência técnica de CRO/Fullstack para troubleshooting, configurações e melhorias de plataforma.\nColaboração cross-funcional com times de Creative, Content, Paid Media e Product Enablement.\nOtimização de workflows através de ferramentas de IA e padrões de arquitetura escalável com observabilidade OpenTelemetry."
+        "en": "Owned core public web properties on the Growth team: tractian.com, Tractian Academy, Events, and Careers, serving global B2B traffic.\nDesigned and shipped a careers analytics dashboard in PostHog using HogQL, pivot columns, and conditional formatting for the HR audience.\nBuilt A/B tests and CRO experiments with PostHog; maintained the lead-to-deal analytics pipeline integrating PostHog, HubSpot, and GA4; managed multi-source content delivery across Ghost, Strapi, Builder.io, and Airtable.\nAccelerated delivery using Cursor and Claude Code for refactors, feature scaffolding, and OpenTelemetry-based observability instrumentation.\n+15% conversion rate on inbound leads from industry pages after a full revamp of all PT pages.",
+        "pt": "Responsável pelas principais propriedades web públicas no time de Growth: tractian.com, Tractian Academy, Events e Careers, com tráfego B2B global.\nConcebi e entreguei um dashboard de analytics de carreiras no PostHog usando HogQL, colunas pivot e formatação condicional para o público de RH.\nTestes A/B e experimentos de CRO com PostHog; manutenção do pipeline de analytics lead-to-deal integrando PostHog, HubSpot e GA4; gestão de conteúdo multi-fonte via Ghost, Strapi, Builder.io e Airtable.\nAceleração das entregas com Cursor e Claude Code em refatorações, scaffolding de features e instrumentação de observabilidade com OpenTelemetry.\n+15% na taxa de conversão de leads inbound das páginas de indústria após o revamp completo de todas as páginas em PT."
       },
       "tech": [
         "Next.js",
@@ -87,10 +118,10 @@
     },
     {
       "id": "10",
-      "year": "Jun 2025 — Present",
+      "year": "Jun 2025 — Feb 2026",
       "role": {
-        "en": "Principal Engineer",
-        "pt": "Engenheiro Principal"
+        "en": "Lead Developer (outsourced via NineTwo)",
+        "pt": "Desenvolvedor Líder (terceirizado via NineTwo)"
       },
       "company": "Pesados Web",
       "location": "Curitiba, Brasil",
@@ -109,16 +140,16 @@
     },
     {
       "id": "1",
-      "year": "Feb 2025 — Feb 2026",
+      "year": "Jan 2025 — Feb 2026",
       "role": {
-        "en": "Mid Fullstack Web Developer",
-        "pt": "Desenvolvedor Web Fullstack Pleno"
+        "en": "Tech Lead (previously Full Stack Web Developer)",
+        "pt": "Tech Lead (antes Desenvolvedor Web Full Stack)"
       },
       "company": "NineTwo Performance",
       "location": "Curitiba, Brasil",
       "description": {
-        "en": "Owned the end-to-end technical strategy for a performance marketing agency from architecture design to production deployment. Built and shipped full-stack applications using Next.js, Vue.js, Nest, Java, TypeScript, Prisma and Azure.\nDeveloped in-house martech products including a multi-tenant analytics platform (Google Ads, GA4, Meta Ads integrations) and a proprietary user tracking SDK published to npm.\nComplete stack migration from WordPress to Next.js/TypeScript. Built the development infrastructure from scratch (GitHub org, Vercel, CI/CD, Azure).\n29+ projects delivered: SaaS platforms, institutional websites and landing pages.\nLed the dev team through code reviews, PR approvals and hands-on mentorship, having established the company's entire engineering ecosystem from scratch.",
-        "pt": "Responsável pela estratégia técnica de ponta a ponta de uma agência de marketing de performance, do design de arquitetura ao deploy em produção. Construí e entreguei aplicações full-stack usando Next.js, Vue.js, Nest, Java, TypeScript, Prisma e Azure.\nDesenvolvimento de produtos martech internos incluindo plataforma analytics multi-tenant (Google Ads, GA4, Meta Ads) e um SDK proprietário de rastreamento de usuários publicado no npm.\nMigração completa do stack de WordPress para Next.js/TypeScript. Construí a infraestrutura de desenvolvimento do zero (GitHub org, Vercel, CI/CD, Azure).\n29+ projetos entregues: plataformas SaaS, sites institucionais e landing pages.\nLiderei o time de dev com code reviews, aprovações de PR e mentoria hands-on, tendo estabelecido todo o ecossistema de engenharia da empresa do zero."
+        "en": "Owned the end-to-end technical strategy for a performance marketing agency from architecture design to production deployment. Built and shipped full-stack applications using Next.js, Vue.js, Nest, Java, TypeScript, Prisma and Azure.\nDeveloped in-house martech products including a multi-tenant analytics platform (Google Ads, GA4, Meta Ads integrations) and a proprietary user tracking SDK published to npm.\nComplete stack migration from WordPress to Next.js/TypeScript. Built the development infrastructure from scratch (GitHub org, Vercel, CI/CD, Azure).\n29+ projects delivered: SaaS platforms, institutional websites and landing pages.\nLed the dev team through code reviews, PR approvals and hands-on mentorship, having established the company's entire engineering ecosystem from scratch.\nDoubled incoming leads on the same budget for most of the client portfolio and helped grow the company from US$ 20K to US$ 138K ARR within a year of the new JS-framework-based martech structure.",
+        "pt": "Responsável pela estratégia técnica de ponta a ponta de uma agência de marketing de performance, do design de arquitetura ao deploy em produção. Construí e entreguei aplicações full-stack usando Next.js, Vue.js, Nest, Java, TypeScript, Prisma e Azure.\nDesenvolvimento de produtos martech internos incluindo plataforma analytics multi-tenant (Google Ads, GA4, Meta Ads) e um SDK proprietário de rastreamento de usuários publicado no npm.\nMigração completa do stack de WordPress para Next.js/TypeScript. Construí a infraestrutura de desenvolvimento do zero (GitHub org, Vercel, CI/CD, Azure).\n29+ projetos entregues: plataformas SaaS, sites institucionais e landing pages.\nLiderei o time de dev com code reviews, aprovações de PR e mentoria hands-on, tendo estabelecido todo o ecossistema de engenharia da empresa do zero.\nDobrei o volume de leads com o mesmo orçamento na maior parte da carteira de clientes e ajudei a empresa a crescer de US$ 20 mil para US$ 138 mil de ARR em um ano após a nova estrutura de martech em frameworks JS."
       },
       "tech": [
         "Next.js",
@@ -135,11 +166,11 @@
       "id": "4",
       "year": "Nov 2021 — Present",
       "role": {
-        "en": "Graphic Designer",
-        "pt": "Designer Gráfico"
+        "en": "Founder & Lead Developer · Graphic Designer (Freelance)",
+        "pt": "Fundador & Desenvolvedor Principal · Designer Gráfico (Autônomo)"
       },
       "company": "MSync Creative Studio",
-      "location": "Dourados, Brasil",
+      "location": "Brasil • Remote",
       "description": {
         "en": "Run a small creative studio focused on visual design for digital media, print, motion graphics, and artist portfolios. Worked with 50+ clients across different industries.\nDesigned press kits and EPKs for artists such as Welker (2024), Berg (2023), and Silver Panda (2023).\nCreated visual strategies that helped clients increase social media engagement by 40%.",
         "pt": "Gerencio um estúdio criativo focado em design visual para mídia digital, impressão, motion graphics e portfólios de artistas. Trabalhei com 50+ clientes de diferentes setores.\nDesenhei press kits e EPKs para artistas como Welker (2024), Berg (2023) e Silver Panda (2023).\nCriei estratégias visuais que ajudaram clientes a aumentar engajamento em 40%."
@@ -293,7 +324,10 @@
   "projects": [
     {
       "id": "26",
-      "title": { "en": "Pesados Web", "pt": "Pesados Web" },
+      "title": {
+        "en": "Pesados Web",
+        "pt": "Pesados Web"
+      },
       "image": "/screenshots/pesados_static.png",
       "gifImage": "/screenshots/pesados_scroll.gif",
       "url": "https://pesadosweb.com.br",
@@ -308,11 +342,22 @@
         "en": "Brazil's largest truck classifieds platform since 2021. Rebuilt from scratch with Next.js 14 (App Router), PostgreSQL + Drizzle ORM, Asaas checkout (PIX/boleto/card), geolocation search, protected contacts, seller dashboard and admin panel. Co-founded with Wanderlei Silva.",
         "pt": "Maior classificados de caminhões do Brasil desde 2021. Reconstruído do zero com Next.js 14 (App Router), PostgreSQL + Drizzle ORM, checkout Asaas (PIX/boleto/cartão), busca por geolocalização, contato protegido, dashboard do vendedor e painel admin. Co-fundado com Wanderlei Silva."
       },
-      "skills": ["Next.js 14", "TypeScript", "PostgreSQL", "Drizzle ORM", "Asaas", "Sanity CMS", "Azure"]
+      "skills": [
+        "Next.js 14",
+        "TypeScript",
+        "PostgreSQL",
+        "Drizzle ORM",
+        "Asaas",
+        "Sanity CMS",
+        "Azure"
+      ]
     },
     {
       "id": "tractian-industries",
-      "title": { "en": "Tractian Industry Pages", "pt": "Páginas de Indústria da Tractian" },
+      "title": {
+        "en": "Tractian Industry Pages",
+        "pt": "Páginas de Indústria da Tractian"
+      },
       "image": "/screenshots/tractian.png",
       "url": "https://tractian.com/industria/usinas-e-agricola",
       "category": "WEB DEVELOPMENT",
@@ -326,11 +371,21 @@
         "en": "Built and shipped Tractian's industry category pages for energy/agriculture, automotive, and mining. The implementation covered multilingual delivery for Brazil, United States, and Mexico locales (pt-BR, en-US, es-MX), maintaining consistent SEO structure, conversion-oriented content flow, and localized messaging. Reference pages: https://tractian.com/industria/usinas-e-agricola, https://tractian.com/industria/automotiva, https://tractian.com/industria/setor-mineracao.",
         "pt": "Desenvolvi e publiquei as páginas de categoria de indústria da Tractian para usinas/agro, automotivo e mineração. A implementação cobriu entrega multilíngue para Brasil, Estados Unidos e México (pt-BR, en-US, es-MX), mantendo estrutura de SEO consistente, fluxo de conteúdo orientado à conversão e mensagens localizadas. Páginas de referência: https://tractian.com/industria/usinas-e-agricola, https://tractian.com/industria/automotiva, https://tractian.com/industria/setor-mineracao."
       },
-      "skills": ["Next.js", "TypeScript", "Internationalization", "SEO", "Landing Pages", "Content Architecture"]
+      "skills": [
+        "Next.js",
+        "TypeScript",
+        "Internationalization",
+        "SEO",
+        "Landing Pages",
+        "Content Architecture"
+      ]
     },
     {
       "id": "clinimais",
-      "title": { "en": "Clinimais", "pt": "Clinimais" },
+      "title": {
+        "en": "Clinimais",
+        "pt": "Clinimais"
+      },
       "image": "/screenshots/clinimais.png",
       "url": "https://clinimais.com",
       "category": "WEB DEVELOPMENT",
@@ -344,11 +399,22 @@
         "en": "Enterprise telemedicine platform connecting patients with healthcare professionals through secure teleconsultations, fully compliant with Brazilian regulations (CFM, LGPD) and international standards (HIPAA). Features video teleconsultations with Twilio Video, robust appointment scheduling, online payments via Pagar.me (PIX, Credit Card, Boleto), real-time chat with Azure SignalR, and secure authentication with Azure AD B2C + NextAuth v5.",
         "pt": "Plataforma corporativa de telemedicina conectando pacientes a profissionais de saúde através de teleconsultas seguras, totalmente em conformidade com regulamentações brasileiras (CFM, LGPD) e padrões internacionais (HIPAA). Teleconsultas em vídeo com Twilio Video, agendamento robusto, pagamentos online via Pagar.me (PIX, Cartão, Boleto), chat em tempo real com Azure SignalR e autenticação segura com Azure AD B2C + NextAuth v5."
       },
-      "skills": ["Next.js", "TypeScript", "Twilio Video", "Azure SignalR", "Azure AD B2C", "NextAuth v5", "Pagar.me"]
+      "skills": [
+        "Next.js",
+        "TypeScript",
+        "Twilio Video",
+        "Azure SignalR",
+        "Azure AD B2C",
+        "NextAuth v5",
+        "Pagar.me"
+      ]
     },
     {
       "id": "23",
-      "title": { "en": "RWTV", "pt": "RWTV" },
+      "title": {
+        "en": "RWTV",
+        "pt": "RWTV"
+      },
       "image": "/screenshots/18_rede_web_tv.png",
       "gifImage": "/screenshots/rwtv_scroll.gif",
       "url": "https://rede-web-k47rgdvab-m2z.vercel.app",
@@ -363,11 +429,20 @@
         "en": "Full-featured news platform built with Next.js and fully integrated with Sanity CMS. Location-based news delivery shows articles relevant to the user's region. Custom regional advertising system allowing targeted ad placements by geographic area. Covers politics, economy, sports, culture, health and agriculture with real-time content management.",
         "pt": "Plataforma de notícias completa construída com Next.js e totalmente integrada com Sanity CMS. Entrega de notícias baseada em localização mostra artigos relevantes para a região do usuário. Sistema de publicidade regional personalizado permitindo anúncios direcionados por área geográfica. Cobre política, economia, esportes, cultura, saúde e agricultura com gestão de conteúdo em tempo real."
       },
-      "skills": ["Next.js", "Sanity CMS", "TypeScript", "Geolocation", "Ad System"]
+      "skills": [
+        "Next.js",
+        "Sanity CMS",
+        "TypeScript",
+        "Geolocation",
+        "Ad System"
+      ]
     },
     {
       "id": "29",
-      "title": { "en": "Live Academia", "pt": "Live Academia" },
+      "title": {
+        "en": "Live Academia",
+        "pt": "Live Academia"
+      },
       "image": "/screenshots/24_liveacademia.png",
       "gifImage": "/screenshots/live_scroll.gif",
       "url": "https://liveacademia.m2z.com.br",
@@ -382,11 +457,20 @@
         "en": "The largest gym chain in Manaus. Built with Sanity CMS integration to filter and manage gym plans per unit — data comes from their internal system, is editable in Sanity, and displays with live preview. Features integrated checkout directly on the site. Content editors manage plans, pricing and unit-specific offerings without touching code.",
         "pt": "A maior rede de academias de Manaus. Construído com integração Sanity CMS para filtrar e gerenciar planos por unidade — dados vêm do sistema interno, são editáveis no Sanity e exibidos com preview ao vivo. Checkout integrado diretamente no site. Editores de conteúdo gerenciam planos, preços e ofertas por unidade sem tocar no código."
       },
-      "skills": ["Next.js", "Sanity CMS", "TypeScript", "Checkout", "Headless"]
+      "skills": [
+        "Next.js",
+        "Sanity CMS",
+        "TypeScript",
+        "Checkout",
+        "Headless"
+      ]
     },
     {
       "id": "33",
-      "title": { "en": "NineTwo Insights", "pt": "NineTwo Insights" },
+      "title": {
+        "en": "NineTwo Insights",
+        "pt": "NineTwo Insights"
+      },
       "image": "/screenshots/28_frontend_1.png",
       "gifImage": "/screenshots/ninetwo_scroll.gif",
       "url": "https://insights.ninetwo.com.br",
@@ -401,11 +485,22 @@
         "en": "Multi-tenant marketing analytics platform built from scratch. Each agency creates client workspaces with isolated dashboards. Integrates Google Ads, Meta Ads, and GA4 data sources with real-time sync. Custom proprietary user tracking SDK published to npm. Role-based access control, data source management, and campaign performance analysis across channels.",
         "pt": "Plataforma de analytics de marketing multi-tenant construída do zero. Cada agência cria workspaces de clientes com dashboards isolados. Integra fontes de dados Google Ads, Meta Ads e GA4 com sincronização em tempo real. SDK proprietário de rastreamento publicado no npm. Controle de acesso por papel, gestão de fontes de dados e análise de performance de campanhas cross-channel."
       },
-      "skills": ["Next.js", "TypeScript", "Prisma", "Azure", "Google Ads API", "Meta API", "GA4"]
+      "skills": [
+        "Next.js",
+        "TypeScript",
+        "Prisma",
+        "Azure",
+        "Google Ads API",
+        "Meta API",
+        "GA4"
+      ]
     },
     {
       "id": "20",
-      "title": { "en": "Roberto Navarro | Transforme sua Mentalidade", "pt": "Roberto Navarro | Transforme sua Mentalidade" },
+      "title": {
+        "en": "Roberto Navarro | Transforme sua Mentalidade",
+        "pt": "Roberto Navarro | Transforme sua Mentalidade"
+      },
       "image": "/screenshots/15_robertonavarro.png",
       "gifImage": "/screenshots/navarro_scroll.gif",
       "url": "https://robertonavarrooficial.com.br",
@@ -416,7 +511,13 @@
         "en": "Institutional platform for Roberto Navarro's Financial Coaching Institute (ICF), built with Payload CMS for full content autonomy. Integrated e-commerce for books, online courses and mentoring programs with secure checkout. Over 300,000 lives transformed through exclusive mindset methods.",
         "pt": "Plataforma institucional do Instituto de Coaching Financeiro (ICF) de Roberto Navarro, construída com Payload CMS para autonomia total de conteúdo. E-commerce integrado para livros, cursos online e programas de mentoria com checkout seguro. Mais de 300.000 vidas transformadas através de métodos exclusivos de mentalidade."
       },
-      "skills": ["Next.js", "Payload CMS", "E-commerce", "TypeScript", "Tailwind CSS"],
+      "skills": [
+        "Next.js",
+        "Payload CMS",
+        "E-commerce",
+        "TypeScript",
+        "Tailwind CSS"
+      ],
       "highlight": {
         "en": "Headless CMS with integrated sales funnel for books, courses and mentoring",
         "pt": "CMS headless com funil de vendas integrado para livros, cursos e mentoria"
@@ -561,7 +662,10 @@
     },
     {
       "id": "6",
-      "title": { "en": "Motin Films - Filmes de alto impacto", "pt": "Motin Films - Filmes de alto impacto" },
+      "title": {
+        "en": "Motin Films - Filmes de alto impacto",
+        "pt": "Motin Films - Filmes de alto impacto"
+      },
       "image": "/screenshots/01_motin_site.png",
       "url": "https://motinfilms.com.br",
       "category": "WEB DEVELOPMENT",
@@ -571,11 +675,17 @@
         "en": "Audiovisual production company specialized in creating high-impact films with cinematographic quality, connecting brands and people through memorable stories.",
         "pt": "Produtora audiovisual especializada em criar filmes de alto impacto com qualidade cinematográfica, conectando marcas e pessoas através de histórias memoráveis."
       },
-      "skills": ["Next.js", "Tailwind Cross-platform"]
+      "skills": [
+        "Next.js",
+        "Tailwind Cross-platform"
+      ]
     },
     {
       "id": "7",
-      "title": { "en": "Metal Carbon Hub", "pt": "Metal Carbon Hub" },
+      "title": {
+        "en": "Metal Carbon Hub",
+        "pt": "Metal Carbon Hub"
+      },
       "image": "/screenshots/02_metalcarbon.png",
       "url": "https://metalcarbonhub.com.br",
       "category": "WEB DEVELOPMENT",
@@ -585,11 +695,17 @@
         "en": "Company specialized in recycling and processing ferrous scrap, combining innovation, technology and environmental responsibility to build a circular and sustainable future.",
         "pt": "Empresa especializada em reciclagem e processamento de sucata ferrosa, unindo inovação, tecnologia e responsabilidade ambiental para construir um futuro circular e sustentável."
       },
-      "skills": ["Next.js", "React"]
+      "skills": [
+        "Next.js",
+        "React"
+      ]
     },
     {
       "id": "8",
-      "title": { "en": "Autosocorro Nobre", "pt": "Autosocorro Nobre" },
+      "title": {
+        "en": "Autosocorro Nobre",
+        "pt": "Autosocorro Nobre"
+      },
       "image": "/screenshots/03_autosocorro.png",
       "url": "https://autosocorronobre.com.br",
       "category": "WEB DEVELOPMENT",
@@ -599,11 +715,17 @@
         "en": "24-hour towing service in Ortigueira, offering fast and reliable assistance. Your call is the company's priority, available 24/7.",
         "pt": "Serviço de guincho 24 horas em Ortigueira, oferecendo atendimento ágil e de confiança. Seu chamado é a prioridade da empresa, disponível 24/7."
       },
-      "skills": ["Next.js", "React"]
+      "skills": [
+        "Next.js",
+        "React"
+      ]
     },
     {
       "id": "9",
-      "title": { "en": "Skin Care Esthetic Beauty", "pt": "Skin Care Esthetic Beauty" },
+      "title": {
+        "en": "Skin Care Esthetic Beauty",
+        "pt": "Skin Care Esthetic Beauty"
+      },
       "image": "/screenshots/04_skincare_site_kgvu.png",
       "url": "https://skincareestheticbeauty.com",
       "category": "WEB DEVELOPMENT",
@@ -613,11 +735,17 @@
         "en": "Esthetics clinic located in Japan with over 10 years of experience, offering exclusive aesthetic procedures to enhance natural beauty and restore self-esteem.",
         "pt": "Clínica de estética localizada no Japão com mais de 10 anos de experiência, oferecendo procedimentos estéticos exclusivos para realçar a beleza natural e restaurar a autoestima."
       },
-      "skills": ["Next.js", "E-commerce"]
+      "skills": [
+        "Next.js",
+        "E-commerce"
+      ]
     },
     {
       "id": "10",
-      "title": { "en": "Porto Itapoá - Gateway da América Latina", "pt": "Porto Itapoá - Gateway da América Latina" },
+      "title": {
+        "en": "Porto Itapoá - Gateway da América Latina",
+        "pt": "Porto Itapoá - Gateway da América Latina"
+      },
       "image": "/screenshots/05_portoitapoa.png",
       "url": "https://portoitapoa.catalisti.com.br",
       "category": "WEB DEVELOPMENT",
@@ -627,11 +755,18 @@
         "en": "Modern port terminal connecting Brazil to the world with efficiency, technology and sustainability. One of the most modern terminals in South America.",
         "pt": "Terminal portuário moderno que conecta o Brasil ao mundo com eficiência, tecnologia e sustentabilidade. Um dos terminais mais modernos da América do Sul."
       },
-      "skills": ["Next.js", "Logistics", "Three.js"]
+      "skills": [
+        "Next.js",
+        "Logistics",
+        "Three.js"
+      ]
     },
     {
       "id": "11",
-      "title": { "en": "Provedor Conect - Internet Fibra Óptica", "pt": "Provedor Conect - Internet Fibra Óptica" },
+      "title": {
+        "en": "Provedor Conect - Internet Fibra Óptica",
+        "pt": "Provedor Conect - Internet Fibra Óptica"
+      },
       "image": "/screenshots/06_provedor_conect.png",
       "url": "https://provedorconect.com.br",
       "category": "WEB DEVELOPMENT",
@@ -641,11 +776,17 @@
         "en": "Fiber optic internet and landline phone provider located in Simplício Mendes. Offers plans for homes and businesses, connecting customers to the world with quality.",
         "pt": "Provedor de internet fibra óptica e telefonia fixa localizado em Simplício Mendes. Oferece planos para residências e empresas, conectando clientes ao mundo com qualidade."
       },
-      "skills": ["Next.js", "ISP"]
+      "skills": [
+        "Next.js",
+        "ISP"
+      ]
     },
     {
       "id": "12",
-      "title": { "en": "Protege - Liderança e inovação em proteção contra incêndios", "pt": "Protege - Liderança e inovação em proteção contra incêndios" },
+      "title": {
+        "en": "Protege - Liderança e inovação em proteção contra incêndios",
+        "pt": "Protege - Liderança e inovação em proteção contra incêndios"
+      },
       "image": "/screenshots/07_protege.png",
       "url": "https://protege.ind.br",
       "category": "WEB DEVELOPMENT",
@@ -655,11 +796,17 @@
         "en": "Leading company in fire extinguisher manufacturing with the highest quality standards, ensuring protection and safety for property and lives.",
         "pt": "Empresa referência na fabricação de extintores de incêndio com o mais alto padrão de qualidade, garantindo proteção e segurança para patrimônio e vidas."
       },
-      "skills": ["Next.js", "Industrial"]
+      "skills": [
+        "Next.js",
+        "Industrial"
+      ]
     },
     {
       "id": "13",
-      "title": { "en": "DI.RAY", "pt": "DI.RAY" },
+      "title": {
+        "en": "DI.RAY",
+        "pt": "DI.RAY"
+      },
       "image": "/screenshots/08_diray_site.png",
       "url": "https://diray.com.br",
       "category": "WEB DEVELOPMENT",
@@ -669,11 +816,17 @@
         "en": "People management platform offering the '4 coffees' methodology to help teams deliver sustainable results and make teams work better.",
         "pt": "Plataforma de gestão de pessoas que oferece metodologia '4 cafés' para ajudar equipes a entregar resultados sustentáveis e fazer times funcionarem melhor."
       },
-      "skills": ["Next.js", "HR Tech"]
+      "skills": [
+        "Next.js",
+        "HR Tech"
+      ]
     },
     {
       "id": "14",
-      "title": { "en": "Aquila Fund FCR - Investimentos de Valor em Portugal", "pt": "Aquila Fund FCR - Investimentos de Valor em Portugal" },
+      "title": {
+        "en": "Aquila Fund FCR - Investimentos de Valor em Portugal",
+        "pt": "Aquila Fund FCR - Investimentos de Valor em Portugal"
+      },
       "image": "/screenshots/09_aquilafcrsite.png",
       "url": "https://aquilafcr.com",
       "category": "WEB DEVELOPMENT",
@@ -683,11 +836,17 @@
         "en": "Portuguese investment fund focused on the Golden Visa program, offering tailor-made solutions to protect investors' financial future in Portugal.",
         "pt": "Fundo de investimento português focado no programa Golden Visa, oferecendo soluções tailor-made para proteger o futuro financeiro dos investidores em Portugal."
       },
-      "skills": ["Next.js", "Finance"]
+      "skills": [
+        "Next.js",
+        "Finance"
+      ]
     },
     {
       "id": "15",
-      "title": { "en": "24H Turismo Corporate - Gestão de Viagens Corporativas", "pt": "24H Turismo Corporate - Gestão de Viagens Corporativas" },
+      "title": {
+        "en": "24H Turismo Corporate - Gestão de Viagens Corporativas",
+        "pt": "24H Turismo Corporate - Gestão de Viagens Corporativas"
+      },
       "image": "/screenshots/10_24h3.png",
       "url": "https://24h.tur.br",
       "category": "WEB DEVELOPMENT",
@@ -697,11 +856,17 @@
         "en": "Corporate travel management platform combining self-booking technology with personalized 24/7 human support, offering total control over business trips.",
         "pt": "Plataforma de gestão de viagens corporativas que combina tecnologia de self-booking com suporte humano personalizado 24/7, oferecendo controle total sobre viagens de negócios."
       },
-      "skills": ["Next.js", "Tourism Tech"]
+      "skills": [
+        "Next.js",
+        "Tourism Tech"
+      ]
     },
     {
       "id": "16",
-      "title": { "en": "Catalisti Holding - Ecossistema Martech", "pt": "Catalisti Holding - Ecossistema Martech" },
+      "title": {
+        "en": "Catalisti Holding - Ecossistema Martech",
+        "pt": "Catalisti Holding - Ecossistema Martech"
+      },
       "image": "/screenshots/11_catalisti_site.png",
       "url": "https://catalisti.com.br",
       "category": "WEB DEVELOPMENT",
@@ -711,11 +876,17 @@
         "en": "Martech ecosystem holding company offering marketing and technology services, with certifications and client testimonials.",
         "pt": "Holding de ecossistema Martech oferecendo serviços de marketing e tecnologia, com certificações e depoimentos de clientes."
       },
-      "skills": ["Next.js", "Martech"]
+      "skills": [
+        "Next.js",
+        "Martech"
+      ]
     },
     {
       "id": "17",
-      "title": { "en": "Instituto Avance - Cursos de Ultrassom com Dr. Joney", "pt": "Instituto Avance - Cursos de Ultrassom com Dr. Joney" },
+      "title": {
+        "en": "Instituto Avance - Cursos de Ultrassom com Dr. Joney",
+        "pt": "Instituto Avance - Cursos de Ultrassom com Dr. Joney"
+      },
       "image": "/screenshots/12_v0_instituto_avance_project.png",
       "url": "https://avanceemsaude.com.br",
       "category": "WEB DEVELOPMENT",
@@ -725,11 +896,17 @@
         "en": "Healthcare training center dedicated to professionals, offering ultrasound courses, training, mentoring and updated content.",
         "pt": "Centro de formação em saúde dedicado a profissionais da área, oferecendo cursos de ultrassonografia, treinamentos, mentorias e conteúdos atualizados."
       },
-      "skills": ["Next.js", "EdTech"]
+      "skills": [
+        "Next.js",
+        "EdTech"
+      ]
     },
     {
       "id": "18",
-      "title": { "en": "LJ Santos - Sustainable Industrial Solutions", "pt": "LJ Santos - Sustainable Industrial Solutions" },
+      "title": {
+        "en": "LJ Santos - Sustainable Industrial Solutions",
+        "pt": "LJ Santos - Sustainable Industrial Solutions"
+      },
       "image": "/screenshots/13_site_ljsantos.png",
       "url": "https://ljsantos.com",
       "category": "WEB DEVELOPMENT",
@@ -739,11 +916,17 @@
         "en": "Sustainable industrial solutions company with proven quality and reliability, manufacturing products like carbon filters for industrial applications.",
         "pt": "Empresa de soluções industriais sustentáveis com qualidade e confiabilidade comprovadas, fabricando produtos como filtros de carvão para aplicações industriais."
       },
-      "skills": ["Next.js", "Manufacturing"]
+      "skills": [
+        "Next.js",
+        "Manufacturing"
+      ]
     },
     {
       "id": "19",
-      "title": { "en": "ServiçosJá - Marketplace de Serviços", "pt": "ServiçosJá - Marketplace de Serviços" },
+      "title": {
+        "en": "ServiçosJá - Marketplace de Serviços",
+        "pt": "ServiçosJá - Marketplace de Serviços"
+      },
       "image": "/screenshots/14_v0_marketplace_platform.png",
       "url": "https://pedrobarros.catalisti.com.br",
       "category": "WEB DEVELOPMENT",
@@ -753,11 +936,17 @@
         "en": "Services marketplace connecting customers to the best qualified service providers in their region, with over 50,000 registered providers.",
         "pt": "Marketplace de serviços que conecta clientes aos melhores prestadores de serviços qualificados da região, com mais de 50.000 prestadores cadastrados."
       },
-      "skills": ["Next.js", "Marketplace"]
+      "skills": [
+        "Next.js",
+        "Marketplace"
+      ]
     },
     {
       "id": "21",
-      "title": { "en": "MacBar Spa by Helen", "pt": "MacBar Spa by Helen" },
+      "title": {
+        "en": "MacBar Spa by Helen",
+        "pt": "MacBar Spa by Helen"
+      },
       "image": "/screenshots/16_macbar_spa.png",
       "url": "https://macbarspa.com",
       "category": "WEB DEVELOPMENT",
@@ -767,11 +956,17 @@
         "en": "Premium spa offering luxury treatments and specialized lymphatic drainage services tailored to each client's unique needs.",
         "pt": "Spa premium oferecendo tratamentos de luxo e serviços especializados de drenagem linfática personalizados para cada cliente."
       },
-      "skills": ["Next.js", "Wellness"]
+      "skills": [
+        "Next.js",
+        "Wellness"
+      ]
     },
     {
       "id": "22",
-      "title": { "en": "VTelco - Simplifique sua rede", "pt": "VTelco - Simplifique sua rede" },
+      "title": {
+        "en": "VTelco - Simplifique sua rede",
+        "pt": "VTelco - Simplifique sua rede"
+      },
       "image": "/screenshots/01_motin_site.png",
       "url": "https://vtelco.com.br/olt-control",
       "category": "WEB DEVELOPMENT",
@@ -781,11 +976,17 @@
         "en": "Fiber optic network management solution with real-time monitoring, predictive analytics and intelligent automation. Over 300 providers served.",
         "pt": "Solução para gestão de redes de fibra óptica com monitoramento em tempo real, análise preditiva e automação inteligente. Mais de 300 provedores atendidos."
       },
-      "skills": ["Next.js", "SaaS"]
+      "skills": [
+        "Next.js",
+        "SaaS"
+      ]
     },
     {
       "id": "24",
-      "title": { "en": "Infiniti Grass - Grama Sintética Esportiva dos Campeões", "pt": "Infiniti Grass - Grama Sintética Esportiva dos Campeões" },
+      "title": {
+        "en": "Infiniti Grass - Grama Sintética Esportiva dos Campeões",
+        "pt": "Infiniti Grass - Grama Sintética Esportiva dos Campeões"
+      },
       "image": "/screenshots/19_infiniti_grass_lp.png",
       "url": "https://infinitigrass.m2z.com.br",
       "category": "WEB DEVELOPMENT",
@@ -795,11 +996,17 @@
         "en": "Sports synthetic grass company with FIFA Quality standard, over 10 years warranty. Ideal for soccer fields and high-performance projects.",
         "pt": "Empresa de grama sintética esportiva com padrão FIFA Quality, mais de 10 anos de garantia. Ideal para campos de futebol e projetos de alto rendimento."
       },
-      "skills": ["Next.js", "Sports"]
+      "skills": [
+        "Next.js",
+        "Sports"
+      ]
     },
     {
       "id": "25",
-      "title": { "en": "Aurion Partners | Estratégia em Movimento", "pt": "Aurion Partners | Estratégia em Movimento" },
+      "title": {
+        "en": "Aurion Partners | Estratégia em Movimento",
+        "pt": "Aurion Partners | Estratégia em Movimento"
+      },
       "image": "/screenshots/20_aurion.png",
       "url": "https://aurion.m2z.com.br",
       "category": "WEB DEVELOPMENT",
@@ -809,11 +1016,17 @@
         "en": "Strategic consulting specialized in accelerating results and unlocking maximum business potential. Over 40 years of experience, 200+ projects in 15+ countries.",
         "pt": "Consultoria estratégica especializada em acelerar resultados e desbloquear o potencial máximo de negócios. Mais de 40 anos de experiência, 200+ projetos em 15+ países."
       },
-      "skills": ["Next.js", "Consulting"]
+      "skills": [
+        "Next.js",
+        "Consulting"
+      ]
     },
     {
       "id": "27",
-      "title": { "en": "Althion", "pt": "Althion" },
+      "title": {
+        "en": "Althion",
+        "pt": "Althion"
+      },
       "image": "/screenshots/22_althion.png",
       "url": "https://althion.m2z.com.br",
       "category": "WEB DEVELOPMENT",
@@ -823,11 +1036,17 @@
         "en": "Specialists in pharmaceutical industry, offering automation, instrumentation and control solutions for life sciences.",
         "pt": "Especialistas em indústria farmacêutica, oferecendo soluções em automação, instrumentação e controle para ciências da vida."
       },
-      "skills": ["Next.js", "Pharma"]
+      "skills": [
+        "Next.js",
+        "Pharma"
+      ]
     },
     {
       "id": "28",
-      "title": { "en": "NEOOMMA Engenharia - Ambientes corporativos", "pt": "NEOOMMA Engenharia - Ambientes corporativos" },
+      "title": {
+        "en": "NEOOMMA Engenharia - Ambientes corporativos",
+        "pt": "NEOOMMA Engenharia - Ambientes corporativos"
+      },
       "image": "/screenshots/23_omma-lps.png",
       "url": "https://lp.omma.com.br",
       "category": "WEB DEVELOPMENT",
@@ -837,11 +1056,17 @@
         "en": "Corporate engineering with innovation and excellence in corporate construction, transforming company vision into functional and high-performance environments.",
         "pt": "Engenharia corporativa com inovação e excelência em obras corporativas, transformando a visão de empresas em ambientes funcionais e de alta performance."
       },
-      "skills": ["Next.js", "Engineering"]
+      "skills": [
+        "Next.js",
+        "Engineering"
+      ]
     },
     {
       "id": "30",
-      "title": { "en": "CVC Assaí Tatuapé - Eurotrip", "pt": "CVC Assaí Tatuapé - Eurotrip" },
+      "title": {
+        "en": "CVC Assaí Tatuapé - Eurotrip",
+        "pt": "CVC Assaí Tatuapé - Eurotrip"
+      },
       "image": "/screenshots/25_cvc-assai-tatuape.png",
       "url": "https://cvc.m2z.com.br",
       "category": "WEB DEVELOPMENT",
@@ -851,11 +1076,17 @@
         "en": "CVC Assaí Tatuapé landing page specialized in personalized Europe itineraries, offering exclusive service and travel consulting.",
         "pt": "Landing page da CVC Assaí Tatuapé especializada em roteiros personalizados para a Europa, oferecendo atendimento exclusivo e consultoria de viagem."
       },
-      "skills": ["Next.js", "Tourism"]
+      "skills": [
+        "Next.js",
+        "Tourism"
+      ]
     },
     {
       "id": "31",
-      "title": { "en": "OMMA Engenharia", "pt": "OMMA Engenharia" },
+      "title": {
+        "en": "OMMA Engenharia",
+        "pt": "OMMA Engenharia"
+      },
       "image": "/screenshots/26_omma2.png",
       "url": "https://www.omma.com.br",
       "category": "WEB DEVELOPMENT",
@@ -865,11 +1096,17 @@
         "en": "Building high-performance spaces for business success. Engineering solutions with complete project management.",
         "pt": "Construindo espaços de alta performance para o sucesso empresarial. Soluções de engenharia com gestão completa de projetos."
       },
-      "skills": ["Next.js", "Construction"]
+      "skills": [
+        "Next.js",
+        "Construction"
+      ]
     },
     {
       "id": "32",
-      "title": { "en": "Bang Toys - Veículos Elétricos Infantis | Distribuidora Líder no Brasil", "pt": "Bang Toys - Veículos Elétricos Infantis | Distribuidora Líder no Brasil" },
+      "title": {
+        "en": "Bang Toys - Veículos Elétricos Infantis | Distribuidora Líder no Brasil",
+        "pt": "Bang Toys - Veículos Elétricos Infantis | Distribuidora Líder no Brasil"
+      },
       "image": "/screenshots/27_bangtoys.png",
       "url": "https://bangtoys.m2z.com.br",
       "category": "WEB DEVELOPMENT",
@@ -879,11 +1116,17 @@
         "en": "Leading distributor in Brazil for children's electric vehicles, with over 150 strategic products including cars, motorcycles, scooters and ATVs.",
         "pt": "Distribuidora líder no Brasil em veículos elétricos infantis, com mais de 150 produtos estratégicos incluindo carros, motos, scooters e quadriciclos."
       },
-      "skills": ["Next.js", "E-commerce"]
+      "skills": [
+        "Next.js",
+        "E-commerce"
+      ]
     },
     {
       "id": "34",
-      "title": { "en": "Silver Panda", "pt": "Silver Panda" },
+      "title": {
+        "en": "Silver Panda",
+        "pt": "Silver Panda"
+      },
       "image": "/screenshots/29_silverpanda.png",
       "gifImage": "/screenshots/silverpanda_scroll.gif",
       "url": "https://silverpanda.moitinho.dev",
@@ -898,7 +1141,12 @@
         "en": "Presskit digital for the Brazilian and Israeli DJ duo, Leonardo and Shalomi Berg: Silver Panda. 3 million monthly listeners on Spotify.",
         "pt": "Presskit digital para a dupla de DJ's Brasileiro e Israelense, Leonardo e Shalomi Berg: Silver Panda. 3 Milhões de ouvintes mensais no Spotify."
       },
-      "skills": ["Next.js", "Strapi CMS", "Spotify API", "Music"]
+      "skills": [
+        "Next.js",
+        "Strapi CMS",
+        "Spotify API",
+        "Music"
+      ]
     }
   ],
   "articles": [
