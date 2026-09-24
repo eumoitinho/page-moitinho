@@ -72,7 +72,12 @@ export function CaseStudyView({
         </h1>
 
         <div className="grid-12 mt-[var(--space-lg)] gap-y-8">
-          {lead && <p className="lead col-span-4 md:col-span-5 lg:col-span-6">{lead}</p>}
+          <div className="col-span-4 flex flex-col gap-5 md:col-span-5 lg:col-span-6">
+            {lead && <p className="lead">{lead}</p>}
+            {project.caseStudy && (
+              <p className="max-w-[60ch] text-ink-2">{getLocalizedText(project.description, locale)}</p>
+            )}
+          </div>
           <dl className="col-span-4 grid grid-cols-2 gap-x-[var(--gutter)] gap-y-5 md:col-span-3 md:grid-cols-1 lg:col-span-5 lg:col-start-8 lg:grid-cols-2">
             {meta.map((item) => (
               <div key={item.label} className="border-t border-line pt-2">
@@ -115,7 +120,7 @@ export function CaseStudyView({
         {sections.map((s, i) => (
           <section key={s.key} aria-labelledby={`sec-${s.key}`} className="grid-12 gap-y-4 border-t border-line pb-[var(--space-lg)] pt-4">
             <h2 id={`sec-${s.key}`} className="label col-span-4 text-ink-3 md:col-span-2 lg:col-span-3">
-              {pad(i + 1)} — {c(s.key, locale)}
+              {pad(i + 1)}. {c(s.key, locale)}
             </h2>
             <div className="col-span-4 md:col-span-6 lg:col-span-8 lg:col-start-5">
               {s.kind === "architecture" && project.caseStudy?.architecture ? (
@@ -138,7 +143,7 @@ export function CaseStudyView({
 
         <section aria-labelledby="sec-stack" className="grid-12 gap-y-4 border-t border-line pt-4">
           <h2 id="sec-stack" className="label col-span-4 text-ink-3 md:col-span-2 lg:col-span-3">
-            {pad(sections.length + 1)} — {c("stack", locale)}
+            {pad(sections.length + 1)}. {c("stack", locale)}
           </h2>
           <ul className="col-span-4 flex flex-wrap gap-x-5 gap-y-2 md:col-span-6 lg:col-span-8 lg:col-start-5">
             {project.skills.map((s) => (
@@ -170,7 +175,7 @@ export function CaseStudyView({
                   <div className="frame relative aspect-[16/10] overflow-hidden">
                     <Image
                       src={src}
-                      alt={`${title} — ${c("screens", locale).toLowerCase()} ${i + 1}`}
+                      alt={`${title}, ${c("screens", locale).toLowerCase()} ${i + 1}`}
                       fill
                       sizes={i === 0 ? "100vw" : "(min-width: 1024px) 58vw, 100vw"}
                       className="object-cover object-top"

@@ -14,7 +14,7 @@ export default function NotFound() {
         João Moitinho
       </Link>
       <div>
-        <p className="label mb-4 text-ink-3">Error — 404</p>
+        <p className="label mb-4 text-ink-3">Error 404</p>
         <h1 className="display text-[length:clamp(6rem,30vw,26rem)] leading-[0.8]">
           4<span className="text-signal">0</span>4
         </h1>

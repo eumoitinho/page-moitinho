@@ -18,7 +18,7 @@
       "pt": "Growth Web & AI Analyst III"
     },
     "currentCompany": "OmniChat",
-    "currentPeriod": "Jul 2026 — Present",
+    "currentPeriod": "Jul 2026 – Present",
     "photoUrl": "/profile-photo.jpg"
   },
   "skills": [
@@ -66,7 +66,7 @@
   "experiences": [
     {
       "id": "omnichat",
-      "year": "Jul 2026 — Present",
+      "year": "Jul 2026 – Present",
       "role": {
         "en": "Growth Web & AI Analyst III",
         "pt": "Growth Web & AI Analyst III"
@@ -93,7 +93,7 @@
     },
     {
       "id": "tractian",
-      "year": "Feb 2026 — May 2026",
+      "year": "Feb 2026 – May 2026",
       "role": {
         "en": "Sr. Full Stack Engineer, Growth Team",
         "pt": "Engenheiro Full Stack Sênior, Time de Growth"
@@ -118,7 +118,7 @@
     },
     {
       "id": "10",
-      "year": "Jun 2025 — Feb 2026",
+      "year": "Jun 2025 – Feb 2026",
       "role": {
         "en": "Lead Developer (outsourced via NineTwo)",
         "pt": "Desenvolvedor Líder (terceirizado via NineTwo)"
@@ -126,7 +126,7 @@
       "company": "Pesados Web",
       "location": "Curitiba, Brasil",
       "description": {
-        "en": "End-to-end technical leadership for a performance marketing agency, from architecture to production deployment.\nComplete stack migration from WordPress to Next.js/TypeScript, building development infrastructure from scratch (GitHub org, Vercel, CI/CD, Azure).\nLed the full rebuild of a heavy vehicles marketplace — from a WordPress/Hostinger setup to a modern stack with Next.js, TypeScript, PostgreSQL, and Sanity CMS. Built everything from scratch: database modeling, payment integration, admin dashboard, and automation scripts.",
+        "en": "End-to-end technical leadership for a performance marketing agency, from architecture to production deployment.\nComplete stack migration from WordPress to Next.js/TypeScript, building development infrastructure from scratch (GitHub org, Vercel, CI/CD, Azure).\nLed the full rebuild of a heavy vehicles marketplace, from a WordPress/Hostinger setup to a modern stack with Next.js, TypeScript, PostgreSQL, and Sanity CMS. Built everything from scratch: database modeling, payment integration, admin dashboard, and automation scripts.",
         "pt": "Liderança técnica end-to-end em uma agência de performance marketing, da arquitetura ao deploy em produção.\nMigração completa de stack de WordPress para Next.js/TypeScript, construindo toda a infraestrutura de desenvolvimento do zero (GitHub org, Vercel, CI/CD, Azure).\nReconstrução completa de um marketplace de veículos pesados de um WordPress na Hostinger para uma stack moderna com Next.js, TypeScript, PostgreSQL e Sanity CMS. Tudo feito do zero: modelagem de banco, integração de pagamentos, dashboard administrativo e scripts de automação."
       },
       "tech": [
@@ -140,7 +140,7 @@
     },
     {
       "id": "1",
-      "year": "Jan 2025 — Feb 2026",
+      "year": "Jan 2025 – Feb 2026",
       "role": {
         "en": "Tech Lead (previously Full Stack Web Developer)",
         "pt": "Tech Lead (antes Desenvolvedor Web Full Stack)"
@@ -164,7 +164,7 @@
     },
     {
       "id": "4",
-      "year": "Nov 2021 — Present",
+      "year": "Nov 2021 – Present",
       "role": {
         "en": "Founder & Lead Developer · Graphic Designer (Freelance)",
         "pt": "Fundador & Desenvolvedor Principal · Designer Gráfico (Autônomo)"
@@ -183,7 +183,7 @@
     },
     {
       "id": "5",
-      "year": "Aug 2022 — Jan 2025",
+      "year": "Aug 2022 – Jan 2025",
       "role": {
         "en": "Webmaster",
         "pt": "Webmaster"
@@ -203,7 +203,7 @@
     },
     {
       "id": "6",
-      "year": "Mar 2024 — Jul 2024",
+      "year": "Mar 2024 – Jul 2024",
       "role": {
         "en": "Graphic Designer (Contract)",
         "pt": "Designer Gráfico (Contrato)"
@@ -221,7 +221,7 @@
     },
     {
       "id": "7",
-      "year": "Feb 2022 — Nov 2022",
+      "year": "Feb 2022 – Nov 2022",
       "role": {
         "en": "Clinical Engineering Intern",
         "pt": "Estagiário de Engenharia Clínica"
@@ -239,7 +239,7 @@
     },
     {
       "id": "8",
-      "year": "Sep 2019 — Jul 2022",
+      "year": "Sep 2019 – Jul 2022",
       "role": {
         "en": "Marketing Lead",
         "pt": "Líder de Marketing"
@@ -258,7 +258,7 @@
     },
     {
       "id": "9",
-      "year": "Jul 2018 — Dec 2018",
+      "year": "Jul 2018 – Dec 2018",
       "role": {
         "en": "IT Support Intern",
         "pt": "Estagiário de Suporte TI"
@@ -278,7 +278,7 @@
   "education": [
     {
       "id": "1",
-      "year": "2018 — 2025",
+      "year": "2018 – 2025",
       "institution": "UFGD - Federal University of Grande Dourados",
       "course": {
         "en": "Bachelor in Computer Engineering",
@@ -287,7 +287,7 @@
     },
     {
       "id": "2",
-      "year": "2015 — 2017",
+      "year": "2015 – 2017",
       "institution": "ETEC - Escola Técnica Estadual de São Paulo",
       "course": {
         "en": "Technical Degree in IT",
@@ -297,26 +297,90 @@
   ],
   "certifications": [
     {
-      "id": "1",
+      "id": "c1",
+      "name": "Building with the Claude API",
+      "issuer": "Anthropic",
+      "year": "2026",
+      "url": "https://verify.skilljar.com/c/bfrsmrfj3bzt"
+    },
+    {
+      "id": "c2",
+      "name": "Claude Code in Action",
+      "issuer": "Anthropic",
+      "year": "2026",
+      "url": "https://verify.skilljar.com/c/xjs8afiak8vv"
+    },
+    {
+      "id": "c3",
+      "name": "Claude Code 101",
+      "issuer": "Anthropic",
+      "year": "2026",
+      "url": "https://verify.skilljar.com/c/6jrkvs9p54u9"
+    },
+    {
+      "id": "c4",
+      "name": "AI Fluency: Framework & Foundations",
+      "issuer": "Anthropic",
+      "year": "2026",
+      "url": "https://verify.skilljar.com/c/xeqrcwuynqib"
+    },
+    {
+      "id": "c5",
+      "name": "Introduction to Claude Cowork",
+      "issuer": "Anthropic",
+      "year": "2026",
+      "url": "https://verify.skilljar.com/c/s5nvotjcapt6"
+    },
+    {
+      "id": "c6",
+      "name": "EF SET English Certificate, C2 Proficient",
+      "issuer": "EF Education First",
+      "year": "2026",
+      "url": "https://cert.efset.org/en/pFP3vr"
+    },
+    {
+      "id": "c7",
+      "name": "Oracle Next Education F2 T6, Backend",
+      "issuer": "Oracle + Alura",
+      "year": "2024",
+      "url": "https://cursos.alura.com.br/program/certificate/3fcc6b19-b023-4a20-b202-ef4bcffd0591?lang"
+    },
+    {
+      "id": "c8",
+      "name": "Java Web: Spring Boot Applications",
+      "issuer": "Alura",
+      "year": "2024",
+      "url": "https://cursos.alura.com.br/user/eumoitinho/degree-java-web-spring-boot-596328/certificate"
+    },
+    {
+      "id": "c9",
+      "name": "Java and Spring Framework T6",
+      "issuer": "Oracle ONE + Alura",
+      "year": "2024",
+      "url": "https://cursos.alura.com.br/user/eumoitinho/degree-spring-framework-turma6-one-733547/certificate"
+    },
+    {
+      "id": "c10",
+      "name": "Java and Object-Oriented Programming T6",
+      "issuer": "Oracle ONE + Alura",
+      "year": "2024",
+      "url": "https://cursos.alura.com.br/user/eumoitinho/degree-java-turma6-one-733558/certificate"
+    },
+    {
+      "id": "c11",
       "name": "Ignite ReactJS",
       "issuer": "Rocketseat",
       "year": "2023"
     },
     {
-      "id": "2",
+      "id": "c12",
       "name": "Ignite Node.js",
       "issuer": "Rocketseat",
       "year": "2023"
     },
     {
-      "id": "3",
-      "name": "EF SET English Certificate (B2 Upper Intermediate)",
-      "issuer": "EF Education First",
-      "year": "2024"
-    },
-    {
-      "id": "4",
-      "name": "UI Design - Web & Mobile Applications",
+      "id": "c13",
+      "name": "UI Design: Web & Mobile Applications",
       "issuer": "Origamid",
       "year": "2023"
     }
@@ -328,49 +392,60 @@
         "en": "Relator Digital",
         "pt": "Relator Digital"
       },
-      "image": "/screenshots/34_relator_digital.png",
-      "url": "",
+      "image": "/screenshots/relator/midia-paga.webp",
+      "url": "https://relator.digital",
       "category": "PRODUCT",
-      "type": "Multi-tenant SaaS",
+      "type": "AI analytics SaaS",
       "featured": true,
       "description": {
-        "en": "Relator Digital connects Meta Ads, Google Ads, and GA4 accounts, syncs campaign data through Fivetran into a dedicated PostgreSQL warehouse, and presents performance dashboards to agency clients. Multi-tenant with dual modes: agency (multiple workspaces per client) and company (single workspace).",
-        "pt": "O Relator Digital conecta contas de Meta Ads, Google Ads e GA4, sincroniza os dados de campanha via Fivetran em um warehouse PostgreSQL dedicado e apresenta dashboards de performance para clientes de agências. Multi-tenant com dois modos: agência (vários workspaces por cliente) e empresa (workspace único)."
+        "en": "Relator Digital is a Brazilian SaaS for marketing teams and agencies. It connects Meta Ads, Google Ads, GA4, HubSpot and RD Station, turns the same data into dashboards, CRM analysis and client reports, and ships with RelatorAI, an assistant that answers questions about the numbers on screen and cites the source of every value.",
+        "pt": "O Relator Digital é um SaaS brasileiro para times de marketing e agências. Ele conecta Meta Ads, Google Ads, GA4, HubSpot e RD Station, transforma os mesmos dados em dashboards, análise de CRM e relatórios para clientes, e vem com o RelatorAI, um assistente que responde perguntas sobre os números da tela e cita a origem de cada valor."
       },
       "highlight": {
-        "en": "All your paid media data in one place — a multi-tenant SaaS for marketing agencies",
-        "pt": "Todos os dados de mídia paga num lugar só — SaaS multi-tenant para agências de marketing"
+        "en": "Paid media, CRM and reporting in one product, with an AI analyst that cites its sources",
+        "pt": "Mídia paga, CRM e relatórios num produto só, com um analista de IA que cita as fontes"
       },
       "skills": [
+        "Next.js",
+        "TypeScript",
         "Bun",
         "Elysia",
-        "Next.js",
-        "Drizzle",
         "PostgreSQL",
+        "Drizzle",
         "Clerk",
-        "Cube.dev",
         "Fivetran",
-        "Stripe"
+        "Cube.dev",
+        "Stripe",
+        "LLM"
       ],
       "role": {
-        "en": "Product, design & engineering",
-        "pt": "Produto, design & engenharia"
+        "en": "Product, design and engineering",
+        "pt": "Produto, design e engenharia"
       },
       "areas": [
         "Product",
         "Interface",
         "Frontend",
         "Backend",
-        "Data"
+        "Data",
+        "AI"
       ],
       "caseStudy": {
         "context": {
-          "en": "Agencies managing paid media juggle Meta Ads, Google Ads and GA4 in separate tools. Relator Digital consolidates those sources into one performance view for agencies and their clients.",
-          "pt": "Agências que gerenciam mídia paga alternam entre Meta Ads, Google Ads e GA4 em ferramentas separadas. O Relator Digital consolida essas fontes numa única visão de performance para agências e seus clientes."
+          "en": "Marketing operations still end in spreadsheets: numbers copied from Meta Ads, Google Ads and GA4, pasted into decks, then explained again every week. Agencies do this for dozens of clients at once.",
+          "pt": "A operação de marketing ainda termina em planilha: números copiados do Meta Ads, Google Ads e GA4, colados em apresentações e explicados de novo toda semana. Agências fazem isso para dezenas de clientes ao mesmo tempo."
+        },
+        "problem": {
+          "en": "Each channel reports its own truth. CPA and ROAS change meaning between tools, CRM revenue rarely meets ad spend, and nobody can answer \"did the media pay off?\" without a manual export.",
+          "pt": "Cada canal reporta a própria verdade. CPA e ROAS mudam de sentido entre ferramentas, a receita do CRM quase nunca encontra o investimento em mídia e ninguém responde \"a mídia pagou?\" sem uma exportação manual."
+        },
+        "owned": {
+          "en": "The whole product, from positioning and interface design to data model, integrations, AI layer, billing and the marketing site. Workspaces, connections, clients, goals, dashboards, reports, site audit and RelatorAI are all modules of the same system.",
+          "pt": "O produto inteiro, do posicionamento e design de interface ao modelo de dados, integrações, camada de IA, cobrança e site de marketing. Workspaces, conexões, clientes, metas, dashboards, relatórios, site audit e RelatorAI são módulos do mesmo sistema."
         },
         "engineering": {
-          "en": "Multi-tenant by design, with two modes: agency (multiple workspaces per client) and company (single workspace). Campaign data is synced through Fivetran into a dedicated PostgreSQL warehouse and exposed through a typed Bun + Elysia API to the Next.js dashboards.",
-          "pt": "Multi-tenant desde a base, com dois modos: agência (vários workspaces por cliente) e empresa (workspace único). Os dados de campanha são sincronizados via Fivetran em um warehouse PostgreSQL dedicado e expostos por uma API tipada em Bun + Elysia para os dashboards em Next.js."
+          "en": "Custom OAuth for each provider with signed state and encrypted tokens. Campaign data is synced through Fivetran into a dedicated PostgreSQL warehouse and modeled with Drizzle, with Cube.dev as the semantic layer so a metric means the same thing on every screen. A typed Bun + Elysia API serves the Next.js app, Clerk handles organizations and roles, Stripe handles billing. The CRM view crosses HubSpot revenue with ad spend to compute real ROAS, and flags tracking gaps such as leads without origin. RelatorAI answers in the context of the page, reads the connected sources and shows where each number came from. Reports can be scheduled, shared by link, revoked and exported to PDF.",
+          "pt": "OAuth próprio para cada provedor com state assinado e tokens criptografados. Os dados de campanha são sincronizados via Fivetran para um warehouse PostgreSQL dedicado e modelados com Drizzle, com Cube.dev como camada semântica para que uma métrica signifique a mesma coisa em todas as telas. Uma API tipada em Bun + Elysia serve o app Next.js, o Clerk cuida de organizações e papéis e o Stripe da cobrança. A visão de CRM cruza a receita do HubSpot com o investimento em mídia para calcular o ROAS real e aponta falhas de rastreio, como leads sem origem. O RelatorAI responde no contexto da página, lê as fontes conectadas e mostra de onde veio cada número. Relatórios podem ser agendados, compartilhados por link, revogados e exportados em PDF."
         },
         "architecture": [
           [
@@ -382,6 +457,15 @@
             },
             {
               "label": "GA4"
+            },
+            {
+              "label": "HubSpot · RD Station"
+            }
+          ],
+          [
+            {
+              "label": "Custom OAuth",
+              "detail": "signed state · encrypted tokens"
             }
           ],
           [
@@ -403,13 +487,124 @@
           [
             {
               "label": "Elysia API",
-              "detail": "Bun"
+              "detail": "Bun · typed"
             }
           ],
           [
             {
-              "label": "Next.js dashboards",
-              "detail": "Clerk orgs · Stripe"
+              "label": "Dashboards · CRM · Reports",
+              "detail": "Next.js · Clerk orgs"
+            },
+            {
+              "label": "RelatorAI",
+              "detail": "answers with sources"
+            }
+          ]
+        ]
+      },
+      "gallery": [
+        "/screenshots/relator/dashboard.webp",
+        "/screenshots/relator/crm.webp",
+        "/screenshots/relator/relatorio.webp",
+        "/screenshots/relator/landing.webp"
+      ]
+    },
+    {
+      "id": "omnichat-connection",
+      "title": {
+        "en": "OmniChat Connection 2026",
+        "pt": "OmniChat Connection 2026"
+      },
+      "image": "/screenshots/connection/hero.webp",
+      "gallery": [
+        "/screenshots/connection/palestrantes.webp",
+        "/screenshots/connection/trilhas.webp",
+        "/screenshots/connection/ingresso.webp",
+        "/screenshots/connection/faq.webp"
+      ],
+      "url": "https://lp.omni.chat/eventos/connection",
+      "category": "PRODUCT",
+      "type": "Event platform · Growth",
+      "featured": true,
+      "year": "2026",
+      "role": {
+        "en": "Growth Web & AI Analyst. Digital strategy, landing page and data",
+        "pt": "Growth Web & AI Analyst. Estratégia digital, landing page e dados"
+      },
+      "areas": [
+        "Growth",
+        "Interface",
+        "Frontend",
+        "Martech",
+        "Analytics"
+      ],
+      "description": {
+        "en": "The landing page and digital strategy for OmniChat Connection 2026, the company's first proprietary event open to the market: one day in São Paulo about conversational AI on WhatsApp, with speakers from AWS, Google, Meta, Decathlon and Grupo Ri Happy.",
+        "pt": "A landing page e a estratégia digital do OmniChat Connection 2026, o primeiro evento proprietário da empresa aberto ao mercado: um dia em São Paulo sobre IA conversacional no WhatsApp, com palestrantes de AWS, Google, Meta, Decathlon e Grupo Ri Happy."
+      },
+      "highlight": {
+        "en": "Digital strategy, landing page and post-event data for OmniChat's first proprietary event",
+        "pt": "Estratégia digital, landing page e dados pós-evento do primeiro evento proprietário da OmniChat"
+      },
+      "skills": [
+        "HubSpot CMS",
+        "GTM",
+        "GA4",
+        "Meta Pixel",
+        "LinkedIn Insight",
+        "Google Ads",
+        "Contentsquare",
+        "Sympla"
+      ],
+      "caseStudy": {
+        "context": {
+          "en": "OmniChat Connection took place on September 17, 2026, at Welucci Gardens in São Paulo, with 250 seats. The agenda followed the conversational journey in three tracks: attraction (qualified leads), conversion (closed sales) and retention (active customers).",
+          "pt": "O OmniChat Connection aconteceu em 17 de setembro de 2026, no Welucci Gardens, em São Paulo, com 250 vagas. A agenda seguia a jornada conversacional em três trilhas: atração (lead mais qualificado), conversão (mais venda fechada) e retenção (cliente mais ativo)."
+        },
+        "problem": {
+          "en": "A first edition has no audience history. Tickets had to sell in batches with a hard cap, through paid media, while every speaker, track and batch change needed to reach the page fast.",
+          "pt": "Uma primeira edição não tem histórico de público. Os ingressos precisavam vender em lotes com teto fixo, via mídia paga, e cada palestrante, trilha e virada de lote tinha que chegar rápido à página."
+        },
+        "owned": {
+          "en": "The digital strategy and the event page on OmniChat's HubSpot: speaker grid with times and talks, the three tracks, ticket section with batch pricing and countdown, venue, FAQ and sponsorship call. After the event, the data retrospective of the campaign.",
+          "pt": "A estratégia digital e a página do evento no HubSpot da OmniChat: grade de palestrantes com horários e temas, as três trilhas, seção de ingresso com preço por lote e contagem regressiva, local, FAQ e chamada para patrocínio. Depois do evento, a retrospectiva de dados da campanha."
+        },
+        "engineering": {
+          "en": "Built on OmniChat's HubSpot CMS. Full-funnel instrumentation with Google Tag Manager, GA4, Google Ads, Meta Pixel, LinkedIn Insight and Contentsquare session analysis, with checkout handed off to Sympla. The layout keeps the ticket CTA and a batch countdown visible from every section.",
+          "pt": "Construída no HubSpot CMS da OmniChat. Instrumentação de funil completo com Google Tag Manager, GA4, Google Ads, Meta Pixel, LinkedIn Insight e análise de sessões no Contentsquare, com o checkout entregue à Sympla. O layout mantém o CTA de ingresso e a contagem do lote visíveis em todas as seções."
+        },
+        "architecture": [
+          [
+            {
+              "label": "Meta Ads"
+            },
+            {
+              "label": "Google Ads"
+            },
+            {
+              "label": "LinkedIn"
+            }
+          ],
+          [
+            {
+              "label": "Event page",
+              "detail": "HubSpot CMS"
+            }
+          ],
+          [
+            {
+              "label": "GTM",
+              "detail": "GA4 · Pixel · Insight"
+            },
+            {
+              "label": "Contentsquare",
+              "detail": "sessions"
+            }
+          ],
+          [
+            {
+              "label": "Sympla",
+              "detail": "checkout · batches"
             }
           ]
         ]
@@ -428,8 +623,8 @@
       "type": "Classifieds Platform",
       "featured": true,
       "highlight": {
-        "en": "Brazil's largest truck classifieds since 2021 — co-founded with MMA legend Wanderlei Silva",
-        "pt": "Maior classificados de caminhões do Brasil desde 2021 — co-fundado com Wanderlei Silva"
+        "en": "Brazil's largest truck classifieds since 2021, co-founded with MMA legend Wanderlei Silva",
+        "pt": "Maior classificados de caminhões do Brasil desde 2021, co-fundado com Wanderlei Silva"
       },
       "description": {
         "en": "Brazil's largest truck classifieds platform since 2021. Rebuilt from scratch with Next.js 14 (App Router), PostgreSQL + Drizzle ORM, Asaas checkout (PIX/boleto/card), geolocation search, protected contacts, seller dashboard and admin panel. Co-founded with Wanderlei Silva.",
@@ -446,8 +641,8 @@
       ],
       "year": "2025",
       "role": {
-        "en": "Lead developer — sole engineer",
-        "pt": "Desenvolvedor líder — único engenheiro"
+        "en": "Lead developer, sole engineer",
+        "pt": "Desenvolvedor líder, único engenheiro"
       },
       "areas": [
         "Product",
@@ -465,8 +660,8 @@
           "pt": "A plataforma rodava em WordPress hospedado na Hostinger, o que limitava busca, pagamentos, ferramentas para vendedores e a manutenção no longo prazo."
         },
         "owned": {
-          "en": "The complete technical rebuild as the sole engineer: architecture, planning, development, testing and deployment — including database modeling, checkout, seller dashboard, admin panel and automation scripts for listing workflows.",
-          "pt": "A reconstrução técnica completa como único engenheiro: arquitetura, planejamento, desenvolvimento, testes e deploy — incluindo modelagem de banco, checkout, dashboard do vendedor, painel admin e scripts de automação para o fluxo de anúncios."
+          "en": "The complete technical rebuild as the sole engineer: architecture, planning, development, testing and deployment, including database modeling, checkout, seller dashboard, admin panel and automation scripts for listing workflows.",
+          "pt": "A reconstrução técnica completa como único engenheiro: arquitetura, planejamento, desenvolvimento, testes e deploy, incluindo modelagem de banco, checkout, dashboard do vendedor, painel admin e scripts de automação para o fluxo de anúncios."
         },
         "engineering": {
           "en": "Next.js 14 App Router with SSR/ISR for SEO, PostgreSQL with Drizzle ORM, Sanity CMS for content, Asaas checkout (PIX, boleto and card), geolocation search and protected seller contacts. Infrastructure built from scratch with CI/CD pipelines and Azure Container Registry.",
@@ -551,8 +746,8 @@
       ],
       "caseStudy": {
         "context": {
-          "en": "On TRACTIAN's Growth team I owned core public web properties — tractian.com, Academy, Events and Careers — serving global B2B traffic.",
-          "pt": "No time de Growth da TRACTIAN fui responsável pelas principais propriedades web públicas — tractian.com, Academy, Events e Careers — com tráfego B2B global."
+          "en": "On TRACTIAN's Growth team I owned core public web properties, tractian.com, Academy, Events and Careers, serving global B2B traffic.",
+          "pt": "No time de Growth da TRACTIAN fui responsável pelas principais propriedades web públicas, tractian.com, Academy, Events e Careers, com tráfego B2B global."
         },
         "owned": {
           "en": "Industry category pages for energy/agriculture, automotive, mining, pulp & paper and chemical, delivered in pt-BR, en-US and es-MX with a consistent SEO structure and conversion-oriented content flow.",
@@ -601,6 +796,96 @@
       }
     },
     {
+      "id": "drumlab",
+      "title": {
+        "en": "DrumLab",
+        "pt": "DrumLab"
+      },
+      "image": "/screenshots/drumlab/practice.webp",
+      "gallery": [
+        "/screenshots/drumlab/home.webp"
+      ],
+      "url": "https://escoladobatera.moitinho.dev",
+      "category": "PRODUCT",
+      "type": "Side project · Music practice app",
+      "featured": true,
+      "role": {
+        "en": "Personal project. Product, design and engineering",
+        "pt": "Projeto pessoal. Produto, design e engenharia"
+      },
+      "areas": [
+        "Product",
+        "Interface",
+        "Frontend",
+        "Audio"
+      ],
+      "description": {
+        "en": "A practice app for drummers, built for my own practice: paste a YouTube or Spotify link or upload a score, and the tempo is detected, the rudiments appear hand by hand and the microphone counts your strokes.",
+        "pt": "Um app de prática para bateristas, feito para a minha própria prática: cole um link do YouTube ou do Spotify ou suba uma partitura, e o andamento é detectado, os rudimentos aparecem mão a mão e o microfone conta suas batidas."
+      },
+      "highlight": {
+        "en": "Music, score and metronome in the same time, with microphone assessment",
+        "pt": "Música, partitura e metrônomo no mesmo tempo, com avaliação pelo microfone"
+      },
+      "skills": [
+        "Next.js",
+        "TypeScript",
+        "Clerk"
+      ],
+      "caseStudy": {
+        "context": {
+          "en": "I play drums. Practicing means juggling a metronome app, a song on another tab and a score on paper, and none of them know about each other.",
+          "pt": "Eu toco bateria. Praticar significa alternar entre um app de metrônomo, a música em outra aba e a partitura no papel, e nenhum deles conversa com o outro."
+        },
+        "owned": {
+          "en": "Everything. A practice screen with YouTube, Spotify and score inputs; a metronome from tap tempo to halving and doubling, with time signatures (4/4, 3/4, 2/4, 6/8) and subdivisions from quarter notes to sextuplets; rudiments shown as R and L per beat; and separate student and teacher areas.",
+          "pt": "Tudo. Uma tela de prática com entradas de YouTube, Spotify e partitura; um metrônomo com tap tempo, dividir e dobrar, fórmulas de compasso (4/4, 3/4, 2/4, 6/8) e subdivisões de semínima a sextina; rudimentos mostrados como R e L em cada tempo; e áreas separadas para aluno e professor."
+        },
+        "engineering": {
+          "en": "A Next.js app. The microphone assessment records one count-in bar and then eight measured bars of your playing. Clerk handles the student and teacher accounts.",
+          "pt": "Um app em Next.js. A avaliação por microfone grava um compasso de contagem e depois oito compassos da sua execução. O Clerk cuida das contas de aluno e professor."
+        },
+        "architecture": [
+          [
+            {
+              "label": "YouTube"
+            },
+            {
+              "label": "Spotify"
+            },
+            {
+              "label": "Score"
+            }
+          ],
+          [
+            {
+              "label": "Tempo detection"
+            }
+          ],
+          [
+            {
+              "label": "Metronome",
+              "detail": "tap · ÷2 ×2 · subdivisions"
+            },
+            {
+              "label": "Rudiments",
+              "detail": "R / L grid"
+            }
+          ],
+          [
+            {
+              "label": "Mic assessment",
+              "detail": "1 + 8 bars"
+            },
+            {
+              "label": "Student · Teacher",
+              "detail": "Clerk"
+            }
+          ]
+        ]
+      }
+    },
+    {
       "id": "clinimais",
       "title": {
         "en": "Clinimais",
@@ -612,8 +897,8 @@
       "type": "Telemedicine Platform",
       "featured": true,
       "highlight": {
-        "en": "Enterprise telemedicine platform — HIPAA/LGPD compliant with Twilio Video and real-time chat",
-        "pt": "Plataforma corporativa de telemedicina — conforme HIPAA/LGPD com Twilio Video e chat em tempo real"
+        "en": "Enterprise telemedicine platform, HIPAA/LGPD compliant with Twilio Video and real-time chat",
+        "pt": "Plataforma corporativa de telemedicina, conforme HIPAA/LGPD com Twilio Video e chat em tempo real"
       },
       "description": {
         "en": "Enterprise telemedicine platform connecting patients with healthcare professionals through secure teleconsultations, fully compliant with Brazilian regulations (CFM, LGPD) and international standards (HIPAA). Features video teleconsultations with Twilio Video, robust appointment scheduling, online payments via Pagar.me (PIX, Credit Card, Boleto), real-time chat with Azure SignalR, and secure authentication with Azure AD B2C + NextAuth v5.",
@@ -693,7 +978,11 @@
               "detail": "encrypted records"
             }
           ]
-        ]
+        ],
+        "problem": {
+          "en": "Telemedicine in Brazil has to meet CFM Resolution 2.314/2022 and LGPD. Video, chat, payments and medical records each carry their own security and availability requirements.",
+          "pt": "A telemedicina no Brasil precisa cumprir a Resolução CFM 2.314/2022 e a LGPD. Vídeo, chat, pagamentos e prontuários têm, cada um, requisitos próprios de segurança e disponibilidade."
+        }
       }
     },
     {
@@ -709,8 +998,8 @@
       "type": "Multi-tenant SaaS",
       "featured": true,
       "highlight": {
-        "en": "Multi-tenant analytics platform — Google Ads, Meta Ads & GA4 in one place",
-        "pt": "Plataforma analytics multi-tenant — Google Ads, Meta Ads & GA4 em um só lugar"
+        "en": "Multi-tenant analytics platform, Google Ads, Meta Ads & GA4 in one place",
+        "pt": "Plataforma analytics multi-tenant, Google Ads, Meta Ads & GA4 em um só lugar"
       },
       "description": {
         "en": "Multi-tenant marketing analytics platform built from scratch. Each agency creates client workspaces with isolated dashboards. Integrates Google Ads, Meta Ads, and GA4 data sources with real-time sync. Custom proprietary user tracking SDK published to npm. Role-based access control, data source management, and campaign performance analysis across channels.",
@@ -749,8 +1038,8 @@
           "pt": "Um produto martech interno para uma agência de performance: cada agência cria workspaces de clientes com dashboards isolados."
         },
         "engineering": {
-          "en": "Google Ads, Meta Ads and GA4 integrations with real-time sync, role-based access control, data source management and cross-channel campaign analysis — plus a proprietary user-tracking SDK published to npm.",
-          "pt": "Integrações com Google Ads, Meta Ads e GA4 com sincronização em tempo real, controle de acesso por papéis, gestão de fontes de dados e análise de campanhas entre canais — além de um SDK proprietário de rastreamento de usuários publicado no npm."
+          "en": "Google Ads, Meta Ads and GA4 integrations with real-time sync, role-based access control, data source management and cross-channel campaign analysis, plus a proprietary user-tracking SDK published to npm.",
+          "pt": "Integrações com Google Ads, Meta Ads e GA4 com sincronização em tempo real, controle de acesso por papéis, gestão de fontes de dados e análise de campanhas entre canais, além de um SDK proprietário de rastreamento de usuários publicado no npm."
         },
         "architecture": [
           [
@@ -786,7 +1075,76 @@
               "detail": "npm"
             }
           ]
-        ]
+        ],
+        "problem": {
+          "en": "Agency clients spent across Google Ads, Meta Ads and GA4 and received performance in scattered exports. The agency needed one place to show each client only their own data.",
+          "pt": "Clientes da agência investiam em Google Ads, Meta Ads e GA4 e recebiam a performance em exportações espalhadas. A agência precisava de um lugar único que mostrasse a cada cliente apenas os próprios dados."
+        },
+        "owned": {
+          "en": "Architecture and delivery as tech lead: the workspace model, data source management, role-based access, cross-channel dashboards and the tracking SDK.",
+          "pt": "Arquitetura e entrega como tech lead: o modelo de workspaces, a gestão de fontes de dados, o controle de acesso por papéis, os dashboards entre canais e o SDK de rastreamento."
+        }
+      }
+    },
+    {
+      "id": "malu-eco-lodge",
+      "title": {
+        "en": "Malu Eco Lodge",
+        "pt": "Malu Eco Lodge"
+      },
+      "image": "/screenshots/malu/hero.webp",
+      "gallery": [
+        "/screenshots/malu/estrutura.webp",
+        "/screenshots/malu/quartos.webp",
+        "/screenshots/malu/experiencia.webp",
+        "/screenshots/malu/galeria.webp"
+      ],
+      "url": "https://pousadamaluecolodge.com.br",
+      "category": "WEB DEVELOPMENT",
+      "type": "Hospitality website",
+      "featured": true,
+      "year": "2026",
+      "role": {
+        "en": "Design and development",
+        "pt": "Design e desenvolvimento"
+      },
+      "areas": [
+        "Interface",
+        "Frontend",
+        "SEO"
+      ],
+      "description": {
+        "en": "Website for Malu Eco Lodge, a nine-room guesthouse in Vila do Bonete, Ilhabela, a traditional community reachable only by trail or by sea.",
+        "pt": "Site da Malu Eco Lodge, pousada de nove quartos na Vila do Bonete, em Ilhabela, uma comunidade tradicional que só se alcança por trilha ou pelo mar."
+      },
+      "highlight": {
+        "en": "A guesthouse site where getting there is part of the story",
+        "pt": "Um site de pousada em que chegar faz parte da história"
+      },
+      "skills": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "Cloudflare",
+        "SEO"
+      ],
+      "caseStudy": {
+        "context": {
+          "en": "Bonete has no cars. Guests arrive on a 12 to 14 km trail through the Atlantic Forest or by boat from São Sebastião or Perequê, which makes the trip itself the first thing people ask about.",
+          "pt": "No Bonete não há carros. O hóspede chega por uma trilha de 12 a 14 km pela Mata Atlântica ou de barco saindo de São Sebastião ou do Perequê, e por isso a viagem é a primeira coisa que as pessoas perguntam."
+        },
+        "problem": {
+          "en": "The lodge depended on direct messages to explain rooms, amenities and access. It needed a page that answers those questions and sends ready-to-book guests straight to WhatsApp.",
+          "pt": "A pousada dependia de mensagens diretas para explicar quartos, estrutura e acesso. Precisava de uma página que respondesse essas dúvidas e mandasse quem já quer reservar direto para o WhatsApp."
+        },
+        "owned": {
+          "en": "Design and build of the whole site: the editorial serif identity, the lodge story, amenities, rooms, a complete how-to-get-there guide with trail and boat options (distance, duration, level), gallery, Google rating and direct booking calls.",
+          "pt": "Design e construção do site inteiro: a identidade editorial com serifa, a história da pousada, estrutura, quartos, um guia completo de como chegar com as opções de trilha e barco (distância, duração, nível), galeria, avaliação do Google e chamadas diretas para reserva."
+        },
+        "engineering": {
+          "en": "A lightweight static site served through Cloudflare, with SEO metadata written for \"pousada no Bonete\" searches, a skip link and accessible navigation, and WhatsApp as the booking channel from every section.",
+          "pt": "Um site estático leve servido pela Cloudflare, com metadados de SEO escritos para buscas por \"pousada no Bonete\", skip link e navegação acessível, e o WhatsApp como canal de reserva em todas as seções."
+        }
       }
     },
     {
@@ -800,14 +1158,14 @@
       "url": "https://liveacademia.m2z.com.br",
       "category": "WEB DEVELOPMENT",
       "type": "Fitness / Headless CMS",
-      "featured": true,
+      "featured": false,
       "highlight": {
-        "en": "Gym chain platform with Sanity CMS — per-unit plan filtering and integrated checkout",
-        "pt": "Plataforma de rede de academias com Sanity CMS — filtro de planos por unidade e checkout integrado"
+        "en": "Gym chain platform with Sanity CMS, per-unit plan filtering and integrated checkout",
+        "pt": "Plataforma de rede de academias com Sanity CMS, filtro de planos por unidade e checkout integrado"
       },
       "description": {
-        "en": "The largest gym chain in Manaus. Built with Sanity CMS integration to filter and manage gym plans per unit — data comes from their internal system, is editable in Sanity, and displays with live preview. Features integrated checkout directly on the site. Content editors manage plans, pricing and unit-specific offerings without touching code.",
-        "pt": "A maior rede de academias de Manaus. Construído com integração Sanity CMS para filtrar e gerenciar planos por unidade — dados vêm do sistema interno, são editáveis no Sanity e exibidos com preview ao vivo. Checkout integrado diretamente no site. Editores de conteúdo gerenciam planos, preços e ofertas por unidade sem tocar no código."
+        "en": "The largest gym chain in Manaus. Built with Sanity CMS integration to filter and manage gym plans per unit, data comes from their internal system, is editable in Sanity, and displays with live preview. Features integrated checkout directly on the site. Content editors manage plans, pricing and unit-specific offerings without touching code.",
+        "pt": "A maior rede de academias de Manaus. Construído com integração Sanity CMS para filtrar e gerenciar planos por unidade, dados vêm do sistema interno, são editáveis no Sanity e exibidos com preview ao vivo. Checkout integrado diretamente no site. Editores de conteúdo gerenciam planos, preços e ofertas por unidade sem tocar no código."
       },
       "skills": [
         "Next.js",
@@ -831,8 +1189,8 @@
           "pt": "Cada unidade tem seus próprios planos, preços e promoções, e o time de marketing precisava atualizar tudo sem depender de desenvolvedores."
         },
         "engineering": {
-          "en": "Plan data comes from the network's internal system, is editable in Sanity and rendered on the site with live preview — when an editor changes a price, they see it instantly before publishing. Checkout is integrated directly on the site.",
-          "pt": "Os dados dos planos vêm do sistema interno da rede, são editáveis no Sanity e renderizados no site com live preview — quando um editor muda um preço, vê a alteração na hora antes de publicar. O checkout é integrado direto no site."
+          "en": "Plan data comes from the network's internal system, is editable in Sanity and rendered on the site with live preview, when an editor changes a price, they see it instantly before publishing. Checkout is integrated directly on the site.",
+          "pt": "Os dados dos planos vêm do sistema interno da rede, são editáveis no Sanity e renderizados no site com live preview, quando um editor muda um preço, vê a alteração na hora antes de publicar. O checkout é integrado direto no site."
         },
         "architecture": [
           [
@@ -855,7 +1213,15 @@
               "label": "Checkout"
             }
           ]
-        ]
+        ],
+        "owned": {
+          "en": "The site and its content model: plans per unit, prices and promotions editable in Sanity, live preview and the integrated checkout.",
+          "pt": "O site e o modelo de conteúdo: planos por unidade, preços e promoções editáveis no Sanity, live preview e o checkout integrado."
+        }
+      },
+      "role": {
+        "en": "Web development at NineTwo Performance",
+        "pt": "Desenvolvimento web na NineTwo Performance"
       }
     },
     {
@@ -869,10 +1235,10 @@
       "url": "https://silverpanda.moitinho.dev",
       "category": "WEB DEVELOPMENT",
       "type": "Music / Digital Presskit",
-      "featured": true,
+      "featured": false,
       "highlight": {
-        "en": "Digital presskit for DJ duo Silver Panda — 3M+ monthly Spotify listeners",
-        "pt": "Presskit digital para a dupla Silver Panda — 3M+ ouvintes mensais no Spotify"
+        "en": "Digital presskit for DJ duo Silver Panda, 3M+ monthly Spotify listeners",
+        "pt": "Presskit digital para a dupla Silver Panda, 3M+ ouvintes mensais no Spotify"
       },
       "description": {
         "en": "Presskit digital for the Brazilian and Israeli DJ duo, Leonardo and Shalomi Berg: Silver Panda. 3 million monthly listeners on Spotify.",
@@ -893,7 +1259,49 @@
         "/screenshots/silverpanda_frames/frame_003.png",
         "/screenshots/silverpanda_frames/frame_007.png",
         "/screenshots/silverpanda_frames/frame_011.png"
-      ]
+      ],
+      "year": "2023",
+      "role": {
+        "en": "Design and development",
+        "pt": "Design e desenvolvimento"
+      },
+      "caseStudy": {
+        "context": {
+          "en": "Silver Panda is the Brazilian and Israeli DJ duo of Leonardo and Shalomi Berg, with around 3 million monthly listeners on Spotify.",
+          "pt": "O Silver Panda é o duo de DJs brasileiro e israelense de Leonardo e Shalomi Berg, com cerca de 3 milhões de ouvintes mensais no Spotify."
+        },
+        "problem": {
+          "en": "Promoters and press need the same material every time: releases, tour dates, bio, photos and technical rider. A PDF press kit goes stale after every release.",
+          "pt": "Contratantes e imprensa pedem sempre o mesmo material: lançamentos, agenda, bio, fotos e rider técnico. Um press kit em PDF fica velho a cada lançamento."
+        },
+        "owned": {
+          "en": "A digital press kit designed around the duo's show visuals, with music, tour, videos, press, promo, shop, social and bio sections, plus the 2023 EPK artwork.",
+          "pt": "Um press kit digital desenhado a partir da estética dos shows do duo, com seções de música, agenda, vídeos, imprensa, promo, loja, redes e bio, além da arte do EPK de 2023."
+        },
+        "engineering": {
+          "en": "Content lives in Strapi so the team updates dates and releases without a developer, and the Spotify API keeps the music section current.",
+          "pt": "O conteúdo fica no Strapi para que a equipe atualize datas e lançamentos sem desenvolvedor, e a API do Spotify mantém a seção de música atualizada."
+        },
+        "architecture": [
+          [
+            {
+              "label": "Strapi CMS",
+              "detail": "tour · press · bio"
+            }
+          ],
+          [
+            {
+              "label": "Press kit site"
+            }
+          ],
+          [
+            {
+              "label": "Spotify API",
+              "detail": "releases"
+            }
+          ]
+        ]
+      }
     },
     {
       "id": "23",
@@ -908,8 +1316,8 @@
       "type": "News Platform",
       "featured": false,
       "highlight": {
-        "en": "Full news platform with Sanity CMS — location-based articles and regional ad system",
-        "pt": "Plataforma de notícias completa com Sanity CMS — artigos por localização e sistema de ads regional"
+        "en": "Full news platform with Sanity CMS, location-based articles and regional ad system",
+        "pt": "Plataforma de notícias completa com Sanity CMS, artigos por localização e sistema de ads regional"
       },
       "description": {
         "en": "Full-featured news platform built with Next.js and fully integrated with Sanity CMS. Location-based news delivery shows articles relevant to the user's region. Custom regional advertising system allowing targeted ad placements by geographic area. Covers politics, economy, sports, culture, health and agriculture with real-time content management.",
@@ -921,7 +1329,52 @@
         "TypeScript",
         "Geolocation",
         "Ad System"
-      ]
+      ],
+      "role": {
+        "en": "Web development, delivered through the M2Z Creative partnership",
+        "pt": "Desenvolvimento web, entregue pela parceria com a M2Z Creative"
+      },
+      "areas": [
+        "Interface",
+        "Frontend",
+        "CMS"
+      ],
+      "caseStudy": {
+        "context": {
+          "en": "RWTV is a regional news portal covering politics, economy, sports, culture, health and agriculture.",
+          "pt": "A RWTV é um portal de notícias regional que cobre política, economia, esportes, cultura, saúde e agronegócio."
+        },
+        "owned": {
+          "en": "A full news platform: editorial sections, article pages, location-based news that shows stories relevant to the reader's region, and a regional advertising system that places ads by geographic area.",
+          "pt": "Uma plataforma de notícias completa: editorias, páginas de matéria, notícias por localização que mostram o que é relevante para a região do leitor e um sistema de anúncios regionais que posiciona a publicidade por área geográfica."
+        },
+        "engineering": {
+          "en": "Next.js with Sanity CMS for real-time editorial publishing. Geolocation decides which regional stories and ad slots each reader sees.",
+          "pt": "Next.js com Sanity CMS para publicação editorial em tempo real. A geolocalização decide quais notícias regionais e espaços de anúncio cada leitor vê."
+        },
+        "architecture": [
+          [
+            {
+              "label": "Editors",
+              "detail": "Sanity Studio"
+            }
+          ],
+          [
+            {
+              "label": "Next.js",
+              "detail": "news pages"
+            }
+          ],
+          [
+            {
+              "label": "Geolocation"
+            },
+            {
+              "label": "Regional ads"
+            }
+          ]
+        ]
+      }
     },
     {
       "id": "20",
@@ -949,6 +1402,53 @@
       "highlight": {
         "en": "Headless CMS with integrated sales funnel for books, courses and mentoring",
         "pt": "CMS headless com funil de vendas integrado para livros, cursos e mentoria"
+      },
+      "role": {
+        "en": "Web development at NineTwo Performance",
+        "pt": "Desenvolvimento web na NineTwo Performance"
+      },
+      "areas": [
+        "Interface",
+        "Frontend",
+        "CMS",
+        "E-commerce"
+      ],
+      "caseStudy": {
+        "context": {
+          "en": "Roberto Navarro leads the Instituto Coaching Financeiro, with over 30 years in financial education, 1.5 million people impacted, programs like LCF Mentoring and Método TF, and in-person events.",
+          "pt": "Roberto Navarro lidera o Instituto Coaching Financeiro, com mais de 30 anos em educação financeira, 1,5 milhão de pessoas impactadas, programas como LCF Mentoring e Método TF e eventos presenciais."
+        },
+        "owned": {
+          "en": "The institutional platform and its sales funnel: programs catalog, mentoring pages, events, and e-commerce for books, online courses and mentoring with secure checkout.",
+          "pt": "A plataforma institucional e o funil de vendas: catálogo de formações, páginas de mentoria, eventos e e-commerce de livros, cursos online e mentorias com checkout seguro."
+        },
+        "engineering": {
+          "en": "Built with Payload CMS so the team has full autonomy over content, with Next.js and Tailwind CSS on the front end and GTM and Meta Pixel for campaign tracking.",
+          "pt": "Construída com Payload CMS para que a equipe tenha autonomia total sobre o conteúdo, com Next.js e Tailwind CSS no front-end e GTM e Meta Pixel para rastrear campanhas."
+        },
+        "architecture": [
+          [
+            {
+              "label": "Payload CMS",
+              "detail": "programs · events"
+            }
+          ],
+          [
+            {
+              "label": "Next.js",
+              "detail": "site + funnel"
+            }
+          ],
+          [
+            {
+              "label": "Checkout",
+              "detail": "books · courses · mentoring"
+            },
+            {
+              "label": "GTM · Pixel"
+            }
+          ]
+        ]
       }
     },
     {
@@ -970,7 +1470,30 @@
         "Next.js",
         "SPA",
         "React"
-      ]
+      ],
+      "role": {
+        "en": "Web development",
+        "pt": "Desenvolvimento web"
+      },
+      "areas": [
+        "Interface",
+        "Frontend",
+        "Motion"
+      ],
+      "caseStudy": {
+        "context": {
+          "en": "G.O. UP Company is a growth agency focused on paid traffic, digital positioning and consulting, with its own method (OPV).",
+          "pt": "A G.O. UP Company é uma agência de crescimento focada em tráfego pago, posicionamento digital e consultoria, com método próprio (OPV)."
+        },
+        "owned": {
+          "en": "The agency site: a problem-led narrative (\"is your company stuck at the same level?\"), services, client results, the OPV method, blog and landing pages.",
+          "pt": "O site da agência: uma narrativa guiada pelos problemas do cliente (\"sua empresa está travada no mesmo patamar?\"), serviços, resultados de clientes, o método OPV, blog e landing pages."
+        },
+        "engineering": {
+          "en": "Next.js with SPA-style navigation, a WebGL canvas in the hero and WhatsApp as the main lead channel.",
+          "pt": "Next.js com navegação estilo SPA, um canvas WebGL no hero e o WhatsApp como principal canal de lead."
+        }
+      }
     },
     {
       "id": "1",
@@ -984,12 +1507,12 @@
       "type": "Design & Photography",
       "featured": true,
       "highlight": {
-        "en": "Comprehensive press kit for artist Welker — photography, biography and tour assets",
-        "pt": "Press kit completo para o artista Welker — fotografia, biografia e materiais de turnê"
+        "en": "Comprehensive press kit for artist Welker, photography, biography and tour assets",
+        "pt": "Press kit completo para o artista Welker, fotografia, biografia e materiais de turnê"
       },
       "description": {
-        "en": "Comprehensive press kit for artist Welker — includes biography, high‑res photography, press images and tour assets used for media outreach and promotional campaigns.",
-        "pt": "Comprehensive press kit for artist Welker — includes biography, high‑res photography, press images and tour assets used for media outreach and promotional campaigns."
+        "en": "Comprehensive press kit for artist Welker, includes biography, high‑res photography, press images and tour assets used for media outreach and promotional campaigns.",
+        "pt": "Comprehensive press kit for artist Welker, includes biography, high‑res photography, press images and tour assets used for media outreach and promotional campaigns."
       },
       "skills": [
         "Photography",
@@ -998,8 +1521,22 @@
       ],
       "year": "2024",
       "role": {
-        "en": "Design",
-        "pt": "Design"
+        "en": "Graphic design",
+        "pt": "Design gráfico"
+      },
+      "areas": [
+        "Graphic design",
+        "Branding"
+      ],
+      "caseStudy": {
+        "context": {
+          "en": "Welker is a DJ and producer. The 2024 edition of his press kit had to support media outreach and promotional campaigns.",
+          "pt": "Welker é DJ e produtor. A edição 2024 do press kit precisava apoiar a divulgação para a imprensa e as campanhas promocionais."
+        },
+        "owned": {
+          "en": "The complete EPK: biography, high-resolution photography, press images and tour assets, designed in Photoshop, InDesign and Illustrator.",
+          "pt": "O EPK completo: biografia, fotografia em alta resolução, imagens de imprensa e materiais de turnê, desenhados em Photoshop, InDesign e Illustrator."
+        }
       }
     },
     {
@@ -1018,8 +1555,8 @@
         "pt": "Identidade visual completa para campeonato internacional de beach tennis sancionado pela ITF"
       },
       "description": {
-        "en": "Visual identity and promotional campaign for the World BT Rio Brilhante ITF event — posters, social cards and print media designed to increase event visibility and ticket sales.",
-        "pt": "Identidade visual e campanha promocional para o evento World BT Rio Brilhante ITF — cartazes, cards para redes sociais e mídia impressa para aumentar a visibilidade e venda de ingressos."
+        "en": "Visual identity and promotional campaign for the World BT Rio Brilhante ITF event, posters, social cards and print media designed to increase event visibility and ticket sales.",
+        "pt": "Identidade visual e campanha promocional para o evento World BT Rio Brilhante ITF, cartazes, cards para redes sociais e mídia impressa para aumentar a visibilidade e venda de ingressos."
       },
       "skills": [
         "Advertising",
@@ -1028,8 +1565,22 @@
       ],
       "year": "2024",
       "role": {
-        "en": "Design",
-        "pt": "Design"
+        "en": "Graphic design",
+        "pt": "Design gráfico"
+      },
+      "areas": [
+        "Graphic design",
+        "Branding"
+      ],
+      "caseStudy": {
+        "context": {
+          "en": "From August 14 to 18, 2024, Rio Brilhante hosted a stage of the ITF Beach Tennis World Tour, with support from the municipal government.",
+          "pt": "De 14 a 18 de agosto de 2024, Rio Brilhante recebeu uma etapa do ITF Beach Tennis World Tour, com apoio da prefeitura."
+        },
+        "owned": {
+          "en": "Through Inspirare Mídia: the visual identity and promotional campaign, posters, social cards and print media, with marketing and audiovisual work alongside the Mato Grosso do Sul teams.",
+          "pt": "Pela Inspirare Mídia: a identidade visual e a campanha promocional, cartazes, cards para redes e materiais impressos, com marketing e audiovisual ao lado das equipes de Mato Grosso do Sul."
+        }
       }
     },
     {
@@ -1044,8 +1595,8 @@
       "type": "Graphic Design",
       "featured": false,
       "description": {
-        "en": "Electronic press kit (EPK) and promotional package for Silver Panda — includes release artwork, EPK PDF and social visuals for the 2023 campaign.",
-        "pt": "Electronic press kit (EPK) and promotional package for Silver Panda — includes release artwork, EPK PDF and social visuals for the 2023 campaign."
+        "en": "Electronic press kit (EPK) and promotional package for Silver Panda, includes release artwork, EPK PDF and social visuals for the 2023 campaign.",
+        "pt": "Electronic press kit (EPK) and promotional package for Silver Panda, includes release artwork, EPK PDF and social visuals for the 2023 campaign."
       },
       "skills": [
         "Graphic Design",
@@ -1053,8 +1604,22 @@
       ],
       "year": "2023",
       "role": {
-        "en": "Design",
-        "pt": "Design"
+        "en": "Graphic design",
+        "pt": "Design gráfico"
+      },
+      "areas": [
+        "Graphic design",
+        "Branding"
+      ],
+      "caseStudy": {
+        "context": {
+          "en": "The 2023 campaign of the DJ duo Silver Panda.",
+          "pt": "A campanha de 2023 do duo de DJs Silver Panda."
+        },
+        "owned": {
+          "en": "The EPK and promotional package: release artwork, the EPK PDF and social visuals.",
+          "pt": "O EPK e o pacote promocional: arte de lançamento, o EPK em PDF e peças para redes."
+        }
       }
     },
     {
@@ -1069,15 +1634,33 @@
       "type": "Design & Development",
       "featured": false,
       "description": {
-        "en": "Responsive website for artist Welker — landing pages for press, tour dates and streaming links, optimized for mobile and SEO.",
-        "pt": "Responsive website for artist Welker — landing pages for press, tour dates and streaming links, optimized for mobile and SEO."
+        "en": "Responsive website for artist Welker, landing pages for press, tour dates and streaming links, optimized for mobile and SEO.",
+        "pt": "Responsive website for artist Welker, landing pages for press, tour dates and streaming links, optimized for mobile and SEO."
       },
       "skills": [
         "Web Design",
         "Photography",
         "Next.js"
       ],
-      "year": "2025"
+      "year": "2025",
+      "role": {
+        "en": "Design and development",
+        "pt": "Design e desenvolvimento"
+      },
+      "caseStudy": {
+        "context": {
+          "en": "The website for DJ Welker.",
+          "pt": "O site do DJ Welker."
+        },
+        "owned": {
+          "en": "Landing pages for press, tour dates and streaming links, designed in Illustrator, Figma and Photoshop and built mobile first.",
+          "pt": "Landing pages para imprensa, agenda e links de streaming, desenhadas em Illustrator, Figma e Photoshop e construídas mobile first."
+        },
+        "engineering": {
+          "en": "Next.js with Tailwind CSS, optimized for mobile and SEO.",
+          "pt": "Next.js com Tailwind CSS, otimizado para mobile e SEO."
+        }
+      }
     },
     {
       "id": "5",
@@ -1091,8 +1674,8 @@
       "type": "Music Artwork",
       "featured": true,
       "highlight": {
-        "en": "Single cover art for Berg — 1.2M+ Spotify streams",
-        "pt": "Capa de single para Berg — 1.2M+ streams no Spotify"
+        "en": "Single cover art for Berg, 1.2M+ Spotify streams",
+        "pt": "Capa de single para Berg, 1.2M+ streams no Spotify"
       },
       "description": {
         "en": "Single cover art design for 'Universe' by Berg (2023). Artwork created for streaming platforms and social promotion. Metrics: 1.202.000 Spotify streams.",
@@ -1105,8 +1688,22 @@
       ],
       "year": "2023",
       "role": {
-        "en": "Design",
-        "pt": "Design"
+        "en": "Graphic design",
+        "pt": "Design gráfico"
+      },
+      "areas": [
+        "Graphic design",
+        "Branding"
+      ],
+      "caseStudy": {
+        "context": {
+          "en": "\"Universe\" is a 2023 single by Berg, one half of Silver Panda.",
+          "pt": "\"Universe\" é um single de 2023 do Berg, metade do Silver Panda."
+        },
+        "owned": {
+          "en": "The single cover for streaming platforms and social promotion. The track passed 1.2 million Spotify streams.",
+          "pt": "A capa do single para plataformas de streaming e divulgação em redes. A faixa passou de 1,2 milhão de streams no Spotify."
+        }
       }
     },
     {
@@ -1127,7 +1724,48 @@
       "skills": [
         "Next.js",
         "Tailwind Cross-platform"
-      ]
+      ],
+      "role": {
+        "en": "Web development at NineTwo Performance",
+        "pt": "Desenvolvimento web na NineTwo Performance"
+      },
+      "areas": [
+        "Interface",
+        "Frontend"
+      ],
+      "caseStudy": {
+        "context": {
+          "en": "Motin Films is a B2B audiovisual production company in Curitiba, with made-to-measure films (Motin Projects) and a recurring content operation (Motin Content).",
+          "pt": "A Motin Films é uma produtora audiovisual B2B de Curitiba, com filmes sob medida (Motin Projects) e uma operação de conteúdo recorrente (Motin Content)."
+        },
+        "owned": {
+          "en": "A site that sells a way of working, not a reel: the brief-first process, the two service models, film types (institutional, product, process, case, advertising) and client cases.",
+          "pt": "Um site que vende um jeito de trabalhar, não só um portfólio: o processo que começa pelo objetivo do filme, os dois modelos de serviço, os tipos de filme (institucional, produto, processo, case, publicitário) e os cases de clientes."
+        },
+        "engineering": {
+          "en": "Next.js with full lead tracking through GTM, GA4, Meta Pixel and RD Station.",
+          "pt": "Next.js com rastreamento completo de leads via GTM, GA4, Meta Pixel e RD Station."
+        },
+        "architecture": [
+          [
+            {
+              "label": "Next.js"
+            }
+          ],
+          [
+            {
+              "label": "GTM",
+              "detail": "GA4 · Pixel"
+            }
+          ],
+          [
+            {
+              "label": "RD Station",
+              "detail": "leads"
+            }
+          ]
+        ]
+      }
     },
     {
       "id": "7",
@@ -1147,7 +1785,29 @@
       "skills": [
         "Next.js",
         "React"
-      ]
+      ],
+      "role": {
+        "en": "Web development at NineTwo Performance",
+        "pt": "Desenvolvimento web na NineTwo Performance"
+      },
+      "areas": [
+        "Interface",
+        "Frontend"
+      ],
+      "caseStudy": {
+        "context": {
+          "en": "Metal Carbon Hub recycles and processes ferrous scrap, positioned around the circular economy and ESG practices.",
+          "pt": "A Metal Carbon Hub recicla e processa sucata ferrosa, com posicionamento em economia circular e práticas ESG."
+        },
+        "owned": {
+          "en": "The institutional site with two clear paths, become a supplier or become a client, plus sustainability, technology and correct disposal sections.",
+          "pt": "O site institucional com dois caminhos claros, seja fornecedor ou seja cliente, além das seções de sustentabilidade, tecnologia e destinação correta."
+        },
+        "engineering": {
+          "en": "Next.js deployed on Vercel.",
+          "pt": "Next.js com deploy na Vercel."
+        }
+      }
     },
     {
       "id": "8",
@@ -1167,7 +1827,29 @@
       "skills": [
         "Next.js",
         "React"
-      ]
+      ],
+      "role": {
+        "en": "Web development",
+        "pt": "Desenvolvimento web"
+      },
+      "areas": [
+        "Interface",
+        "Frontend"
+      ],
+      "caseStudy": {
+        "context": {
+          "en": "Autosocorro Nobre runs a 24-hour towing service in Ortigueira with its own fleet and yard.",
+          "pt": "O Autosocorro Nobre opera guincho 24 horas em Ortigueira, com frota e pátio próprios."
+        },
+        "owned": {
+          "en": "A site built for the moment of need: services (24h towing, light vehicles, rescue, removal and transport), reasons to choose, fleet gallery and a WhatsApp call to action on every screen.",
+          "pt": "Um site pensado para o momento da urgência: serviços (guincho 24h, reboque de leves, resgate, remoção e transporte), motivos para escolher, galeria da frota e chamada para WhatsApp em todas as telas."
+        },
+        "engineering": {
+          "en": "Next.js on Vercel, fast on mobile networks, with WhatsApp as the conversion channel.",
+          "pt": "Next.js na Vercel, rápido em rede móvel, com o WhatsApp como canal de conversão."
+        }
+      }
     },
     {
       "id": "9",
@@ -1187,7 +1869,30 @@
       "skills": [
         "Next.js",
         "E-commerce"
-      ]
+      ],
+      "role": {
+        "en": "Web development",
+        "pt": "Desenvolvimento web"
+      },
+      "areas": [
+        "Interface",
+        "Frontend",
+        "E-commerce"
+      ],
+      "caseStudy": {
+        "context": {
+          "en": "Skin Care Esthetic Beauty is an aesthetics clinic in Japan with over 10 years of experience.",
+          "pt": "A Skin Care Esthetic Beauty é uma clínica de estética no Japão com mais de 10 anos de experiência."
+        },
+        "owned": {
+          "en": "The clinic's site with procedures, the clinic's story and online sales.",
+          "pt": "O site da clínica com procedimentos, a história da clínica e venda online."
+        },
+        "engineering": {
+          "en": "Next.js with an e-commerce flow.",
+          "pt": "Next.js com fluxo de e-commerce."
+        }
+      }
     },
     {
       "id": "10",
@@ -1208,7 +1913,43 @@
         "Next.js",
         "Logistics",
         "Three.js"
-      ]
+      ],
+      "role": {
+        "en": "Web development, delivered through the Catalisti Holding partnership",
+        "pt": "Desenvolvimento web, entregue pela parceria com a Catalisti Holding"
+      },
+      "areas": [
+        "Interface",
+        "Frontend",
+        "3D"
+      ],
+      "caseStudy": {
+        "context": {
+          "en": "Porto Itapoá is one of the most modern port terminals in South America, connecting Brazil to the world.",
+          "pt": "O Porto Itapoá é um dos terminais portuários mais modernos da América do Sul, conectando o Brasil ao mundo."
+        },
+        "owned": {
+          "en": "An institutional site that shows the terminal as a global gateway, centered on an interactive 3D globe of its connections.",
+          "pt": "Um site institucional que mostra o terminal como porta de entrada global, com um globo 3D interativo das conexões como peça central."
+        },
+        "engineering": {
+          "en": "Next.js with an interactive globe built on react-globe.gl (Three.js).",
+          "pt": "Next.js com um globo interativo feito em react-globe.gl (Three.js)."
+        },
+        "architecture": [
+          [
+            {
+              "label": "Next.js"
+            }
+          ],
+          [
+            {
+              "label": "react-globe.gl",
+              "detail": "Three.js · WebGL"
+            }
+          ]
+        ]
+      }
     },
     {
       "id": "11",
@@ -1228,7 +1969,29 @@
       "skills": [
         "Next.js",
         "ISP"
-      ]
+      ],
+      "role": {
+        "en": "Web development",
+        "pt": "Desenvolvimento web"
+      },
+      "areas": [
+        "Interface",
+        "Frontend"
+      ],
+      "caseStudy": {
+        "context": {
+          "en": "Provedor Conect provides fiber internet and landline phone in Simplício Mendes, for homes and businesses.",
+          "pt": "O Provedor Conect oferece internet por fibra e telefone fixo em Simplício Mendes, para casas e empresas."
+        },
+        "owned": {
+          "en": "The provider's site with residential and business plans, coverage and contact.",
+          "pt": "O site do provedor com planos residenciais e empresariais, cobertura e contato."
+        },
+        "engineering": {
+          "en": "Next.js.",
+          "pt": "Next.js."
+        }
+      }
     },
     {
       "id": "12",
@@ -1248,7 +2011,29 @@
       "skills": [
         "Next.js",
         "Industrial"
-      ]
+      ],
+      "role": {
+        "en": "Web development",
+        "pt": "Desenvolvimento web"
+      },
+      "areas": [
+        "Interface",
+        "Frontend"
+      ],
+      "caseStudy": {
+        "context": {
+          "en": "Protege manufactures fire extinguishers to the highest quality standards.",
+          "pt": "A Protege fabrica extintores de incêndio com os mais altos padrões de qualidade."
+        },
+        "owned": {
+          "en": "The industrial institutional site: company, product lines and quote requests.",
+          "pt": "O site institucional industrial: empresa, linhas de produto e pedido de orçamento."
+        },
+        "engineering": {
+          "en": "Next.js.",
+          "pt": "Next.js."
+        }
+      }
     },
     {
       "id": "13",
@@ -1268,7 +2053,29 @@
       "skills": [
         "Next.js",
         "HR Tech"
-      ]
+      ],
+      "role": {
+        "en": "Web development",
+        "pt": "Desenvolvimento web"
+      },
+      "areas": [
+        "Interface",
+        "Frontend"
+      ],
+      "caseStudy": {
+        "context": {
+          "en": "DI.RAY is Diego Raymundo's people and management consultancy for mid-sized companies, promising to take a company out of improvisation in up to six months without stopping operations or sales.",
+          "pt": "A DI.RAY é a consultoria de gestão e pessoas de Diego Raymundo para médias empresas, com a promessa de tirar a empresa do improviso em até seis meses sem parar a operação nem as vendas."
+        },
+        "owned": {
+          "en": "The site and its content: who leads, the \"4 coffees\" methodology, what brings real control over results, and articles.",
+          "pt": "O site e o conteúdo: quem lidera, a metodologia dos \"4 cafés\", o que traz controle real sobre o resultado e artigos."
+        },
+        "engineering": {
+          "en": "Next.js with WhatsApp as the contact channel.",
+          "pt": "Next.js com WhatsApp como canal de contato."
+        }
+      }
     },
     {
       "id": "14",
@@ -1288,7 +2095,29 @@
       "skills": [
         "Next.js",
         "Finance"
-      ]
+      ],
+      "role": {
+        "en": "Web development",
+        "pt": "Desenvolvimento web"
+      },
+      "areas": [
+        "Interface",
+        "Frontend"
+      ],
+      "caseStudy": {
+        "context": {
+          "en": "Aquila Fund FCR is a Portuguese investment fund for high-income investors, focused on international diversification, the Golden Visa and asset protection.",
+          "pt": "O Aquila Fund FCR é um fundo de investimento português para investidores de alta renda, focado em diversificação internacional, Golden Visa e proteção patrimonial."
+        },
+        "owned": {
+          "en": "A long-form landing that walks the investor through the full cycle: deal origination, selection and due diligence, value creation and exit.",
+          "pt": "Uma landing longa que guia o investidor pelo ciclo completo: origem de negócios, seleção e due diligence, criação de valor e saída."
+        },
+        "engineering": {
+          "en": "Next.js.",
+          "pt": "Next.js."
+        }
+      }
     },
     {
       "id": "15",
@@ -1308,7 +2137,29 @@
       "skills": [
         "Next.js",
         "Tourism Tech"
-      ]
+      ],
+      "role": {
+        "en": "Web development",
+        "pt": "Desenvolvimento web"
+      },
+      "areas": [
+        "Interface",
+        "Frontend"
+      ],
+      "caseStudy": {
+        "context": {
+          "en": "24H Turismo has over 20 years in corporate travel, leisure and events, combining self-booking technology with 24/7 human support.",
+          "pt": "A 24H Turismo tem mais de 20 anos em viagens corporativas, lazer e eventos, unindo tecnologia de self-booking a suporte humano 24/7."
+        },
+        "owned": {
+          "en": "The site built around one promise, \"your only worry will be packing\", with numbers, services and the companies that trust them.",
+          "pt": "O site construído em torno de uma promessa, \"sua única preocupação será fazer as malas\", com números, serviços e as empresas que confiam neles."
+        },
+        "engineering": {
+          "en": "Next.js on Vercel.",
+          "pt": "Next.js na Vercel."
+        }
+      }
     },
     {
       "id": "16",
@@ -1328,7 +2179,29 @@
       "skills": [
         "Next.js",
         "Martech"
-      ]
+      ],
+      "role": {
+        "en": "Web development, delivered through the Catalisti Holding partnership",
+        "pt": "Desenvolvimento web, entregue pela parceria com a Catalisti Holding"
+      },
+      "areas": [
+        "Interface",
+        "Frontend"
+      ],
+      "caseStudy": {
+        "context": {
+          "en": "Catalisti Holding is a martech ecosystem that brings together marketing and technology companies, NineTwo Performance among them.",
+          "pt": "A Catalisti Holding é um ecossistema de martech que reúne empresas de marketing e tecnologia, entre elas a NineTwo Performance."
+        },
+        "owned": {
+          "en": "The holding's institutional site: companies in the ecosystem, services, certifications and client testimonials.",
+          "pt": "O site institucional da holding: empresas do ecossistema, serviços, certificações e depoimentos de clientes."
+        },
+        "engineering": {
+          "en": "Next.js.",
+          "pt": "Next.js."
+        }
+      }
     },
     {
       "id": "17",
@@ -1348,7 +2221,29 @@
       "skills": [
         "Next.js",
         "EdTech"
-      ]
+      ],
+      "role": {
+        "en": "Web development",
+        "pt": "Desenvolvimento web"
+      },
+      "areas": [
+        "Interface",
+        "Frontend"
+      ],
+      "caseStudy": {
+        "context": {
+          "en": "Instituto Avance trains healthcare professionals in ultrasound with Dr. Joney.",
+          "pt": "O Instituto Avance forma profissionais de saúde em ultrassom com o Dr. Joney."
+        },
+        "owned": {
+          "en": "The course and mentoring site: courses, training, mentoring and updated content.",
+          "pt": "O site de cursos e mentorias: cursos, treinamentos, mentorias e conteúdo atualizado."
+        },
+        "engineering": {
+          "en": "Next.js, prototyped with v0.",
+          "pt": "Next.js, prototipado com v0."
+        }
+      }
     },
     {
       "id": "18",
@@ -1368,7 +2263,53 @@
       "skills": [
         "Next.js",
         "Manufacturing"
-      ]
+      ],
+      "role": {
+        "en": "Web development at NineTwo Performance",
+        "pt": "Desenvolvimento web na NineTwo Performance"
+      },
+      "areas": [
+        "Interface",
+        "Frontend",
+        "i18n"
+      ],
+      "caseStudy": {
+        "context": {
+          "en": "LJ Santos has spent over 25 years building sustainable industrial solutions: wastewater treatment stations, polypropylene tanks, filter presses and carbon filters.",
+          "pt": "A LJ Santos tem mais de 25 anos construindo soluções industriais sustentáveis: estações de tratamento de efluentes, tanques de polipropileno, filtros prensa e filtros de carvão."
+        },
+        "owned": {
+          "en": "A bilingual product site (PT and EN) with product catalog, the case for choosing them, an urgent-request path and a newsletter.",
+          "pt": "Um site de produtos bilíngue (PT e EN) com catálogo, os motivos para escolher a empresa, um caminho para pedidos urgentes e newsletter."
+        },
+        "engineering": {
+          "en": "Next.js with content from a WordPress back end, and GTM, GA4, Meta Pixel and RD Station for lead tracking.",
+          "pt": "Next.js com conteúdo vindo de um back-end WordPress, e GTM, GA4, Meta Pixel e RD Station para rastrear leads."
+        },
+        "architecture": [
+          [
+            {
+              "label": "WordPress",
+              "detail": "content"
+            }
+          ],
+          [
+            {
+              "label": "Next.js",
+              "detail": "PT · EN"
+            }
+          ],
+          [
+            {
+              "label": "GTM",
+              "detail": "GA4 · Pixel"
+            },
+            {
+              "label": "RD Station"
+            }
+          ]
+        ]
+      }
     },
     {
       "id": "19",
@@ -1388,7 +2329,30 @@
       "skills": [
         "Next.js",
         "Marketplace"
-      ]
+      ],
+      "role": {
+        "en": "Web development, delivered through the Catalisti Holding partnership",
+        "pt": "Desenvolvimento web, entregue pela parceria com a Catalisti Holding"
+      },
+      "areas": [
+        "Product",
+        "Interface",
+        "Frontend"
+      ],
+      "caseStudy": {
+        "context": {
+          "en": "ServiçosJá is a services marketplace that connects customers with qualified providers in their region, with over 50,000 registered providers.",
+          "pt": "O ServiçosJá é um marketplace de serviços que conecta clientes a prestadores qualificados na sua região, com mais de 50 mil prestadores cadastrados."
+        },
+        "owned": {
+          "en": "The marketplace front end: search by service and region, provider profiles and the request flow.",
+          "pt": "O front-end do marketplace: busca por serviço e região, perfis de prestadores e o fluxo de solicitação."
+        },
+        "engineering": {
+          "en": "Next.js, prototyped with v0.",
+          "pt": "Next.js, prototipado com v0."
+        }
+      }
     },
     {
       "id": "21",
@@ -1408,7 +2372,29 @@
       "skills": [
         "Next.js",
         "Wellness"
-      ]
+      ],
+      "role": {
+        "en": "Web development",
+        "pt": "Desenvolvimento web"
+      },
+      "areas": [
+        "Interface",
+        "Frontend"
+      ],
+      "caseStudy": {
+        "context": {
+          "en": "MacBar Spa by Helen offers premium treatments and specialized lymphatic drainage.",
+          "pt": "O MacBar Spa by Helen oferece tratamentos premium e drenagem linfática especializada."
+        },
+        "owned": {
+          "en": "The spa's site: treatments, the specialist and booking.",
+          "pt": "O site do spa: tratamentos, a especialista e agendamento."
+        },
+        "engineering": {
+          "en": "Next.js.",
+          "pt": "Next.js."
+        }
+      }
     },
     {
       "id": "22",
@@ -1428,7 +2414,30 @@
       "skills": [
         "Next.js",
         "SaaS"
-      ]
+      ],
+      "role": {
+        "en": "Web development",
+        "pt": "Desenvolvimento web"
+      },
+      "areas": [
+        "Interface",
+        "Frontend",
+        "SaaS"
+      ],
+      "caseStudy": {
+        "context": {
+          "en": "VTelco builds OLT Control, a fiber network management product with real-time monitoring, predictive analytics and automation, serving over 300 providers.",
+          "pt": "A VTelco desenvolve o OLT Control, um produto de gestão de redes de fibra com monitoramento em tempo real, análise preditiva e automação, atendendo mais de 300 provedores."
+        },
+        "owned": {
+          "en": "The product page for OLT Control: features, benefits for providers and demo requests.",
+          "pt": "A página de produto do OLT Control: funcionalidades, benefícios para provedores e pedido de demonstração."
+        },
+        "engineering": {
+          "en": "Next.js.",
+          "pt": "Next.js."
+        }
+      }
     },
     {
       "id": "24",
@@ -1448,7 +2457,49 @@
       "skills": [
         "Next.js",
         "Sports"
-      ]
+      ],
+      "role": {
+        "en": "Web development, delivered through the M2Z Creative partnership",
+        "pt": "Desenvolvimento web, entregue pela parceria com a M2Z Creative"
+      },
+      "areas": [
+        "Interface",
+        "Frontend"
+      ],
+      "caseStudy": {
+        "context": {
+          "en": "Infiniti Grass makes FIFA Quality sports turf with over 10 years of warranty, for football fields, society pitches, gyms, golf, padel and condominiums.",
+          "pt": "A Infiniti Grass fabrica grama sintética esportiva com padrão FIFA Quality e mais de 10 anos de garantia, para campos de futebol, society, academias, golfe, padel e condomínios."
+        },
+        "owned": {
+          "en": "A problem-led landing page: common field problems, the product line, applications, customizable heights, base types and yarn technology, then the quote request.",
+          "pt": "Uma landing guiada por problemas: os problemas comuns de campo, a linha de produtos, aplicações, alturas personalizadas, tipos de base e tecnologia do fio, e então o pedido de orçamento."
+        },
+        "engineering": {
+          "en": "Next.js on Vercel with GTM, GA4, Meta Pixel and RD Station.",
+          "pt": "Next.js na Vercel com GTM, GA4, Meta Pixel e RD Station."
+        },
+        "architecture": [
+          [
+            {
+              "label": "Next.js",
+              "detail": "Vercel"
+            }
+          ],
+          [
+            {
+              "label": "GTM",
+              "detail": "GA4 · Pixel"
+            }
+          ],
+          [
+            {
+              "label": "RD Station",
+              "detail": "leads"
+            }
+          ]
+        ]
+      }
     },
     {
       "id": "25",
@@ -1468,7 +2519,29 @@
       "skills": [
         "Next.js",
         "Consulting"
-      ]
+      ],
+      "role": {
+        "en": "Web development, delivered through the M2Z Creative partnership",
+        "pt": "Desenvolvimento web, entregue pela parceria com a M2Z Creative"
+      },
+      "areas": [
+        "Interface",
+        "Frontend"
+      ],
+      "caseStudy": {
+        "context": {
+          "en": "Aurion Partners is a senior, independent strategy consultancy with over 40 years of experience and 200+ projects in 15+ countries, working in energy, infrastructure, manufacturing and distribution.",
+          "pt": "A Aurion Partners é uma consultoria estratégica sênior e independente, com mais de 40 anos de experiência e mais de 200 projetos em mais de 15 países, atuando em energia, infraestrutura, manufatura e distribuição."
+        },
+        "owned": {
+          "en": "The institutional site: positioning, sectors, services (corporate strategy, M&A and integration, regulatory excellence, channel partner, integrated planning) and why choose them.",
+          "pt": "O site institucional: posicionamento, setores, serviços (estratégia corporativa, M&A e integração, excelência regulatória, channel partner, planejamento integrado) e por que escolhê-los."
+        },
+        "engineering": {
+          "en": "Next.js.",
+          "pt": "Next.js."
+        }
+      }
     },
     {
       "id": "27",
@@ -1488,7 +2561,48 @@
       "skills": [
         "Next.js",
         "Pharma"
-      ]
+      ],
+      "role": {
+        "en": "Web development, delivered through the M2Z Creative partnership",
+        "pt": "Desenvolvimento web, entregue pela parceria com a M2Z Creative"
+      },
+      "areas": [
+        "Interface",
+        "Frontend",
+        "CMS"
+      ],
+      "caseStudy": {
+        "context": {
+          "en": "Althion Tech provides automation, instrumentation and industrial integration for regulated industries such as pharma and life sciences.",
+          "pt": "A Althion Tech oferece automação, instrumentação e integração industrial para indústrias reguladas como farmacêutica e ciências da vida."
+        },
+        "owned": {
+          "en": "The products and services site for a technical B2B audience.",
+          "pt": "O site de produtos e serviços para um público técnico B2B."
+        },
+        "engineering": {
+          "en": "Next.js with Sanity CMS, plus GTM, GA4 and Meta Pixel.",
+          "pt": "Next.js com Sanity CMS, além de GTM, GA4 e Meta Pixel."
+        },
+        "architecture": [
+          [
+            {
+              "label": "Sanity CMS"
+            }
+          ],
+          [
+            {
+              "label": "Next.js"
+            }
+          ],
+          [
+            {
+              "label": "GTM",
+              "detail": "GA4 · Pixel"
+            }
+          ]
+        ]
+      }
     },
     {
       "id": "28",
@@ -1508,7 +2622,29 @@
       "skills": [
         "Next.js",
         "Engineering"
-      ]
+      ],
+      "role": {
+        "en": "Web development",
+        "pt": "Desenvolvimento web"
+      },
+      "areas": [
+        "Interface",
+        "Frontend"
+      ],
+      "caseStudy": {
+        "context": {
+          "en": "NEOOMMA is the corporate interiors brand of OMMA Engenharia: receptions, focus spaces and workplaces.",
+          "pt": "A NEOOMMA é a marca de ambientes corporativos da OMMA Engenharia: recepções, espaços de foco e workplaces."
+        },
+        "owned": {
+          "en": "A campaign landing page: environments, results, the NEOOMMA method, sectors, clients and a project gallery.",
+          "pt": "Uma landing de campanha: ambientes, resultados, a metodologia NEOOMMA, setores, clientes e galeria de obras."
+        },
+        "engineering": {
+          "en": "Next.js with GTM, GA4 and Meta Pixel for paid media.",
+          "pt": "Next.js com GTM, GA4 e Meta Pixel para mídia paga."
+        }
+      }
     },
     {
       "id": "30",
@@ -1528,7 +2664,29 @@
       "skills": [
         "Next.js",
         "Tourism"
-      ]
+      ],
+      "role": {
+        "en": "Web development, delivered through the M2Z Creative partnership",
+        "pt": "Desenvolvimento web, entregue pela parceria com a M2Z Creative"
+      },
+      "areas": [
+        "Interface",
+        "Frontend"
+      ],
+      "caseStudy": {
+        "context": {
+          "en": "CVC Assaí Tatuapé is a CVC travel agency franchise specialized in custom Europe itineraries.",
+          "pt": "A CVC Assaí Tatuapé é uma franquia da CVC especializada em roteiros personalizados pela Europa."
+        },
+        "owned": {
+          "en": "A landing page for the Eurotrip campaign with itineraries and personalized consulting.",
+          "pt": "Uma landing page da campanha Eurotrip com roteiros e consultoria personalizada."
+        },
+        "engineering": {
+          "en": "Next.js.",
+          "pt": "Next.js."
+        }
+      }
     },
     {
       "id": "31",
@@ -1548,7 +2706,49 @@
       "skills": [
         "Next.js",
         "Construction"
-      ]
+      ],
+      "role": {
+        "en": "Web development",
+        "pt": "Desenvolvimento web"
+      },
+      "areas": [
+        "Interface",
+        "Frontend",
+        "CMS"
+      ],
+      "caseStudy": {
+        "context": {
+          "en": "OMMA Engenharia builds high-performance corporate spaces with full project management.",
+          "pt": "A OMMA Engenharia constrói espaços corporativos de alta performance com gestão completa de obra."
+        },
+        "owned": {
+          "en": "The institutional site: results, full-management process, sectors, reasons to choose, clients, the method, an architect partner program, purpose and projects.",
+          "pt": "O site institucional: resultados, processo de gestão completa, setores, motivos para escolher, clientes, a metodologia, um programa de arquitetos parceiros, propósito e obras."
+        },
+        "engineering": {
+          "en": "Next.js with Sanity CMS so the team manages projects and content, plus GTM, GA4 and Meta Pixel.",
+          "pt": "Next.js com Sanity CMS para que a equipe gerencie obras e conteúdo, além de GTM, GA4 e Meta Pixel."
+        },
+        "architecture": [
+          [
+            {
+              "label": "Sanity CMS",
+              "detail": "projects"
+            }
+          ],
+          [
+            {
+              "label": "Next.js"
+            }
+          ],
+          [
+            {
+              "label": "GTM",
+              "detail": "GA4 · Pixel"
+            }
+          ]
+        ]
+      }
     },
     {
       "id": "32",
@@ -1568,7 +2768,30 @@
       "skills": [
         "Next.js",
         "E-commerce"
-      ]
+      ],
+      "role": {
+        "en": "Web development, delivered through the M2Z Creative partnership",
+        "pt": "Desenvolvimento web, entregue pela parceria com a M2Z Creative"
+      },
+      "areas": [
+        "Interface",
+        "Frontend",
+        "E-commerce"
+      ],
+      "caseStudy": {
+        "context": {
+          "en": "Bang Toys has over 25 years in the toy market and is a leading Brazilian distributor of children's electric vehicles, with more than 150 products.",
+          "pt": "A Bang Toys tem mais de 25 anos no mercado de brinquedos e é distribuidora líder de veículos elétricos infantis no Brasil, com mais de 150 produtos."
+        },
+        "owned": {
+          "en": "A B2B catalog for retailers: cars, motorcycles and ATVs, and a direct line to the sales team.",
+          "pt": "Um catálogo B2B para o varejo: carros, motos e ATVs, e um canal direto com a equipe comercial."
+        },
+        "engineering": {
+          "en": "Next.js on Vercel.",
+          "pt": "Next.js na Vercel."
+        }
+      }
     }
   ],
   "articles": [

@@ -16,7 +16,7 @@ function yearRange(projects: Project[]) {
   if (!years.length) return null
   const min = Math.min(...years)
   const max = Math.max(...years)
-  return min === max ? String(min) : `${min} — ${max}`
+  return min === max ? String(min) : `${min}–${max}`
 }
 
 function ProjectBlock({ project, index, total }: { project: Project; index: number; total: number }) {
@@ -139,7 +139,7 @@ export function SelectedWork({ projects, archiveCount }: { projects: Project[]; 
   return (
     <section id="work" aria-labelledby="work-title" className="shell scroll-mt-16 pt-[var(--space-xl)]">
       <div className="grid-12 mb-[var(--space-lg)] items-end gap-y-6">
-        <p className="label col-span-4 text-ink-3 md:col-span-8 lg:col-span-12">01 — {c("selectedWork", locale)}</p>
+        <p className="label col-span-4 text-ink-3 md:col-span-8 lg:col-span-12">01. {c("selectedWork", locale)}</p>
         <h2 id="work-title" className="display col-span-4 text-[length:var(--step-4)] md:col-span-6 lg:col-span-7">
           <MaskLines onView lines={[c("selectedWork", locale)]} />
         </h2>

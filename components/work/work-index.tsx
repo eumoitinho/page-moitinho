@@ -13,7 +13,7 @@ export function WorkIndex({ projects, selectedIds }: { projects: Project[]; sele
   return (
     <div className="shell pb-[var(--space-xl)] pt-[calc(3.5rem+var(--space-lg))]">
       <div className="grid-12 mb-[var(--space-lg)] items-end gap-y-6">
-        <p className="label col-span-4 text-ink-3 md:col-span-8 lg:col-span-12">01 — {c("archiveTitle", locale)}</p>
+        <p className="label col-span-4 text-ink-3 md:col-span-8 lg:col-span-12">01. {c("archiveTitle", locale)}</p>
         <h1 className="display col-span-4 text-[length:var(--step-4)] md:col-span-5 lg:col-span-7">
           <MaskLines lines={[locale === "en" ? "Work" : "Trabalhos"]} />
         </h1>

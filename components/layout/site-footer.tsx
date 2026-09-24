@@ -22,7 +22,7 @@ function LocalTime() {
     const id = window.setInterval(tick, 15_000)
     return () => window.clearInterval(id)
   }, [])
-  return <span suppressHydrationWarning>{time ?? "—"}</span>
+  return <span suppressHydrationWarning>{time ?? "··:··"}</span>
 }
 
 function CopyEmail() {

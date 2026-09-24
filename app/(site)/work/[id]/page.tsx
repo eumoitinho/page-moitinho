@@ -21,8 +21,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     title,
     description,
     alternates: { canonical: `/work/${project.id}` },
-    openGraph: { title: `${title} — João Moitinho`, description, type: "article" },
-    twitter: { title: `${title} — João Moitinho`, description },
+    openGraph: { title: `${title} | João Moitinho`, description, type: "article" },
+    twitter: { title: `${title} | João Moitinho`, description },
   }
 }
 

@@ -56,7 +56,7 @@ export function CommandMenu({
         <Command.Empty className="label px-4 py-6 text-ink-3">{c("noResults", locale)}</Command.Empty>
 
         <Command.Group heading={c("navigate", locale)} className="[&_[cmdk-group-heading]]:font-mono [&_[cmdk-group-heading]]:text-[11px] [&_[cmdk-group-heading]]:uppercase [&_[cmdk-group-heading]]:tracking-[0.06em] [&_[cmdk-group-heading]]:px-4 [&_[cmdk-group-heading]]:pb-1 [&_[cmdk-group-heading]]:pt-3 [&_[cmdk-group-heading]]:text-ink-3">
-          {[{ id: "home", href: "/", en: "Home", pt: "Início" }, ...NAV, { id: "bio", href: "/bio", en: "Bio", pt: "Bio" }].map((item) => (
+          {[{ id: "home", href: "/", en: "Home", pt: "Início" }, ...NAV].map((item) => (
             <Command.Item key={item.id} value={`go ${item.en} ${item.pt}`} onSelect={() => go(item.href)} className={itemClass}>
               <span>
                 {c("goTo", locale)} {item[locale]}

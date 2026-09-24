@@ -4,9 +4,9 @@ import { getPortfolioData } from "@/lib/portfolio-data"
 
 export const metadata: Metadata = {
   title: "Contact",
-  description: "Get in touch with João Moitinho — email, WhatsApp, LinkedIn, GitHub and Behance.",
+  description: "Get in touch with João Moitinho by email, WhatsApp, LinkedIn, GitHub and Behance.",
   alternates: { canonical: "/contact" },
-  openGraph: { title: "Contact — João Moitinho" },
+  openGraph: { title: "Contact | João Moitinho" },
 }
 
 export default function ContactPage() {

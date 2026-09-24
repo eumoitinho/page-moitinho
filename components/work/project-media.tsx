@@ -45,7 +45,7 @@ export function ProjectMedia({
               <i />
               <i />
             </span>
-            <span className="label truncate">{hostname(url ?? "") || "—"}</span>
+            <span className="label truncate">{hostname(url ?? "") || "·"}</span>
           </div>
         )}
         <div className={`relative ${aspect} overflow-hidden bg-paper-2`}>

@@ -4,7 +4,7 @@ import Link from "next/link"
 import { useLanguage } from "@/contexts/language-context"
 import { c } from "@/lib/copy"
 import { getLocalizedText } from "@/lib/localized-text"
-import { CAPABILITIES, NUMBERS, TOOLKIT } from "@/lib/capabilities"
+import { CAPABILITIES, HIGHLIGHTS, NUMBERS, RECOGNITION, TOOLKIT } from "@/lib/capabilities"
 import { pad } from "@/lib/projects"
 import { CountUp, Reveal } from "@/components/motion/primitives"
 import { Roll, SwapArrow } from "@/components/ui-icons"
@@ -109,6 +109,76 @@ export function AboutLinks() {
         <Roll>{c("bio", locale)}</Roll>
         <SwapArrow dir="right" />
       </Link>
+    </div>
+  )
+}
+
+export function Highlights({ level = "h3", limit }: { level?: "h2" | "h3"; limit?: number }) {
+  const { locale } = useLanguage()
+  const H = level
+  const items = limit ? HIGHLIGHTS.slice(0, limit) : HIGHLIGHTS
+  return (
+    <div className="grid-12 gap-y-6">
+      <H className="label col-span-4 text-ink-3 md:col-span-8 lg:col-span-3">{c("highlights", locale)}</H>
+      <ol className="col-span-4 grid gap-x-[var(--gutter)] md:col-span-8 md:grid-cols-2 lg:col-span-9">
+        {items.map((h, i) => (
+          <Reveal as="li" key={h.value} delay={Math.min(i, 3) * 0.05} className="border-t border-line py-5">
+            <p className="display text-[length:clamp(2.5rem,1.6rem+3vw,4.5rem)] text-ink">{h.value}</p>
+            <p className="mt-2 max-w-[40ch] text-ink-2">{h[locale]}</p>
+            <p className="label mt-3 text-ink-3">{h.source}</p>
+          </Reveal>
+        ))}
+      </ol>
+    </div>
+  )
+}
+
+export function Now({ experience, level = "h3" }: { experience: Experience; level?: "h2" | "h3" }) {
+  const { locale } = useLanguage()
+  const H = level
+  const points = getLocalizedText(experience.description, locale).split("\n").filter(Boolean)
+  return (
+    <div className="grid-12 gap-y-6">
+      <H className="label col-span-4 flex items-center gap-2 text-ink-3 md:col-span-8 lg:col-span-3">
+        <span aria-hidden className="size-1.5 bg-signal" />
+        {c("now", locale)}
+      </H>
+      <div className="col-span-4 md:col-span-8 lg:col-span-9">
+        <p className="headline text-[length:var(--step-2)]">
+          {getLocalizedText(experience.role, locale)}, {experience.company}
+        </p>
+        <p className="label mt-2 text-ink-3">
+          {experience.year.replace(/Present/g, c("present", locale))} · {experience.location}
+        </p>
+        <ul className="mt-6 grid gap-x-[var(--gutter)] gap-y-4 md:grid-cols-2">
+          {points.map((pt, i) => (
+            <li key={i} className="border-t border-line pt-3 text-ink-2">
+              {pt}
+            </li>
+          ))}
+        </ul>
+        {experience.tech?.length > 0 && <p className="label mt-6 text-ink-3">{experience.tech.join(" · ")}</p>}
+      </div>
+    </div>
+  )
+}
+
+export function Recognition({ level = "h3" }: { level?: "h2" | "h3" }) {
+  const { locale } = useLanguage()
+  const H = level
+  return (
+    <div>
+      <H className="label mb-4 text-ink-3">{c("recognition", locale)}</H>
+      <ul>
+        {RECOGNITION.map((r) => (
+          <li key={r.year + r.en} className="grid grid-cols-[1fr_auto] gap-x-4 border-t border-line py-3">
+            <span className="text-ink">{r[locale]}</span>
+            <span className="label pt-1 text-ink-3">{r.year}</span>
+          </li>
+        ))}
+      </ul>
+      <p className="label mb-3 mt-8 text-ink-3">{c("languages", locale)}</p>
+      <p className="border-t border-line pt-3">{c("languageList", locale)}</p>
     </div>
   )
 }

@@ -48,7 +48,7 @@ export function ThemeSwitch({ className = "" }: { className?: string }) {
         <span className="absolute inset-y-0 left-0 w-1/2 bg-current" />
       </span>
       <span suppressHydrationWarning>{mounted ? (dark ? "Dark" : "Light") : "Theme"}</span>
-      <span className="sr-only"> theme — switch to {dark ? "light" : "dark"}</span>
+      <span className="sr-only"> theme, switch to {dark ? "light" : "dark"}</span>
     </button>
   )
 }

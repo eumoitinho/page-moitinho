@@ -7,7 +7,7 @@ import { getLocalizedText } from "@/lib/localized-text"
 import { RESUMES } from "@/lib/site"
 import { ClipReveal, MaskLines, Reveal } from "@/components/motion/primitives"
 import { Roll, SwapArrow } from "@/components/ui-icons"
-import { AboutLinks, Capabilities, Numbers, Toolkit } from "./about-parts"
+import { AboutLinks, Capabilities, Highlights, Now, Numbers, Recognition, Toolkit } from "./about-parts"
 import type { PortfolioData } from "@/types/portfolio"
 
 export function AboutPage({ data }: { data: PortfolioData }) {
@@ -18,7 +18,7 @@ export function AboutPage({ data }: { data: PortfolioData }) {
 
   return (
     <div className="shell pb-[var(--space-xl)] pt-[calc(3.5rem+var(--space-lg))]">
-      <p className="label mb-[var(--space-md)] text-ink-3">03 — {c("about", locale)}</p>
+      <p className="label mb-[var(--space-md)] text-ink-3">03. {c("about", locale)}</p>
       <h1 className="display text-[length:var(--step-4)]">
         <MaskLines lines={["João", "Moitinho"]} />
       </h1>
@@ -66,6 +66,16 @@ export function AboutPage({ data }: { data: PortfolioData }) {
 
       <div className="mt-[var(--space-xl)]">
         <Numbers />
+      </div>
+
+      {experiences[0] && (
+        <div className="mt-[var(--space-xl)]">
+          <Now experience={experiences[0]} level="h2" />
+        </div>
+      )}
+
+      <div className="mt-[var(--space-xl)]">
+        <Highlights level="h2" />
       </div>
 
       <div className="mt-[var(--space-xl)]">
@@ -116,11 +126,14 @@ export function AboutPage({ data }: { data: PortfolioData }) {
       </section>
 
       <div className="grid-12 mt-[var(--space-xl)] gap-y-[var(--space-lg)]">
-        <div className="col-span-4 md:col-span-4 lg:col-span-4">
+        <div className="col-span-4 md:col-span-4 lg:col-span-6">
           <Toolkit level="h2" />
         </div>
+        <div className="col-span-4 md:col-span-4 lg:col-span-6">
+          <Recognition level="h2" />
+        </div>
         {education?.length > 0 && (
-          <section aria-labelledby="edu-title" className="col-span-4 md:col-span-4 lg:col-span-4">
+          <section aria-labelledby="edu-title" className="col-span-4 md:col-span-4 lg:col-span-5">
             <h2 id="edu-title" className="label mb-4 text-ink-3">{c("education", locale)}</h2>
             <ul>
               {education.map((ed) => (
@@ -134,12 +147,19 @@ export function AboutPage({ data }: { data: PortfolioData }) {
           </section>
         )}
         {certifications?.length > 0 && (
-          <section aria-labelledby="cert-title" className="col-span-4 md:col-span-8 lg:col-span-4">
+          <section aria-labelledby="cert-title" className="col-span-4 md:col-span-4 lg:col-span-7">
             <h2 id="cert-title" className="label mb-4 text-ink-3">{c("certifications", locale)}</h2>
             <ul>
               {certifications.map((ct) => (
                 <li key={ct.id} className="grid grid-cols-[1fr_auto] gap-x-4 border-t border-line py-3">
-                  <span className="font-medium tracking-[-0.015em]">{ct.name}</span>
+                  {ct.url ? (
+                    <a href={ct.url} target="_blank" rel="noopener noreferrer" className="group inline-flex items-start gap-1.5 font-medium tracking-[-0.015em]">
+                      <span className="link-draw">{ct.name}</span>
+                      <SwapArrow />
+                    </a>
+                  ) : (
+                    <span className="font-medium tracking-[-0.015em]">{ct.name}</span>
+                  )}
                   <span className="label text-ink-3">{ct.year}</span>
                   <span className="text-ink-2">{ct.issuer}</span>
                 </li>

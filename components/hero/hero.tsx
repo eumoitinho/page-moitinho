@@ -248,7 +248,7 @@ export function Hero({ personalInfo }: { personalInfo: PersonalInfo }) {
           {c("role", locale)} <span className="text-ink-3">/</span> {c("roleAlt", locale)}
         </p>
         <p className="label col-span-4 text-ink-2 md:col-span-4 lg:col-span-4 lg:col-start-6">
-          <span className="text-ink-3">{c("currently", locale)} — </span>
+          <span className="text-ink-3">{c("currently", locale)}: </span>
           {currently}
         </p>
         <p className="label col-span-4 flex flex-wrap items-center gap-x-4 gap-y-1 text-ink-2 md:col-span-8 lg:col-span-3 lg:block lg:text-right">
@@ -276,7 +276,7 @@ export function Hero({ personalInfo }: { personalInfo: PersonalInfo }) {
           id="hero-title"
           className="display hero-type"
         >
-          <span className="sr-only">João Moitinho — {c("role", locale)}. </span>
+          <span className="sr-only">João Moitinho, {c("role", locale)}. </span>
           <TitleLines lines={lines} targetRef={targetRef} />
         </h1>
 

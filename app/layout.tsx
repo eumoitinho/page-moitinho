@@ -22,15 +22,15 @@ const geistMono = Geist_Mono({
   weight: ["400", "500"],
 })
 
-const TITLE = "João Moitinho — Design Engineer & Creative Full-stack Developer"
+const TITLE = "João Moitinho | Design Engineer & Creative Full-stack Developer"
 const DESCRIPTION =
-  "João Moitinho designs and ships digital products — product thinking, interface design, full-stack engineering, AI and interactive experiences, from idea to production."
+  "João Moitinho designs and ships digital products: product thinking, interface design, full-stack engineering, AI and interactive experiences, from idea to production."
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
     default: TITLE,
-    template: "%s — João Moitinho",
+    template: "%s | João Moitinho",
   },
   description: DESCRIPTION,
   applicationName: "João Moitinho",

@@ -57,7 +57,7 @@ function Piece({
           </div>
         </ClipReveal>
         <figcaption className="mt-3 grid grid-cols-[auto_1fr_auto] items-baseline gap-x-3">
-          <span className="label text-ink-3">P—{pad(index + 1)}</span>
+          <span className="label text-ink-3">P{pad(index + 1)}</span>
           <span className="text-[1.05rem] font-medium leading-snug tracking-[-0.015em]">
             {title}
           </span>
@@ -87,7 +87,7 @@ export function Playground({ projects, behanceUrl }: { projects: Project[]; beha
     >
       <div className="grid-12 mb-[var(--space-lg)] items-end gap-y-6">
         <p className="label col-span-4 text-ink-3 md:col-span-8 lg:col-span-12">
-          02 — {c("playground", locale)}
+          02. {c("playground", locale)}
         </p>
         <h2 id="playground-title" className="display col-span-4 text-[length:var(--step-4)] md:col-span-5 lg:col-span-7">
           <MaskLines onView lines={[c("playground", locale)]} />

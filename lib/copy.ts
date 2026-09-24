@@ -9,8 +9,8 @@ const copy = {
     pt: ["Desenho", "& lanço", "produtos", "digitais."],
   },
   heroSub: {
-    en: "Product, interfaces, AI and interactive experiences — from the first sketch to production.",
-    pt: "Produto, interfaces, IA e experiências interativas — do primeiro rabisco à produção.",
+    en: "Product, interfaces, AI and interactive experiences. From the first sketch to production.",
+    pt: "Produto, interfaces, IA e experiências interativas. Do primeiro rabisco à produção.",
   },
   heroHint: {
     en: "Move over the type to inspect it",
@@ -26,8 +26,8 @@ const copy = {
 
   selectedWork: { en: "Selected work", pt: "Trabalhos selecionados" },
   selectedIntro: {
-    en: "Products I conceived, designed and engineered — SaaS, platforms and B2B growth surfaces that are live.",
-    pt: "Produtos que concebi, desenhei e desenvolvi — SaaS, plataformas e superfícies de growth B2B que estão no ar.",
+    en: "Products I conceived, designed and engineered: SaaS, platforms, AI and B2B growth surfaces that are live.",
+    pt: "Produtos que concebi, desenhei e desenvolvi: SaaS, plataformas, IA e superfícies de growth B2B que estão no ar.",
   },
   role_: { en: "Role", pt: "Papel" },
   year: { en: "Year", pt: "Ano" },
@@ -38,16 +38,16 @@ const copy = {
   visitSite: { en: "Visit live site", pt: "Ver site no ar" },
   archiveTitle: { en: "Index", pt: "Índice" },
   archiveIntro: {
-    en: "Every shipped client project — websites, platforms and landing pages.",
-    pt: "Todos os projetos de clientes no ar — sites, plataformas e landing pages.",
+    en: "Every shipped project: products, platforms, websites and landing pages.",
+    pt: "Todos os projetos no ar: produtos, plataformas, sites e landing pages.",
   },
   moreProjects: { en: "more projects in the index", pt: "projetos a mais no índice" },
   seeIndex: { en: "See the full index", pt: "Ver índice completo" },
 
   playground: { en: "Playground", pt: "Playground" },
   playgroundIntro: {
-    en: "Graphic design, press kits, cover art and brand systems — the visual side of the practice, outside product work.",
-    pt: "Design gráfico, press kits, capas e sistemas de marca — o lado visual da prática, fora do trabalho de produto.",
+    en: "Graphic design, press kits, cover art and brand systems. The visual side of the practice, outside product work.",
+    pt: "Design gráfico, press kits, capas e sistemas de marca. O lado visual da prática, fora do trabalho de produto.",
   },
   moreOnBehance: { en: "More on Behance", pt: "Mais no Behance" },
 
@@ -61,26 +61,33 @@ const copy = {
 
   about: { en: "About", pt: "Sobre" },
   aboutLead: {
-    en: "Design and engineering are one practice here. I take products from a blank canvas to production — and then measure whether they work.",
-    pt: "Aqui, design e engenharia são uma prática só. Levo produtos da tela em branco até a produção — e depois meço se funcionam.",
+    en: "Design and engineering are one practice here. I take products from a blank canvas to production. Then I measure whether they work.",
+    pt: "Aqui, design e engenharia são uma prática só. Levo produtos da tela em branco até a produção. Depois meço se funcionam.",
   },
   aboutBody: {
     en: [
-      "I studied Computer Engineering, but started in graphic design — over a decade of brand identities, press kits and cover art for artists and companies. That eye for composition is still how I approach every interface.",
-      "Today I build full products end to end: interface design, frontend systems, APIs and databases, and the analytics layer that tells us what to ship next. Lately that includes AI in production — agents connected to real data through MCP, and LLM features inside the products I ship.",
-      "50+ projects for clients in Brazil, the US and Europe, from B2B SaaS and marketplaces to telemedicine and growth engineering at scale.",
+      "I studied Computer Engineering at UFGD, but I started in graphic design. Since 2015 I have made identities, press kits and cover art for artists like Welker, Berg and Silver Panda. That eye for composition still shapes every interface I build.",
+      "Along the way I led marketing at a junior enterprise, worked in clinical engineering on MRI and CT equipment, and ran the whole digital presence of a travel company. Each of those taught me to read a product from the business side.",
+      "Then came engineering at scale. As tech lead at NineTwo I moved a 25+ client portfolio from WordPress to Next.js and helped the company grow from US$20K to US$138K ARR. At TRACTIAN I owned the growth team's public web. Today, at OmniChat, I own website conversion and build AI agents connected to the marketing stack through MCP.",
+      "On the side I build products of my own, like Relator Digital, an analytics SaaS with an AI analyst, and DrumLab, because I also play drums. 50+ projects shipped for clients in Brazil, the US and Europe.",
     ],
     pt: [
-      "Estudei Engenharia de Computação, mas comecei no design gráfico — mais de uma década de identidades visuais, press kits e capas para artistas e empresas. Esse olhar para composição ainda guia cada interface que faço.",
-      "Hoje construo produtos completos de ponta a ponta: design de interface, sistemas de frontend, APIs e bancos de dados, e a camada de analytics que diz o que entregar em seguida. Isso inclui IA em produção — agentes conectados a dados reais via MCP e funcionalidades com LLM dentro dos produtos que entrego.",
-      "Mais de 50 projetos para clientes no Brasil, EUA e Europa, de SaaS B2B e marketplaces a telemedicina e growth engineering em escala.",
+      "Estudei Engenharia de Computação na UFGD, mas comecei no design gráfico. Desde 2015 faço identidades, press kits e capas para artistas como Welker, Berg e Silver Panda. Esse olhar para composição ainda guia cada interface que construo.",
+      "No caminho liderei o marketing de uma empresa júnior, trabalhei com engenharia clínica em equipamentos de ressonância e tomografia e cuidei de toda a presença digital de uma agência de turismo. Cada uma dessas experiências me ensinou a ler um produto pelo lado do negócio.",
+      "Depois veio a engenharia em escala. Como tech lead na NineTwo, migrei uma carteira de mais de 25 clientes de WordPress para Next.js e ajudei a empresa a crescer de US$ 20 mil para US$ 138 mil de ARR. Na TRACTIAN fui responsável pela web pública do time de growth. Hoje, na OmniChat, cuido da conversão do site e construo agentes de IA conectados ao stack de marketing via MCP.",
+      "Em paralelo construo meus próprios produtos, como o Relator Digital, um SaaS de analytics com um analista de IA, e o DrumLab, porque também toco bateria. Mais de 50 projetos entregues para clientes no Brasil, nos EUA e na Europa.",
     ],
   },
+  now: { en: "Now", pt: "Agora" },
+  highlights: { en: "Results", pt: "Resultados" },
+  languages: { en: "Languages", pt: "Idiomas" },
+  languageList: { en: "Portuguese, native · English, C2 (EF SET)", pt: "Português, nativo · Inglês, C2 (EF SET)" },
+  recognition: { en: "Recognition", pt: "Reconhecimento" },
   experience: { en: "Experience", pt: "Experiência" },
   education: { en: "Education", pt: "Formação" },
   certifications: { en: "Certifications", pt: "Certificações" },
   fullAbout: { en: "Full profile", pt: "Perfil completo" },
-  bio: { en: "Bio — the person behind the work", pt: "Bio — a pessoa por trás do trabalho" },
+  bio: { en: "Bio: the person behind the work", pt: "Bio: a pessoa por trás do trabalho" },
   present: { en: "Present", pt: "Atual" },
 
   footerLines: {

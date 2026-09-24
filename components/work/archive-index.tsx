@@ -87,7 +87,7 @@ export function ArchiveIndex({ projects, selectedIds }: { projects: Project[]; s
                 <span className="label hidden text-ink-2 md:col-span-2 md:block lg:col-span-3">{p.type}</span>
                 <span className="label hidden truncate text-ink-3 lg:col-span-2 lg:block">{hostname(p.url)}</span>
                 <span className="label hidden items-center justify-end gap-3 text-ink-2 md:col-span-1 md:flex">
-                  {p.year ?? "—"}
+                  {p.year ?? "·"}
                   <SwapArrow />
                 </span>
               </Link>

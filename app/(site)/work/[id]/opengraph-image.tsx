@@ -43,7 +43,7 @@ export default async function Image({ params }: { params: Promise<{ id: string }
         </div>
         <div style={{ display: "flex", justifyContent: "space-between", fontSize: 20, letterSpacing: "0.06em", textTransform: "uppercase", color: "#57534b" }}>
           <span>
-            João Moitinho — <span style={{ color: "#0130b4", marginLeft: 8 }}>Design Engineer</span>
+            João Moitinho · <span style={{ color: "#0130b4", marginLeft: 8 }}>Design Engineer</span>
           </span>
           <span>moitinho.dev</span>
         </div>
