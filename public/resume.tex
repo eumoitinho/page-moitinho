@@ -22,8 +22,13 @@
 \usepackage{fontawesome5}
 \usepackage{multicol}
 \usepackage{graphicx}
-\usepackage{cfr-lm}
 \usepackage[T1]{fontenc}
+\input{glyphtounicode}
+\pdfgentounicode=1
+\input{glyphtounicode}
+\pdfgentounicode=1
+\input{glyphtounicode}
+\pdfgentounicode=1
 \usepackage[utf8]{inputenc}
 \usepackage[english]{babel}
 \setlength{\multicolsep}{0pt}
@@ -97,143 +102,104 @@
 
 \begin{document}
 \fontfamily{cmr}\selectfont
-
 {
 \begin{tabularx}{\linewidth}{L r} \\
-  \textbf{\Large \name} & {\raisebox{0.0\height}{\footnotesize \faPhone}\ +55-\phone}\\
-  {Growth Web \& AI Analyst $\cdot$ Full Stack Developer} & \href{mailto:\emaila}{\raisebox{0.0\height}{\footnotesize \faEnvelope}\ {\emaila}} \\
-  {\roll \ (100\% Remote, US/EU Time Zones)} & \href{https://moitinho.dev}{\raisebox{0.0\height}{\footnotesize \faGlobe}\ {moitinho.dev}} \ \textbar\ \href{https://www.linkedin.com/in/eumoitinho/}{\raisebox{0.0\height}{\footnotesize \faLinkedin}\ {LinkedIn}} \ \textbar\ \href{https://github.com/eumoitinho}{\raisebox{0.0\height}{\footnotesize \faGithub}\ {GitHub}} \ \textbar\ \href{https://www.behance.net/joaomoitinh1}{\raisebox{0.0\height}{\footnotesize \faBehance}\ {Behance}} \\
+\textbf{\Large \name} & {\raisebox{0.0\height}{\footnotesize \faPhone}\ +55 \phone}\\
+{Full-stack Software Engineer} & \href{mailto:joao@moitinho.dev}{\raisebox{0.0\height}{\footnotesize \faEnvelope}\ {joao@moitinho.dev}}\\
+{Presidente Venceslau, São Paulo $\cdot$ Brazil} & \href{https://moitinho.dev}{\raisebox{0.0\height}{\footnotesize \faGlobe}\ {moitinho.dev}} \ \textbar\ \href{https://www.linkedin.com/in/eumoitinho/}{\raisebox{0.0\height}{\footnotesize \faLinkedin}\ {LinkedIn}} \ \textbar\ \href{https://github.com/eumoitinho}{\raisebox{0.0\height}{\footnotesize \faGithub}\ {GitHub}}\\
 \end{tabularx}
 }
 
 \section{\textbf{Professional Summary}}
-\vspace{2mm}
-\small{Full stack developer and growth analyst with 6+ years building production web platforms and AI-powered applications. Specialist in TypeScript, React, Next.js, Node.js, and PostgreSQL, delivering SaaS products, analytics systems, and content platforms end to end. Focused on AI-first development: integrating LLMs (Azure OpenAI, Claude) and automation (n8n) into user-facing products, shipping fast with Claude Code, Cursor, v0, and Lovable. 50+ projects delivered for clients across Brazil, the US, and Europe, working 100\% remotely on distributed teams. A hybrid background in marketing technology (HubSpot, GA4, GTM) and 10+ years of senior graphic design (with credits for Spinnin Records and Groovy Society) pairs product thinking with technical and creative execution. C2 Proficient English and native Portuguese.}
+\vspace{1mm}
+\small{Full-stack software engineer with 8+ years of development experience, now focused on TypeScript, React, Next.js, Node.js and PostgreSQL. I have been programming since I was 12, starting with game servers. I work across the whole product, from data modeling to interface and deployment, and over the last two years that has included my own analytics SaaS, a national marketplace with payments, a telemedicine platform and the integration of AI agents with company data. I have also run SEO, paid media and ABM, and that growth background keeps my engineering focused on what changes for users and for the business. Computer Engineer, C2 English and native Portuguese.}
 \vspace{-2mm}
 
 \section{\textbf{Professional Experience}}
-\vspace{2mm}
-  \resumeSubHeadingListStart
-
-  \resumeSubheading
-  {Growth Web \& AI Analyst III}{Curitiba, Brazil $\cdot$ 100\% Remote}
-  {OmniChat (Conversational Commerce)}{Jul 2026 -- Present}
-  \resumeItemListStart
-    \item{Own website conversion and the growth layer connecting paid media, the site, and the sales funnel for a platform that turns WhatsApp conversations into revenue, focused on MQLs that progress to SAL.}
-    \item{DRI for the omni.chat migration from WordPress to Next.js and Sanity CMS, from architecture to a coded design system with custom tokens, Tailwind, and automated linting that keeps every new page on brand.}
-    \item{Built a self-hosted MCP server on Google Cloud Run connecting Search Console and GA4 to the internal agent platform, powering an SEO/GEO analyst agent that delivers daily organic performance briefings with period comparisons.}
-    \item{Full-funnel instrumentation across PostHog, GTM, GA4, Meta Pixel, and HubSpot, including conversions sent via the Meta Conversions API; set the attribution and reporting rules the team uses to read campaigns, pages, and events.}
-    \item{Run A/B tests with hypothesis, metric, and success criteria defined before launch; the latest, a demo capture test, became the permanent solution across five site pages.}
-    \item{Meta Ads and Google Ads as the traffic layer for the surfaces I build, plus media agency management; digital strategy and post-event data retrospective for OmniChat Connection 2026; designing an AI agent-based ABM automation for the enterprise team.}
-  \resumeItemListEnd
-
-  \resumeSubheading
-  {Founder \& Lead Developer (Freelance)}{Brazil $\cdot$ 100\% Remote}
-  {MSYNC (moitinho.dev)}{2018 -- Present}
-  \resumeItemListStart
-    \item{Run an independent software development, design, and marketing technology practice serving 50+ clients across Brazil, the US, and Europe, in both solo projects and agency partnerships with M2Z Creative and Catalisti Holding.}
-    \item{Ship fast with AI-assisted development: Claude Code, Cursor, v0, Lovable, and Replit. Author of a personal set of Claude Code skills covering Next.js + Sanity, Vercel deploys, n8n + Evolution API + Azure OpenAI architectures, and GTM/LGPD consent patterns.}
-    \item{Build production applications with Next.js 14/15, TypeScript, React, Node.js, Sanity CMS, Drizzle, PostgreSQL, and Vercel; integrate AI features via Azure OpenAI (GPT-4o, Whisper, Vision) and Claude with n8n, Redis, and anti-loop layers.}
-    \item{Key deliveries in the last 12 months: multi-tenant SaaS aggregating Meta Ads, Google Ads, and GA4 for marketing agencies (Bun, Elysia, Next.js, Drizzle, Clerk, Cube.dev, Fivetran, Stripe); port terminal corporate site with an interactive react-globe.gl globe; Next.js + Sanity portfolio/proposal platform with per-client private routes; Azure OpenAI WhatsApp chatbot with Redis memory.}
-    \item{Implement marketing technology stacks across client web properties: HubSpot CMS + Marketing Hub, GA4, GTM with Consent Mode v2, Meta Business, RD Station, and LGPD/GDPR-compliant tracking.}
-  \resumeItemListEnd
-
-  \resumeSubheading
-  {Sr. Full Stack Engineer, Growth Team}{São Paulo, Brazil $\cdot$ 100\% Remote}
-  {TRACTIAN (Industrial AI / IoT, Series B)}{Feb 2026 -- May 2026}
-  \resumeItemListStart
-    \item{Owned the main public web properties on the Growth team: tractian.com, Tractian Academy, Events, and Careers, serving global B2B traffic.}
-    \item{Designed and delivered a careers analytics dashboard in PostHog using HogQL, pivot columns, and conditional formatting for the HR audience.}
-    \item{Built A/B tests and CRO experiments with PostHog; maintained the lead-to-deal analytics pipeline integrating PostHog, HubSpot, and GA4; managed multi-source content delivery across Ghost, Strapi, Builder.io, and Airtable.}
-    \item{Accelerated delivery using Cursor and Claude Code for refactors, feature scaffolding, and OpenTelemetry-based observability instrumentation.}
-    \item{+15\% conversion rate on inbound leads from industry pages after a full revamp of all PT pages.}
-  \resumeItemListEnd
-
-   \resumeSubheading
-  {Tech Lead \& Lead Developer, Full Stack Engineering (Performance Agency)}{Curitiba, Brazil $\cdot$ 100\% Remote}
-  {NineTwo Performance (Catalisti Holding)}{Jan 2025 -- Feb 2026}
-  \resumeItemListStart
-    \item{End-to-end technical leadership for a digital performance agency with 25+ client accounts, owning architecture, observability, and martech integrations (GA4, Google Ads, Meta Ads, GTM, HubSpot, and RD Station).}
-    \item{Early adopter of Claude Code (in use since its 2025 launch); delivered all client projects with AI-assisted development combining Claude Code, Cursor, and v0 across the agency stack.}
-    \item{Migrated the agency's entire client portfolio from WordPress to Next.js / TypeScript, building the development infrastructure from scratch (GitHub organization, Vercel, CI/CD on Azure); delivered 29+ production projects for clients in the US, Europe, and LATAM (B2B SaaS, multi-tenant marketing dashboards, e-commerce, corporate sites).}
-    \item{Doubled incoming leads on the same budget for most of the portfolio and helped grow the company from US\$ 20K to US\$ 138K ARR within a year on the new JS-framework martech structure. As outsourced lead developer, single-handedly rebuilt Pesados Web, Brazil's largest heavy-vehicles marketplace (Next.js, PostgreSQL/Drizzle, Sanity, Asaas checkout).}
-    \item{Architected content infrastructure with a wide range of headless and traditional CMS platforms: Sanity CMS across 20+ projects, plus Strapi, Ghost, Payload CMS, Builder.io, and Tina CMS depending on each project's editorial and modeling needs.}
-    \item{Built interactive dashboards integrated with GA4 and Meta Business APIs for clients with six-figure ad spend; acted as sole technical owner across concurrent projects with distributed teams.}
-  \resumeItemListEnd
-
-  \resumeSubheading
-  {Webmaster \& Digital Producer}{Campo Grande, Brazil $\cdot$ Remote}
-  {Donatti Turismo}{Aug 2022 -- Jan 2025}
-  \resumeItemListStart
-    \item{Owned the company's full digital presence: web development, landing pages with Google Sheets API automation, and conversion-focused content production.}
-    \item{Managed integrated campaigns across Meta Business, Instagram, WhatsApp, Google Business, and Facebook; defined the digital marketing strategy aligned with tourism market seasonality.}
-  \resumeItemListEnd
-
-  \resumeSubHeadingListEnd
-\vspace{-5.5mm}
-
-\section{\textbf{Technical Skills}}
- \begin{itemize}[leftmargin=0.05in, label={}]
-    \small{\item{
-     \textbf{Languages}{: TypeScript, JavaScript, Python, Java, SQL, HTML, CSS.} \\
-     \textbf{Frontend}{: React, Next.js (App Router, Server Components, Server Actions), Vue, TailwindCSS with custom design systems (CSS custom property tokens, CI token gating), shadcn/ui, Redux, TanStack Query, TanStack Table, Recharts, next-intl (real pt-BR/en/es i18n).} \\
-     \textbf{Backend \& API}{: Node.js, NestJS, Elysia (boundary architecture: public OAuth/webhook routes vs authenticated /v1), Bun monorepos (workspaces, Eden Treaty for end-to-end type safety), Spring Boot, REST, GraphQL.} \\
-     \textbf{Data \& Cloud}{: PostgreSQL, MongoDB, Redis, Drizzle ORM (schema design, migrations, org/workspace multi-tenancy); Azure (Container Apps, Container Apps Jobs, Bicep IaC, Key Vault, Postgres Flex), Vercel, Cloudflare (R2, custom image loader), Docker, Kubernetes, Azure DevOps Pipelines, GitHub Actions, CI/CD.} \\
-     \textbf{Integrations}{: end-to-end custom OAuth for Meta Ads, Google Ads, GA4 (signed state, encrypted token storage); Fivetran ELT (idempotent provisioning, sync orchestration); Cube.dev semantic layer; Clerk (SDK-level auth/orgs); Stripe + AbacatePay/PIX billing; DevCycle/OpenFeature per-org feature flags.} \\
-     \textbf{AI Stack}{: Claude Code, Cursor, v0, Lovable, Replit, GitHub Copilot; Azure OpenAI (GPT-4o, Whisper, Vision), Claude API, n8n, OpenTelemetry, RAG, prompt engineering.} \\
-     \textbf{CMS}{: Sanity, Strapi, Ghost, Payload, Builder.io, Tina CMS, HubSpot CMS.} \\
-     \textbf{Marketing \& Analytics}{: HubSpot (CMS + Marketing Hub), GA4, GTM (Consent Mode v2), Google Ads, Meta Business, PostHog (HogQL), RD Station, Salesforce.} \\
-     \textbf{Design \& Creative}{: Figma, Adobe Photoshop, Illustrator, InDesign, After Effects, Premiere; brand identity, EPKs, motion graphics.} \\
-     \textbf{Engineering Practices}{: multi-tenancy \& data isolation, applied security (token encryption, webhook signature verification, signed OAuth state), LGPD/GDPR compliance, clean architecture (feature code to abstractions to vendors), measurable code quality (CodeScene, disciplined refactoring), mandatory code review, Agile (Scrum, Kanban), TDD, A/B testing, CRO.} \\
-    }}
- \end{itemize}
- \vspace{-10pt}
-
-\section{\textbf{Achievements}}
- \vspace{-0.4mm}
- \resumeSubHeadingListStart
- \resumePOR{Patent registered with INPI (Brazilian National Institute of Industrial Property)}{}{2024}
- \resumePOR{Research published at TISE 2023}{, International Conference on Informatics in Education}{2023}
- \resumePOR{Design and EPK credits for Spinnin Records, Groovy Society, and Silver Panda}{}{2018 -- Present}
- \resumeSubHeadingListEnd
- \vspace{-5mm}
-
-\section{\textbf{Certifications}}
-\vspace{-0.4mm}
+\vspace{1mm}
 \resumeSubHeadingListStart
-    \resumePOR {}
-        {\href{https://verify.skilljar.com/c/bfrsmrfj3bzt}{Building with the Claude API, Anthropic}}
-        {2026}
-    \resumePOR {}
-        {\href{https://verify.skilljar.com/c/xjs8afiak8vv}{Claude Code in Action, Anthropic}}
-        {2026}
-    \resumePOR {}
-        {\href{https://verify.skilljar.com/c/6jrkvs9p54u9}{Claude Code 101, Anthropic}}
-        {2026}
-    \resumePOR {}
-        {\href{https://verify.skilljar.com/c/xeqrcwuynqib}{AI Fluency: Framework \& Foundations, Anthropic}}
-        {2026}
-    \resumePOR {}
-        {\href{https://verify.skilljar.com/c/s5nvotjcapt6}{Introduction to Claude Cowork, Anthropic}}
-        {2026}
-    \resumePOR {}
-        {\href{https://cert.efset.org/en/pFP3vr}{EF SET English Certificate, C2 Proficient}}
-        {2026}
-    \resumePOR {}
-        {Oracle Next Education (Alura/ONE): \href{https://cursos.alura.com.br/program/certificate/3fcc6b19-b023-4a20-b202-ef4bcffd0591?lang}{Backend}, \href{https://cursos.alura.com.br/user/eumoitinho/degree-java-web-spring-boot-596328/certificate}{Java Web/Spring Boot}, \href{https://cursos.alura.com.br/user/eumoitinho/degree-spring-framework-turma6-one-733547/certificate}{Spring Framework}, \href{https://cursos.alura.com.br/user/eumoitinho/degree-java-turma6-one-733558/certificate}{Java \& OOP}}
-        {2024}
+\resumeSubheading{Growth Web \& AI Analyst III}{Remote}{OmniChat (Conversational Commerce for WhatsApp)}{Jul 2026 -- Jan 2027}
+\resumeItemListStart
+\item{Led the migration of omni.chat from WordPress to Next.js and Sanity end to end, from architecture to deployment. The new site went live in December 2026 with 200+ pages and a design system in code, with custom tokens and automated linting, so every new page starts out on brand.}
+\item{Decisions about what to change came from real visitor behavior, observed in PostHog session recordings and validated in A/B tests with the hypothesis and success criteria set in advance. The demo-capture test won and became the permanent solution on five pages.}
+\item{On the internal AI agent platform, I owned the integration layer, with MCP servers that give agents direct access to Search Console, GA4, Google Ads, Meta Ads and HubSpot.}
+\item{I also handled the site's SEO strategy, tracked in Google Search Console. One of the agents I implemented reads that data and delivers a daily organic traffic briefing, already compared with the previous period.}
+\item{The same concern for reliable data shaped the funnel: the integration between the site, HubSpot, GA4 and Meta's Conversions API also records conversions from the server, and BigQuery brings funnel data together for analysis. The infrastructure runs on Google Cloud and is versioned in Terraform.}
+\item{I also ran paid media on Meta Ads, Google Ads and LinkedIn Ads, from strategy to optimization, meeting Q4 targets within budget and reporting on co-marketing funds (MDF) from Meta and Google. This included media for the OmniChat Connection 2026 event, from audiences to ongoing campaign management.}
+\item{In account-based marketing, I worked with product marketing and customer success on campaigns for large companies, with lists enriched through Driva, to warm up strategic accounts before the sales team reached out.}
+\resumeItemListEnd
+\resumeSubheading{Freelance Full-stack Developer \& Designer}{Remote}{Sync Media (own studio)}{2018 -- Present}
+\resumeItemListStart
+\item{More than 50 projects delivered for clients in Brazil, the US and Europe, directly and through partner agencies, with Next.js, TypeScript, Node.js, Sanity and PostgreSQL. They range from a WhatsApp assistant that understands text, audio and images with Azure OpenAI to a port terminal website with an interactive 3D globe.}
+\item{The studio began with graphic design and still delivers brand identity and press kits for music artists.}
+\resumeItemListEnd
+\resumeSubheading{Mid-level Full Stack Engineer}{Remote}{TRACTIAN (Industrial AI and IoT)}{Feb 2026 -- May 2026}
+\resumeItemListStart
+\item{Responsible within the Growth team for the company's main web properties, tractian.com, Academy, Events and Careers, serving a global B2B audience in Portuguese, English and Spanish. A full revamp of the Portuguese industry pages in Next.js raised inbound lead conversion by 15\%.}
+\item{Beyond the pages, I looked after the data path from first visit to closed deal, integrating PostHog, HubSpot and GA4. For HR, that instrumentation became a careers dashboard in HogQL that the team uses directly.}
+\resumeItemListEnd
+\resumeSubheading{Full Stack Developer}{Remote}{NineTwo Performance (digital agency)}{Jan 2025 -- Feb 2026}
+\resumeItemListStart
+\item{The agency's whole portfolio of 25+ accounts moved from WordPress to Next.js and TypeScript on infrastructure I set up from scratch with GitHub, Vercel and CI/CD on Azure. That meant 29+ projects in production for Brazil, the US, Europe and Latin America, and most clients doubled their leads on the same budget.}
+\item{At Clinimais, a telemedicine platform, the challenge was to bring video, chat, scheduling, payment and medical records together under Brazilian privacy and medical rules. The solution combines encrypted visits in Twilio, real-time chat in Azure SignalR, Azure AD B2C sign-in and encrypted records, so the whole visit happens in one place.}
+\item{NineTwo Insights replaced scattered exports from Google Ads, Meta and GA4 with a single dashboard where each client sees only their own data. Site tracking uses an SDK I published to npm.}
+\item{More than 20 of these projects use Sanity to give editors autonomy. At a gym chain, the marketing team updates plans, prices and promotions for each location without filing a request to a developer.}
+\resumeItemListEnd
+\resumeSubHeadingListEnd
+\clearpage
+\resumeSubHeadingListStart
+\resumeSubheading{Full Stack Developer}{Remote}{Pesados Web (truck marketplace) $\cdot$ Outsourcing engagement through NineTwo}{Jun 2025 -- Feb 2026}
+\resumeItemListStart
+\item{Assigned to this client by NineTwo, I found a national heavy-vehicle marketplace held back by a WordPress setup that limited search, payments and seller tools. I took on the full rebuild of the platform with Next.js, TypeScript, PostgreSQL and Sanity, adding geolocation search, protected contacts and server-rendered pages for SEO.}
+\item{Sellers can now list a vehicle, pay by PIX, boleto or card and follow everything in their own dashboard, while the internal team runs the operation from another. Deployment moved from shared hosting to CI/CD on Azure.}
+\resumeItemListEnd
+\resumeSubheading{Webmaster}{Remote}{Donatti Turismo}{Aug 2022 -- Jan 2025}
+\resumeItemListStart
+\item{Company website and landing pages, with content updated straight from a spreadsheet through the Google Sheets API, so routine changes needed no code. I also ran campaigns on Meta Business and Google Business, aligned with tourism seasonality.}
+\resumeItemListEnd
 \resumeSubHeadingListEnd
 \vspace{-5mm}
 
-\section{\textbf{Education}}
-  \resumeSubHeadingListStart
-    \resumeSubheading
-      {Bachelor's in Computer Engineering}{GPA: 4.92 / 5.00}
-      {Federal University of Grande Dourados (UFGD), Brazil}{2018 -- 2025}
-      \resumeItemListStart
-        \item{Emphasis on software engineering, distributed systems, embedded systems, and computer networks.}
-      \resumeItemListEnd
-  \resumeSubHeadingListEnd
-\vspace{-5.5mm}
+\section{\textbf{Projects}}
+\vspace{1mm}
+\resumeSubHeadingListStart
+\resumeSubheading{Relator Digital}{\href{https://relator.digital}{relator.digital}}{Multi-tenant analytics SaaS, own product}{2025 -- Present}
+\resumeItemListStart
+\item{A SaaS I conceived and developed, from database modeling to running it in production. It addresses a common agency problem: every channel reports a different number, and nobody can tie ad spend to revenue without a spreadsheet. The product brings Meta, Google Ads, GA4, Search Console, HubSpot and RD Station into one database and produces dashboards and scheduled reports.}
+\item{At its core is a custom ingestion pipeline with BullMQ queues and idempotent writes to PostgreSQL. When a provider's API fails, the sync resumes from its last checkpoint without duplicating or losing what was already saved, and a reconciliation routine recovers stuck runs on its own. Each client's data is isolated in the database itself with row-level security.}
+\item{On top of that data, an AI analyst answers questions in natural language and cites where each figure came from. Before an answer is delivered, code compares the numbers in the text with the query results to contain hallucinations. Claude and ChatGPT can query the same data through an MCP server with OAuth 2.1.}
+\item{The stack is Next.js, Bun, Elysia, Drizzle and Cube, running on Azure Container Apps with Cloudflare at the edge. More than 2,000 test files and a staging environment validate each version before it deploys to production automatically.}
+\resumeItemListEnd
+\resumeSubHeadingListEnd
+\vspace{-5mm}
 
+\section{\textbf{Technical Skills}}
+\vspace{1mm}
+\begin{itemize}[leftmargin=0.05in, label={}]\small{\item{
+\textbf{Languages}{: TypeScript, JavaScript, Python, SQL, Java} \\
+\textbf{Frontend}{: React, Next.js (App Router, Server Components), Vue, Tailwind CSS, shadcn/ui, TanStack Query, design systems, i18n} \\
+\textbf{Backend}{: Node.js, Bun, Elysia, NestJS, REST, GraphQL, OAuth, webhooks, queues with BullMQ} \\
+\textbf{Data}{: PostgreSQL, Drizzle, Prisma, Redis, BigQuery, Cube, multi-tenant modeling} \\
+\textbf{Cloud and DevOps}{: Azure, Google Cloud, Cloudflare, Vercel, Docker, Terraform, GitHub Actions, OpenTelemetry} \\
+\textbf{AI}{: MCP servers, LLM agents, Claude API, Azure OpenAI, n8n, Claude Code} \\
+\textbf{Growth and SEO}{: SEO strategy, Google Search Console, GA4, GTM, PostHog, HubSpot, Meta Ads, Google Ads, LinkedIn Ads} \\
+\textbf{Testing and practices}{: Vitest, Playwright, code review, A/B testing, LGPD/GDPR} \\
+}}\end{itemize}
+\vspace{-10pt}
+
+\section{\textbf{Education}}
+\vspace{1mm}
+\resumeSubHeadingListStart
+\resumeSubheading{Bachelor's Degree in Computer Engineering}{GPA: 4.92 / 5.00}{Federal University of Grande Dourados (UFGD), Brazil}{2018 -- 2025}
+\resumeSubHeadingListEnd
+\vspace{-3mm}
+
+\section{\textbf{Publications and Certifications}}
+\vspace{1mm}
+\resumeSubHeadingListStart
+\resumePOR{}{UFFA, financial education web app: paper at TISE 2023 and software registered with INPI (Brazil)}{2023 -- 2024}
+\resumePOR{}{\href{https://verify.skilljar.com/c/bfrsmrfj3bzt}{Building with the Claude API, Anthropic}}{2026}
+\resumePOR{}{\href{https://verify.skilljar.com/c/xjs8afiak8vv}{Claude Code in Action, Anthropic}}{2026}
+\resumePOR{}{\href{https://cert.efset.org/en/pFP3vr}{EF SET English Certificate, C2 Proficient}}{2026}
+\resumeSubHeadingListEnd
 \end{document}

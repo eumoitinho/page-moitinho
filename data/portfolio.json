@@ -3,22 +3,22 @@
     "name": "João Vitor",
     "lastName": "Moitinho",
     "title": {
-      "en": "Growth Web & AI Analyst · Full Stack Developer",
-      "pt": "Growth Web & AI Analyst · Desenvolvedor Full Stack"
+      "en": "Full-stack Software Engineer",
+      "pt": "Engenheiro de Software Full Stack"
     },
     "description": {
-      "en": "Full‑stack developer with a degree in Computer Engineering, working at the intersection of web engineering, growth, and applied AI. I build websites, martech instrumentation, and AI agents end to end, from technical planning to production, with a focus on conversion, performance, and maintainability.",
-      "pt": "Desenvolvedor full‑stack com formação em Engenharia da Computação, atuando na interseção entre engenharia web, growth e IA aplicada. Construo sites, instrumentação de martech e agentes de IA de ponta a ponta, do planejamento técnico à produção, com foco em conversão, performance e manutenibilidade."
+      "en": "Full-stack software engineer with 8+ years of experience and a degree in Computer Engineering. I take web products from architecture to production with TypeScript, Next.js, Node.js and PostgreSQL, and connect AI agents to company data.",
+      "pt": "Engenheiro de software full stack com mais de 8 anos de experiência e formação em Engenharia de Computação. Levo produtos web da arquitetura à produção com TypeScript, Next.js, Node.js e PostgreSQL, e conecto agentes de IA aos dados das empresas."
     },
     "email": "joao@moitinho.dev",
-    "location": "Curitiba, Paraná, Brazil",
+    "location": "Presidente Venceslau, São Paulo, Brazil",
     "availableForWork": true,
     "currentRole": {
-      "en": "Growth Web & AI Analyst III",
-      "pt": "Growth Web & AI Analyst III"
+      "en": "Freelance Full-stack Developer & Designer",
+      "pt": "Desenvolvedor Full Stack e Designer Autônomo"
     },
-    "currentCompany": "OmniChat",
-    "currentPeriod": "Jul 2026 – Present",
+    "currentCompany": "Sync Media",
+    "currentPeriod": "2018 – Present",
     "photoUrl": "/profile-photo.jpg"
   },
   "skills": [
@@ -66,7 +66,7 @@
   "experiences": [
     {
       "id": "omnichat",
-      "year": "Jul 2026 – Present",
+      "year": "Jul 2026 – Jan 2027",
       "role": {
         "en": "Growth Web & AI Analyst III",
         "pt": "Growth Web & AI Analyst III"
@@ -74,35 +74,63 @@
       "company": "OmniChat",
       "location": "Curitiba, Brasil • Remote",
       "description": {
-        "en": "Own website conversion and the growth layer connecting paid media, the site, and the sales funnel at OmniChat, a conversational commerce platform that turns WhatsApp conversations into revenue, focused on MQLs that progress to SAL.\nDRI for the omni.chat migration from WordPress to Next.js and Sanity CMS, from architecture to a coded design system with custom tokens, Tailwind, and automated linting that keeps every new page on brand.\nBuilt a self-hosted MCP server on Google Cloud Run connecting Search Console and GA4 to the company's internal agent platform, powering an SEO/GEO analyst agent that generates daily organic performance briefings with period comparisons.\nFull-funnel instrumentation across PostHog, Google Tag Manager, GA4, Meta Pixel, and HubSpot, including conversions sent to Meta via API; set the attribution and reporting rules the team uses to read campaigns, pages, and events.\nA/B tests with hypothesis, metric, and success criteria defined before launch; the latest, a demo capture test, became the permanent solution across five site pages.\nMeta Ads and Google Ads as the traffic layer for the surfaces I build, plus management of the media agency partner.\nDigital strategy and post-event data retrospective for OmniChat Connection 2026, the company's proprietary event; designing an AI agent-based ABM automation for the enterprise team.",
-        "pt": "Responsável pela conversão do site e pela camada de growth que conecta mídia paga, site e funil de vendas na OmniChat, plataforma de conversational commerce que transforma conversas no WhatsApp em receita, com foco em MQLs que avançam para SAL.\nDRI da migração do omni.chat de WordPress para Next.js e Sanity CMS, da arquitetura a um design system codificado com tokens próprios, Tailwind e lint automatizado que mantém toda nova página dentro da marca.\nConstruí um servidor MCP self-hosted no Google Cloud Run que conecta Search Console e GA4 à plataforma interna de agentes da empresa, alimentando um agente analista de SEO/GEO que gera briefings diários de performance orgânica com comparação entre períodos.\nInstrumentação de funil completo em PostHog, Google Tag Manager, GA4, Meta Pixel e HubSpot, incluindo conversões enviadas à Meta via API; defini as regras de atribuição e reporte que o time usa para ler campanhas, páginas e eventos.\nTestes A/B com hipótese, métrica e critério de sucesso definidos antes do lançamento; o mais recente, um teste de captura de demo, virou a solução permanente em cinco páginas do site.\nMeta Ads e Google Ads como camada de tráfego das superfícies que construo, além da gestão da agência parceira de mídia.\nEstratégia digital e retrospectiva de dados pós-evento do OmniChat Connection 2026, evento proprietário da empresa; desenho de uma automação de ABM baseada em agentes de IA para o time enterprise."
+        "en": "Led the migration of omni.chat from WordPress to Next.js and Sanity end to end, from architecture to deployment. The new site went live in December 2026 with 200+ pages and a design system in code, with custom tokens and automated linting, so every new page starts out on brand.\nDecisions about what to change came from real visitor behavior, observed in PostHog session recordings and validated in A/B tests with the hypothesis and success criteria set in advance. The demo-capture test won and became the permanent solution on five pages.\nOn the internal AI agent platform, I owned the integration layer, with MCP servers that give agents direct access to Search Console, GA4, Google Ads, Meta Ads and HubSpot.\nI also handled the site's SEO strategy, tracked in Google Search Console. One of the agents I implemented reads that data and delivers a daily organic traffic briefing, already compared with the previous period.\nThe same concern for reliable data shaped the funnel: the integration between the site, HubSpot, GA4 and Meta's Conversions API also records conversions from the server, and BigQuery brings funnel data together for analysis. The infrastructure runs on Google Cloud and is versioned in Terraform.\nI also ran paid media on Meta Ads, Google Ads and LinkedIn Ads, from strategy to optimization, meeting Q4 targets within budget and reporting on co-marketing funds (MDF) from Meta and Google. This included media for the OmniChat Connection 2026 event, from audiences to ongoing campaign management.\nIn account-based marketing, I worked with product marketing and customer success on campaigns for large companies, with lists enriched through Driva, to warm up strategic accounts before the sales team reached out.",
+        "pt": "Conduzi de ponta a ponta a migração do omni.chat de WordPress para Next.js e Sanity, da arquitetura ao deploy. O novo site entrou no ar em dezembro de 2026 com mais de 200 páginas e um design system em código, com tokens próprios e lint automatizado, para que toda página nova já nasça dentro da marca.\nAs decisões sobre o que mudar vieram do comportamento real do visitante, observado em gravações de sessão no PostHog e validado em testes A/B com hipótese e critério de sucesso definidos antes. O teste de captura de demo venceu e se tornou a solução permanente em cinco páginas.\nNa plataforma interna de agentes de IA, a camada de integrações ficou sob minha responsabilidade, com servidores MCP que dão aos agentes acesso direto ao Search Console, GA4, Google Ads, Meta Ads e HubSpot.\nA estratégia de SEO do site também ficou comigo, acompanhada pelo Google Search Console. Um dos agentes que implementei lê esses dados e entrega todo dia um briefing de tráfego orgânico já comparado com o período anterior.\nA mesma preocupação com dados confiáveis guiou o funil: a integração entre site, HubSpot, GA4 e a API de Conversões da Meta registra as conversões também pelo servidor, e o BigQuery reúne os dados do funil para análise. A infraestrutura fica no Google Cloud, versionada em Terraform.\nTambém conduzi a mídia paga em Meta Ads, Google Ads e LinkedIn Ads, da estratégia à otimização, com as metas do Q4 batidas dentro do orçamento e prestação de contas das verbas de MDF da Meta e do Google. O trabalho incluiu a mídia do evento OmniChat Connection 2026, dos públicos à manutenção das campanhas.\nEm ABM, atuei com PMM e CS em campanhas para grandes empresas, com listas enriquecidas pela Driva, para aquecer contas estratégicas antes da abordagem do time comercial."
       },
       "tech": [
         "Next.js",
         "Sanity CMS",
+        "TypeScript",
         "Tailwind CSS",
         "MCP",
-        "Google Cloud Run",
+        "Google Cloud",
+        "Terraform",
+        "BigQuery",
         "PostHog",
-        "GTM",
         "GA4",
         "HubSpot",
+        "Search Console",
         "Meta Ads",
-        "Google Ads"
+        "Google Ads",
+        "LinkedIn Ads"
+      ]
+    },
+    {
+      "id": "4",
+      "year": "2018 – Present",
+      "role": {
+        "en": "Freelance Full-stack Developer & Designer",
+        "pt": "Desenvolvedor Full Stack e Designer Autônomo"
+      },
+      "company": "Sync Media",
+      "location": "Brasil • Remote",
+      "description": {
+        "en": "More than 50 projects delivered for clients in Brazil, the US and Europe, directly and through partner agencies, with Next.js, TypeScript, Node.js, Sanity and PostgreSQL. They range from a WhatsApp assistant that understands text, audio and images with Azure OpenAI to a port terminal website with an interactive 3D globe.\nThe studio began with graphic design and still delivers brand identity and press kits for music artists.",
+        "pt": "Mais de 50 projetos entregues para clientes no Brasil, EUA e Europa, diretamente e por agências parceiras, com Next.js, TypeScript, Node.js, Sanity e PostgreSQL. Eles vão de um assistente de WhatsApp que entende texto, áudio e imagem com Azure OpenAI ao site de um terminal portuário com globo 3D interativo.\nO estúdio nasceu no design gráfico e ainda faz identidade visual e press kits para artistas da música."
+      },
+      "tech": [
+        "Next.js",
+        "TypeScript",
+        "Node.js",
+        "Sanity CMS",
+        "PostgreSQL",
+        "Azure OpenAI",
+        "Figma",
+        "Adobe Suite"
       ]
     },
     {
       "id": "tractian",
       "year": "Feb 2026 – May 2026",
       "role": {
-        "en": "Sr. Full Stack Engineer, Growth Team",
-        "pt": "Engenheiro Full Stack Sênior, Time de Growth"
+        "en": "Mid-level Full Stack Engineer",
+        "pt": "Engenheiro Full Stack Pleno"
       },
       "company": "TRACTIAN",
       "location": "São Paulo, Brasil • Remote",
       "description": {
-        "en": "Owned core public web properties on the Growth team: tractian.com, Tractian Academy, Events, and Careers, serving global B2B traffic.\nDesigned and shipped a careers analytics dashboard in PostHog using HogQL, pivot columns, and conditional formatting for the HR audience.\nBuilt A/B tests and CRO experiments with PostHog; maintained the lead-to-deal analytics pipeline integrating PostHog, HubSpot, and GA4; managed multi-source content delivery across Ghost, Strapi, Builder.io, and Airtable.\nAccelerated delivery using Cursor and Claude Code for refactors, feature scaffolding, and OpenTelemetry-based observability instrumentation.\n+15% conversion rate on inbound leads from industry pages after a full revamp of all PT pages.",
-        "pt": "Responsável pelas principais propriedades web públicas no time de Growth: tractian.com, Tractian Academy, Events e Careers, com tráfego B2B global.\nConcebi e entreguei um dashboard de analytics de carreiras no PostHog usando HogQL, colunas pivot e formatação condicional para o público de RH.\nTestes A/B e experimentos de CRO com PostHog; manutenção do pipeline de analytics lead-to-deal integrando PostHog, HubSpot e GA4; gestão de conteúdo multi-fonte via Ghost, Strapi, Builder.io e Airtable.\nAceleração das entregas com Cursor e Claude Code em refatorações, scaffolding de features e instrumentação de observabilidade com OpenTelemetry.\n+15% na taxa de conversão de leads inbound das páginas de indústria após o revamp completo de todas as páginas em PT."
+        "en": "Responsible within the Growth team for the company's main web properties, tractian.com, Academy, Events and Careers, serving a global B2B audience in Portuguese, English and Spanish. A full revamp of the Portuguese industry pages in Next.js raised inbound lead conversion by 15%.\nBeyond the pages, I looked after the data path from first visit to closed deal, integrating PostHog, HubSpot and GA4. For HR, that instrumentation became a careers dashboard in HogQL that the team uses directly.",
+        "pt": "Responsável no time de Growth pelas principais propriedades web da empresa, tractian.com, Academy, Events e Careers, que atendem um público B2B global em português, inglês e espanhol. A reformulação completa das páginas de indústria em português, em Next.js, aumentou em 15% a conversão de leads inbound.\nAlém das páginas, cuidei do caminho do dado entre o primeiro acesso e o negócio fechado, integrando PostHog, HubSpot e GA4. Para o RH, essa instrumentação virou um dashboard de carreiras em HogQL que o próprio time consulta."
       },
       "tech": [
         "Next.js",
@@ -117,39 +145,17 @@
       ]
     },
     {
-      "id": "10",
-      "year": "Jun 2025 – Feb 2026",
-      "role": {
-        "en": "Lead Developer (outsourced via NineTwo)",
-        "pt": "Desenvolvedor Líder (terceirizado via NineTwo)"
-      },
-      "company": "Pesados Web",
-      "location": "Curitiba, Brasil",
-      "description": {
-        "en": "End-to-end technical leadership for a performance marketing agency, from architecture to production deployment.\nComplete stack migration from WordPress to Next.js/TypeScript, building development infrastructure from scratch (GitHub org, Vercel, CI/CD, Azure).\nLed the full rebuild of a heavy vehicles marketplace, from a WordPress/Hostinger setup to a modern stack with Next.js, TypeScript, PostgreSQL, and Sanity CMS. Built everything from scratch: database modeling, payment integration, admin dashboard, and automation scripts.",
-        "pt": "Liderança técnica end-to-end em uma agência de performance marketing, da arquitetura ao deploy em produção.\nMigração completa de stack de WordPress para Next.js/TypeScript, construindo toda a infraestrutura de desenvolvimento do zero (GitHub org, Vercel, CI/CD, Azure).\nReconstrução completa de um marketplace de veículos pesados de um WordPress na Hostinger para uma stack moderna com Next.js, TypeScript, PostgreSQL e Sanity CMS. Tudo feito do zero: modelagem de banco, integração de pagamentos, dashboard administrativo e scripts de automação."
-      },
-      "tech": [
-        "Next.js",
-        "TypeScript",
-        "PostgreSQL",
-        "Sanity CMS",
-        "Drizzle ORM",
-        "Azure"
-      ]
-    },
-    {
       "id": "1",
       "year": "Jan 2025 – Feb 2026",
       "role": {
-        "en": "Tech Lead (previously Full Stack Web Developer)",
-        "pt": "Tech Lead (antes Desenvolvedor Web Full Stack)"
+        "en": "Full Stack Developer",
+        "pt": "Desenvolvedor Full Stack"
       },
       "company": "NineTwo Performance",
       "location": "Curitiba, Brasil",
       "description": {
-        "en": "Owned the end-to-end technical strategy for a performance marketing agency from architecture design to production deployment. Built and shipped full-stack applications using Next.js, Vue.js, Nest, Java, TypeScript, Prisma and Azure.\nDeveloped in-house martech products including a multi-tenant analytics platform (Google Ads, GA4, Meta Ads integrations) and a proprietary user tracking SDK published to npm.\nComplete stack migration from WordPress to Next.js/TypeScript. Built the development infrastructure from scratch (GitHub org, Vercel, CI/CD, Azure).\n29+ projects delivered: SaaS platforms, institutional websites and landing pages.\nLed the dev team through code reviews, PR approvals and hands-on mentorship, having established the company's entire engineering ecosystem from scratch.\nDoubled incoming leads on the same budget for most of the client portfolio and helped grow the company from US$ 20K to US$ 138K ARR within a year of the new JS-framework-based martech structure.",
-        "pt": "Responsável pela estratégia técnica de ponta a ponta de uma agência de marketing de performance, do design de arquitetura ao deploy em produção. Construí e entreguei aplicações full-stack usando Next.js, Vue.js, Nest, Java, TypeScript, Prisma e Azure.\nDesenvolvimento de produtos martech internos incluindo plataforma analytics multi-tenant (Google Ads, GA4, Meta Ads) e um SDK proprietário de rastreamento de usuários publicado no npm.\nMigração completa do stack de WordPress para Next.js/TypeScript. Construí a infraestrutura de desenvolvimento do zero (GitHub org, Vercel, CI/CD, Azure).\n29+ projetos entregues: plataformas SaaS, sites institucionais e landing pages.\nLiderei o time de dev com code reviews, aprovações de PR e mentoria hands-on, tendo estabelecido todo o ecossistema de engenharia da empresa do zero.\nDobrei o volume de leads com o mesmo orçamento na maior parte da carteira de clientes e ajudei a empresa a crescer de US$ 20 mil para US$ 138 mil de ARR em um ano após a nova estrutura de martech em frameworks JS."
+        "en": "The agency's whole portfolio of 25+ accounts moved from WordPress to Next.js and TypeScript on infrastructure I set up from scratch with GitHub, Vercel and CI/CD on Azure. That meant 29+ projects in production for Brazil, the US, Europe and Latin America, and most clients doubled their leads on the same budget.\nAt Clinimais, a telemedicine platform, the challenge was to bring video, chat, scheduling, payment and medical records together under Brazilian privacy and medical rules. The solution combines encrypted visits in Twilio, real-time chat in Azure SignalR, Azure AD B2C sign-in and encrypted records, so the whole visit happens in one place.\nNineTwo Insights replaced scattered exports from Google Ads, Meta and GA4 with a single dashboard where each client sees only their own data. Site tracking uses an SDK I published to npm.\nMore than 20 of these projects use Sanity to give editors autonomy. At a gym chain, the marketing team updates plans, prices and promotions for each location without filing a request to a developer.",
+        "pt": "Toda a carteira da agência, com mais de 25 contas, migrou de WordPress para Next.js e TypeScript sobre uma infraestrutura que montei do zero, com GitHub, Vercel e CI/CD no Azure. Foram mais de 29 projetos em produção para Brasil, EUA, Europa e América Latina, e a maior parte dos clientes dobrou os leads com o mesmo orçamento.\nNa Clinimais, plataforma de telemedicina, o desafio era unir vídeo, chat, agenda, pagamento e prontuário respeitando a LGPD e a resolução do CFM. A solução combina consultas criptografadas no Twilio, chat em tempo real no Azure SignalR, login no Azure AD B2C e prontuários criptografados, para que toda a consulta aconteça em um só lugar.\nO NineTwo Insights substituiu exportações espalhadas de Google Ads, Meta e GA4 por um painel único, em que cada cliente vê apenas os próprios dados. O rastreamento dos sites usa um SDK que publiquei no npm.\nMais de 20 desses projetos usam Sanity para dar autonomia a quem edita. Em uma rede de academias, o marketing atualiza planos, preços e promoções de cada unidade sem abrir chamado para um desenvolvedor."
       },
       "tech": [
         "Next.js",
@@ -163,22 +169,25 @@
       ]
     },
     {
-      "id": "4",
-      "year": "Nov 2021 – Present",
+      "id": "10",
+      "year": "Jun 2025 – Feb 2026",
       "role": {
-        "en": "Founder & Lead Developer · Graphic Designer (Freelance)",
-        "pt": "Fundador & Desenvolvedor Principal · Designer Gráfico (Autônomo)"
+        "en": "Full Stack Developer (outsourced via NineTwo)",
+        "pt": "Desenvolvedor Full Stack (outsourcing pela NineTwo)"
       },
-      "company": "MSync Creative Studio",
-      "location": "Brasil • Remote",
+      "company": "Pesados Web",
+      "location": "Curitiba, Brasil",
       "description": {
-        "en": "Run a small creative studio focused on visual design for digital media, print, motion graphics, and artist portfolios. Worked with 50+ clients across different industries.\nDesigned press kits and EPKs for artists such as Welker (2024), Berg (2023), and Silver Panda (2023).\nCreated visual strategies that helped clients increase social media engagement by 40%.",
-        "pt": "Gerencio um estúdio criativo focado em design visual para mídia digital, impressão, motion graphics e portfólios de artistas. Trabalhei com 50+ clientes de diferentes setores.\nDesenhei press kits e EPKs para artistas como Welker (2024), Berg (2023) e Silver Panda (2023).\nCriei estratégias visuais que ajudaram clientes a aumentar engajamento em 40%."
+        "en": "Assigned to this client by NineTwo, I found a national heavy-vehicle marketplace held back by a WordPress setup that limited search, payments and seller tools. I took on the full rebuild of the platform with Next.js, TypeScript, PostgreSQL and Sanity, adding geolocation search, protected contacts and server-rendered pages for SEO.\nSellers can now list a vehicle, pay by PIX, boleto or card and follow everything in their own dashboard, while the internal team runs the operation from another. Deployment moved from shared hosting to CI/CD on Azure.",
+        "pt": "Alocado pela NineTwo neste cliente, encontrei um marketplace nacional de veículos pesados preso a um WordPress que limitava busca, pagamentos e ferramentas para o vendedor. Assumi a reconstrução completa da plataforma em Next.js, TypeScript, PostgreSQL e Sanity, com busca por geolocalização, contato protegido e páginas renderizadas no servidor para SEO.\nO vendedor passou a anunciar, pagar por PIX, boleto ou cartão e acompanhar tudo em um painel próprio, enquanto a equipe interna administra a operação em outro. O deploy, antes em hospedagem compartilhada, passou a sair por CI/CD no Azure."
       },
       "tech": [
-        "Adobe Suite",
-        "Figma",
-        "Motion Graphics"
+        "Next.js",
+        "TypeScript",
+        "PostgreSQL",
+        "Sanity CMS",
+        "Drizzle ORM",
+        "Azure"
       ]
     },
     {
@@ -191,8 +200,8 @@
       "company": "Donatti Turismo",
       "location": "Campo Grande, Brasil",
       "description": {
-        "en": "Created digital content and improved the company's online presence with a focus on conversion and engagement.\nBuilt a landing page with Google Sheets API automation, streamlining the content workflow.\nManaged integrated campaigns through Meta Business, coordinating Instagram, WhatsApp, Google Business, and Facebook.",
-        "pt": "Criei conteúdo digital e melhorei a presença online da empresa com foco em conversão e engajamento.\nConstruí uma landing page com automação Google Sheets API, otimizando o fluxo de conteúdo.\nGerenciei campanhas integradas via Meta Business, coordenando Instagram, WhatsApp, Google Business e Facebook."
+        "en": "Company website and landing pages, with content updated straight from a spreadsheet through the Google Sheets API, so routine changes needed no code. I also ran campaigns on Meta Business and Google Business, aligned with tourism seasonality.",
+        "pt": "Site e landing pages da empresa, com conteúdo atualizado direto de uma planilha pela API do Google Sheets, o que dispensava mexer no código a cada mudança. Também cuidei das campanhas em Meta Business e Google Business, alinhadas à sazonalidade do turismo."
       },
       "tech": [
         "HTML",
@@ -413,7 +422,7 @@
         "PostgreSQL",
         "Drizzle",
         "Clerk",
-        "Fivetran",
+        "BullMQ",
         "Cube.dev",
         "Stripe",
         "LLM"
@@ -444,8 +453,8 @@
           "pt": "O produto inteiro, do posicionamento e design de interface ao modelo de dados, integrações, camada de IA, cobrança e site de marketing. Workspaces, conexões, clientes, metas, dashboards, relatórios, site audit e RelatorAI são módulos do mesmo sistema."
         },
         "engineering": {
-          "en": "Custom OAuth for each provider with signed state and encrypted tokens. Campaign data is synced through Fivetran into a dedicated PostgreSQL warehouse and modeled with Drizzle, with Cube.dev as the semantic layer so a metric means the same thing on every screen. A typed Bun + Elysia API serves the Next.js app, Clerk handles organizations and roles, Stripe handles billing. The CRM view crosses HubSpot revenue with ad spend to compute real ROAS, and flags tracking gaps such as leads without origin. RelatorAI answers in the context of the page, reads the connected sources and shows where each number came from. Reports can be scheduled, shared by link, revoked and exported to PDF.",
-          "pt": "OAuth próprio para cada provedor com state assinado e tokens criptografados. Os dados de campanha são sincronizados via Fivetran para um warehouse PostgreSQL dedicado e modelados com Drizzle, com Cube.dev como camada semântica para que uma métrica signifique a mesma coisa em todas as telas. Uma API tipada em Bun + Elysia serve o app Next.js, o Clerk cuida de organizações e papéis e o Stripe da cobrança. A visão de CRM cruza a receita do HubSpot com o investimento em mídia para calcular o ROAS real e aponta falhas de rastreio, como leads sem origem. O RelatorAI responde no contexto da página, lê as fontes conectadas e mostra de onde veio cada número. Relatórios podem ser agendados, compartilhados por link, revogados e exportados em PDF."
+          "en": "Custom OAuth for each provider with signed state and encrypted tokens. Campaign data is synced by a custom ingestion pipeline, with BullMQ queues and checkpoints, into a dedicated PostgreSQL warehouse and modeled with Drizzle, with Cube.dev as the semantic layer so a metric means the same thing on every screen. A typed Bun + Elysia API serves the Next.js app, Clerk handles organizations and roles, Stripe handles billing. The CRM view crosses HubSpot revenue with ad spend to compute real ROAS, and flags tracking gaps such as leads without origin. RelatorAI answers in the context of the page, reads the connected sources and shows where each number came from. Reports can be scheduled, shared by link, revoked and exported to PDF.",
+          "pt": "OAuth próprio para cada provedor com state assinado e tokens criptografados. Os dados de campanha são sincronizados por um pipeline de ingestão próprio, com filas em BullMQ e checkpoints, para um warehouse PostgreSQL dedicado e modelados com Drizzle, com Cube.dev como camada semântica para que uma métrica signifique a mesma coisa em todas as telas. Uma API tipada em Bun + Elysia serve o app Next.js, o Clerk cuida de organizações e papéis e o Stripe da cobrança. A visão de CRM cruza a receita do HubSpot com o investimento em mídia para calcular o ROAS real e aponta falhas de rastreio, como leads sem origem. O RelatorAI responde no contexto da página, lê as fontes conectadas e mostra de onde veio cada número. Relatórios podem ser agendados, compartilhados por link, revogados e exportados em PDF."
         },
         "architecture": [
           [
@@ -470,8 +479,8 @@
           ],
           [
             {
-              "label": "Fivetran",
-              "detail": "ELT sync"
+              "label": "Native ingestion",
+              "detail": "BullMQ · checkpoints"
             }
           ],
           [
@@ -507,7 +516,8 @@
         "/screenshots/relator/crm.webp",
         "/screenshots/relator/relatorio.webp",
         "/screenshots/relator/landing.webp"
-      ]
+      ],
+      "year": "2025"
     },
     {
       "id": "omnichat-connection",
@@ -641,8 +651,8 @@
       ],
       "year": "2025",
       "role": {
-        "en": "Lead developer, sole engineer",
-        "pt": "Desenvolvedor líder, único engenheiro"
+        "en": "Full stack developer, outsourced via NineTwo",
+        "pt": "Desenvolvedor full stack, outsourcing pela NineTwo"
       },
       "areas": [
         "Product",
@@ -660,8 +670,8 @@
           "pt": "A plataforma rodava em WordPress hospedado na Hostinger, o que limitava busca, pagamentos, ferramentas para vendedores e a manutenção no longo prazo."
         },
         "owned": {
-          "en": "The complete technical rebuild as the sole engineer: architecture, planning, development, testing and deployment, including database modeling, checkout, seller dashboard, admin panel and automation scripts for listing workflows.",
-          "pt": "A reconstrução técnica completa como único engenheiro: arquitetura, planejamento, desenvolvimento, testes e deploy, incluindo modelagem de banco, checkout, dashboard do vendedor, painel admin e scripts de automação para o fluxo de anúncios."
+          "en": "The complete technical rebuild, end to end: architecture, planning, development, testing and deployment, including database modeling, checkout, seller dashboard, admin panel and automation scripts for listing workflows.",
+          "pt": "A reconstrução técnica completa, de ponta a ponta: arquitetura, planejamento, desenvolvimento, testes e deploy, incluindo modelagem de banco, checkout, dashboard do vendedor, painel admin e scripts de automação para o fluxo de anúncios."
         },
         "engineering": {
           "en": "Next.js 14 App Router with SSR/ISR for SEO, PostgreSQL with Drizzle ORM, Sanity CMS for content, Asaas checkout (PIX, boleto and card), geolocation search and protected seller contacts. Infrastructure built from scratch with CI/CD pipelines and Azure Container Registry.",
@@ -731,8 +741,8 @@
       ],
       "year": "2026",
       "role": {
-        "en": "Sr. Full Stack Engineer, Growth",
-        "pt": "Engenheiro Full Stack Sênior, Growth"
+        "en": "Mid-level Full Stack Engineer",
+        "pt": "Engenheiro Full Stack Pleno"
       },
       "areas": [
         "Frontend",
@@ -914,8 +924,8 @@
         "Pagar.me"
       ],
       "role": {
-        "en": "Tech lead",
-        "pt": "Tech lead"
+        "en": "Full stack developer",
+        "pt": "Desenvolvedor full stack"
       },
       "areas": [
         "Product",
@@ -1016,8 +1026,8 @@
       ],
       "year": "2025",
       "role": {
-        "en": "Tech lead",
-        "pt": "Tech lead"
+        "en": "Full stack developer",
+        "pt": "Desenvolvedor full stack"
       },
       "areas": [
         "Product",
@@ -1081,8 +1091,8 @@
           "pt": "Clientes da agência investiam em Google Ads, Meta Ads e GA4 e recebiam a performance em exportações espalhadas. A agência precisava de um lugar único que mostrasse a cada cliente apenas os próprios dados."
         },
         "owned": {
-          "en": "Architecture and delivery as tech lead: the workspace model, data source management, role-based access, cross-channel dashboards and the tracking SDK.",
-          "pt": "Arquitetura e entrega como tech lead: o modelo de workspaces, a gestão de fontes de dados, o controle de acesso por papéis, os dashboards entre canais e o SDK de rastreamento."
+          "en": "Architecture and delivery, end to end: the workspace model, data source management, role-based access, cross-channel dashboards and the tracking SDK.",
+          "pt": "Arquitetura e entrega de ponta a ponta: o modelo de workspaces, a gestão de fontes de dados, o controle de acesso por papéis, os dashboards entre canais e o SDK de rastreamento."
         }
       }
     },

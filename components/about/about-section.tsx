@@ -8,6 +8,7 @@ import { AboutLinks, Capabilities, Highlights, Now, Numbers, Timeline, Toolkit }
 import type { Experience, PersonalInfo } from "@/types/portfolio"
 
 export function AboutSection({ personalInfo, experiences }: { personalInfo: PersonalInfo; experiences: Experience[] }) {
+  const current = experiences.find((e) => e.year.endsWith("Present")) ?? experiences[0]
   const { locale } = useLanguage()
   const body = c("aboutBody", locale)
 
@@ -49,9 +50,9 @@ export function AboutSection({ personalInfo, experiences }: { personalInfo: Pers
         <Numbers />
       </div>
 
-      {experiences[0] && (
+      {current && (
         <div className="mt-[var(--space-xl)]">
-          <Now experience={experiences[0]} />
+          <Now experience={current} />
         </div>
       )}
 

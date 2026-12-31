@@ -1,6 +1,6 @@
 import { ImageResponse } from "next/og"
 
-export const alt = "João Moitinho | Design Engineer & Creative Full-stack Developer"
+export const alt = "João Moitinho | Full-stack Software Engineer"
 export const size = { width: 1200, height: 630 }
 export const contentType = "image/png"
 
@@ -23,7 +23,7 @@ export default async function Image() {
       >
         <div style={{ display: "flex", justifyContent: "space-between", fontSize: 20, letterSpacing: "0.06em", textTransform: "uppercase", color: "#57534b", borderBottom: "1px solid #d6d0c4", paddingBottom: 16 }}>
           <span>João Moitinho</span>
-          <span>Design Engineer / Creative Full-stack Developer</span>
+          <span>Full-stack Software Engineer</span>
         </div>
         <div style={{ display: "flex", flexDirection: "column", textTransform: "uppercase" }}>
           <div style={{ ...line, display: "flex" }}>I design</div>
