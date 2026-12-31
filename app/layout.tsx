@@ -22,9 +22,9 @@ const geistMono = Geist_Mono({
   weight: ["400", "500"],
 })
 
-const TITLE = "João Moitinho | Design Engineer & Creative Full-stack Developer"
+const TITLE = "João Moitinho | Full-stack Software Engineer"
 const DESCRIPTION =
-  "João Moitinho designs and ships digital products: product thinking, interface design, full-stack engineering, AI and interactive experiences, from idea to production."
+  "Full-stack software engineer with 8+ years of experience. TypeScript, Next.js, Node.js, PostgreSQL, multi-tenant SaaS and AI agents, from architecture to production."
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
@@ -78,12 +78,12 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
     alternateName: `${personalInfo.name} ${personalInfo.lastName}`,
     url: SITE_URL,
     image: `${SITE_URL}${personalInfo.photoUrl ?? "/profile-photo.jpg"}`,
-    jobTitle: "Design Engineer",
+    jobTitle: "Full-stack Software Engineer",
     worksFor: { "@type": "Organization", name: personalInfo.currentCompany },
     address: {
       "@type": "PostalAddress",
-      addressLocality: "Curitiba",
-      addressRegion: "Paraná",
+      addressLocality: "Presidente Venceslau",
+      addressRegion: "São Paulo",
       addressCountry: "BR",
     },
     alumniOf: { "@type": "CollegeOrUniversity", name: "Universidade Federal da Grande Dourados" },

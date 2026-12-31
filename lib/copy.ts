@@ -2,15 +2,15 @@ import type { Locale } from "./i18n"
 
 /** UI copy for the public site. Content (projects, experience) lives in data/portfolio.json. */
 const copy = {
-  role: { en: "Design Engineer", pt: "Design Engineer" },
-  roleAlt: { en: "Creative Full-stack Developer", pt: "Creative Full-stack Developer" },
+  role: { en: "Full-stack Software Engineer", pt: "Engenheiro de Software Full Stack" },
+  roleAlt: { en: "Product & applied AI", pt: "Produto & IA aplicada" },
   heroLines: {
     en: ["I design", "& ship", "digital", "products."],
     pt: ["Desenho", "& lanço", "produtos", "digitais."],
   },
   heroSub: {
-    en: "Product, interfaces, AI and interactive experiences. From the first sketch to production.",
-    pt: "Produto, interfaces, IA e experiências interativas. Do primeiro rabisco à produção.",
+    en: "Interfaces, APIs, data and AI agents. From architecture to production.",
+    pt: "Interfaces, APIs, dados e agentes de IA. Da arquitetura à produção.",
   },
   heroHint: {
     en: "Move over the type to inspect it",
@@ -22,7 +22,7 @@ const copy = {
   currently: { en: "Currently", pt: "Atualmente" },
   at: { en: "at", pt: "na" },
   based: { en: "Based in", pt: "Em" },
-  available: { en: "Open to selected projects", pt: "Aberto a projetos selecionados" },
+  available: { en: "Open to full-stack roles", pt: "Aberto a vagas full stack" },
 
   selectedWork: { en: "Selected work", pt: "Trabalhos selecionados" },
   selectedIntro: {
@@ -66,16 +66,16 @@ const copy = {
   },
   aboutBody: {
     en: [
-      "I studied Computer Engineering at UFGD, but I started in graphic design. Since 2015 I have made identities, press kits and cover art for artists like Welker, Berg and Silver Panda. That eye for composition still shapes every interface I build.",
+      "I have been programming since I was 12, when I started with Minecraft and Habbo servers, and later studied Computer Engineering at UFGD. Design came along the way: since 2015 I have made identities, press kits and cover art for artists like Welker, Berg and Silver Panda. That eye for composition still shapes every interface I build.",
       "Along the way I led marketing at a junior enterprise, worked in clinical engineering on MRI and CT equipment, and ran the whole digital presence of a travel company. Each of those taught me to read a product from the business side.",
-      "Then came engineering at scale. As tech lead at NineTwo I moved a 25+ client portfolio from WordPress to Next.js and helped the company grow from US$20K to US$138K ARR. At TRACTIAN I owned the growth team's public web. Today, at OmniChat, I own website conversion and build AI agents connected to the marketing stack through MCP.",
-      "On the side I build products of my own, like Relator Digital, an analytics SaaS with an AI analyst, and DrumLab, because I also play drums. 50+ projects shipped for clients in Brazil, the US and Europe.",
+      "Then came engineering at scale. At NineTwo I moved a 25+ client portfolio from WordPress to Next.js and took on the full rebuild of Pesados Web, a national truck marketplace. At TRACTIAN I looked after the main web properties. At OmniChat I led the migration of omni.chat to Next.js end to end and owned the MCP and API layer that connects the company's AI agents to its data, alongside SEO, paid media and ABM.",
+      "I also build products of my own, like Relator Digital, a multi-tenant analytics SaaS with an AI analyst, and DrumLab, because I also play drums. 50+ projects shipped for clients in Brazil, the US and Europe.",
     ],
     pt: [
-      "Estudei Engenharia de Computação na UFGD, mas comecei no design gráfico. Desde 2015 faço identidades, press kits e capas para artistas como Welker, Berg e Silver Panda. Esse olhar para composição ainda guia cada interface que construo.",
+      "Programo desde os 12 anos, quando comecei com servidores de Minecraft e Habbo, e depois estudei Engenharia de Computação na UFGD. O design veio no caminho: desde 2015 faço identidades, press kits e capas para artistas como Welker, Berg e Silver Panda. Esse olhar para composição ainda guia cada interface que construo.",
       "No caminho liderei o marketing de uma empresa júnior, trabalhei com engenharia clínica em equipamentos de ressonância e tomografia e cuidei de toda a presença digital de uma agência de turismo. Cada uma dessas experiências me ensinou a ler um produto pelo lado do negócio.",
-      "Depois veio a engenharia em escala. Como tech lead na NineTwo, migrei uma carteira de mais de 25 clientes de WordPress para Next.js e ajudei a empresa a crescer de US$ 20 mil para US$ 138 mil de ARR. Na TRACTIAN fui responsável pela web pública do time de growth. Hoje, na OmniChat, cuido da conversão do site e construo agentes de IA conectados ao stack de marketing via MCP.",
-      "Em paralelo construo meus próprios produtos, como o Relator Digital, um SaaS de analytics com um analista de IA, e o DrumLab, porque também toco bateria. Mais de 50 projetos entregues para clientes no Brasil, nos EUA e na Europa.",
+      "Depois veio a engenharia em escala. Na NineTwo, migrei uma carteira de mais de 25 clientes de WordPress para Next.js e assumi a reconstrução completa do Pesados Web, um marketplace nacional de caminhões. Na TRACTIAN cuidei das principais propriedades web da empresa. Na OmniChat conduzi de ponta a ponta a migração do omni.chat para Next.js e fiquei responsável pela camada de MCP e APIs que liga os agentes de IA aos dados da empresa, junto com SEO, mídia paga e ABM.",
+      "Também construo meus próprios produtos, como a Relator Digital, um SaaS multi-tenant de analytics com um analista de IA, e o DrumLab, porque também toco bateria. Mais de 50 projetos entregues para clientes no Brasil, nos EUA e na Europa.",
     ],
   },
   now: { en: "Now", pt: "Agora" },

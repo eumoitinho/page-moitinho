@@ -13,6 +13,7 @@ import type { PortfolioData } from "@/types/portfolio"
 export function AboutPage({ data }: { data: PortfolioData }) {
   const { locale } = useLanguage()
   const { personalInfo, experiences, education, certifications } = data
+  const current = experiences.find((e) => e.year.endsWith("Present")) ?? experiences[0]
   const body = c("aboutBody", locale)
   const period = (s: string) => s.replace(/Present/g, c("present", locale))
 
@@ -68,9 +69,9 @@ export function AboutPage({ data }: { data: PortfolioData }) {
         <Numbers />
       </div>
 
-      {experiences[0] && (
+      {current && (
         <div className="mt-[var(--space-xl)]">
-          <Now experience={experiences[0]} level="h2" />
+          <Now experience={current} level="h2" />
         </div>
       )}
 

@@ -1,6 +1,6 @@
 # moitinho.dev
 
-Portfolio of João Moitinho — design engineer / creative full-stack developer.
+Portfolio of João Moitinho — full-stack software engineer.
 
 ## Stack
 

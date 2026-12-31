@@ -5,7 +5,7 @@ export const CONTACT = {
   phoneLabel: "+55 41 99503-4442",
   whatsapp: "https://wa.me/5541995034442",
   timeZone: "America/Sao_Paulo",
-  city: "Curitiba, BR",
+  city: "Presidente Venceslau, BR",
 } as const
 
 export const RESUMES = {
