@@ -92,7 +92,7 @@ export function SiteHeader() {
             <button
               type="button"
               onClick={openCommandMenu}
-              className="label hidden items-center gap-1.5 text-ink-2 transition-colors hover:text-foreground lg:flex"
+              className="label hidden items-center gap-1.5 text-ink-2 transition-colors hover:text-foreground xl:flex"
               aria-keyshortcuts="Meta+K Control+K"
             >
               <kbd className="border border-line px-1.5 py-0.5 font-mono">⌘K</kbd>

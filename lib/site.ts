@@ -18,5 +18,6 @@ export const NAV = [
   { id: "playground", href: "/#playground", en: "Playground", pt: "Playground" },
   { id: "about", href: "/about", en: "About", pt: "Sobre" },
   { id: "bio", href: "/bio", en: "Bio", pt: "Bio" },
+  { id: "lab", href: "/lab", en: "Lab", pt: "Oficina" },
   { id: "contact", href: "/contact", en: "Contact", pt: "Contato" },
 ] as const

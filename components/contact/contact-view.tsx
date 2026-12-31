@@ -17,7 +17,7 @@ export function ContactView({ socials }: { socials: Social[] }) {
 
   return (
     <div className="shell pb-[var(--space-lg)] pt-[calc(3.5rem+var(--space-lg))]">
-      <p className="label mb-[var(--space-md)] text-ink-3">05. {c("letsTalk", locale)}</p>
+      <p className="label mb-[var(--space-md)] text-ink-3">06. {c("letsTalk", locale)}</p>
       <h1 className="display text-[length:var(--step-4)]">
         <MaskLines lines={[...c("footerLines", locale)]} />
       </h1>
