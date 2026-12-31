@@ -36,16 +36,16 @@ function Entry({ project, index }: { project: LabProject; index: number }) {
         <p className="label mt-6 text-ink-3">{project.parts.join(" · ")}</p>
       </div>
 
-      <div className="col-span-4 flex flex-col gap-[var(--space-md)] md:col-span-8 lg:col-span-6 lg:col-start-7">
+      <div className="col-span-4 grid grid-cols-2 content-start gap-x-[var(--gutter)] gap-y-[var(--space-md)] md:col-span-8 lg:col-span-6 lg:col-start-7">
         {project.images.map((img) => (
-          <figure key={img.src}>
+          <figure key={img.src} className={img.half ? "col-span-1" : "col-span-2"}>
             <ClipReveal>
               <Image
                 src={img.src}
                 alt={img.caption[locale]}
                 width={img.width}
                 height={img.height}
-                sizes="(min-width: 1024px) 48vw, 100vw"
+                sizes={img.half ? "(min-width: 1024px) 24vw, 50vw" : "(min-width: 1024px) 48vw, 100vw"}
                 className="h-auto w-full bg-paper-2"
               />
             </ClipReveal>

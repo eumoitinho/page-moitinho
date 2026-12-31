@@ -7,7 +7,8 @@ export interface LabProject {
   status: LocalizedText
   body: { en: string[]; pt: string[] }
   parts: string[]
-  images: { src: string; width: number; height: number; caption: LocalizedText }[]
+  /** `half` images sit two per row. */
+  images: { src: string; width: number; height: number; half?: boolean; caption: LocalizedText }[]
 }
 
 export const LAB_PROJECTS: LabProject[] = [
@@ -36,6 +37,20 @@ export const LAB_PROJECTS: LabProject[] = [
           pt: "Modelo 3D da versão mais recente: motor de passo no carrinho (1), grade e divisória (2), trilhos curvos (3).",
         },
       },
+      {
+        src: "/lab/litter-scale.webp",
+        width: 1600,
+        height: 1600,
+        half: true,
+        caption: { en: "Part of the scale, with two load cells in printed mounts.", pt: "Parte da balança, com duas células de carga em suportes impressos." },
+      },
+      {
+        src: "/lab/litter-failed-print.webp",
+        width: 1600,
+        height: 1600,
+        half: true,
+        caption: { en: "A curved rail that failed on the printer.", pt: "Um trilho curvo que falhou na impressora." },
+      },
     ],
   },
   {
@@ -55,25 +70,33 @@ export const LAB_PROJECTS: LabProject[] = [
     parts: ["ESP32-C3", "ESPHome", "Home Assistant", "WS2812", "HC-SR04", "PETG"],
     images: [
       {
-        src: "/lab/clock-board.webp",
+        src: "/lab/clock-inside.webp",
         width: 1600,
-        height: 550,
-        caption: { en: "The original board, opened and measured.", pt: "A placa original, aberta e medida." },
+        height: 1200,
+        caption: {
+          en: "The rebuilt clock during assembly: LEDs soldered one by one, with the ESP32-C3 and the sensor below.",
+          pt: "O relógio refeito, durante a montagem: LEDs soldados um a um, com o ESP32-C3 e o sensor embaixo.",
+        },
+      },
+      {
+        src: "/lab/clock-original.webp",
+        width: 1600,
+        height: 1600,
+        half: true,
+        caption: { en: "The store-bought clock, opened before any change.", pt: "O relógio comprado, aberto antes de qualquer mudança." },
+      },
+      {
+        src: "/lab/clock-soldering.webp",
+        width: 1512,
+        height: 1512,
+        half: true,
+        caption: { en: "Two digits up close, solder and all.", pt: "Dois dígitos de perto, com solda e tudo." },
       },
       {
         src: "/lab/clock-faces.webp",
         width: 838,
         height: 163,
-        caption: {
-          en: "Display design: listening, thinking, speaking.",
-          pt: "Desenho do display: ouvindo, pensando, falando.",
-        },
-      },
-      {
-        src: "/lab/clock-case.webp",
-        width: 1000,
-        height: 600,
-        caption: { en: "3D model of the case.", pt: "Modelo 3D da caixa." },
+        caption: { en: "Display design: listening, thinking, speaking.", pt: "Desenho do display: ouvindo, pensando, falando." },
       },
     ],
   },
