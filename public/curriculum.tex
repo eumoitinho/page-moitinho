@@ -25,6 +25,8 @@
 \usepackage[T1]{fontenc}
 \input{glyphtounicode}
 \pdfgentounicode=1
+\input{glyphtounicode}
+\pdfgentounicode=1
 \usepackage[utf8]{inputenc}
 \usepackage[brazilian]{babel}
 \setlength{\multicolsep}{0pt}
@@ -124,22 +126,16 @@
 \item{Também conduzi a mídia paga em Meta Ads, Google Ads e LinkedIn Ads, da estratégia à otimização, com as metas do Q4 batidas dentro do orçamento e prestação de contas das verbas de MDF da Meta e do Google. O trabalho incluiu a mídia do evento OmniChat Connection 2026, dos públicos à manutenção das campanhas.}
 \item{Em ABM, atuei com PMM e CS em campanhas para grandes empresas, com listas enriquecidas pela Driva, para aquecer contas estratégicas antes da abordagem do time comercial.}
 \resumeItemListEnd
-\resumeSubheading{Fundador e Engenheiro de Software}{Remoto}{Relator Digital, antes MSYNC (SaaS próprio e projetos autônomos)}{2018 -- Atual}
+\resumeSubheading{Desenvolvedor Full Stack e Designer Autônomo}{Remoto}{MSync Creative Studio (estúdio próprio)}{2018 -- Atual}
 \resumeItemListStart
-\item{A Relator Digital é um SaaS multi-tenant de analytics que idealizei e desenvolvi, da modelagem do banco à operação em produção. Ele resolve um problema comum em agências: cada canal reporta um número diferente e ninguém consegue ligar investimento em mídia a receita sem planilha. O produto reúne Meta, Google Ads, GA4, Search Console, HubSpot e RD Station em uma única base e gera dashboards e relatórios agendados.}
-\item{O centro do sistema é um pipeline de ingestão próprio, com filas em BullMQ e gravação idempotente em PostgreSQL. Quando a API de um provedor falha, a sincronização retoma do último checkpoint, sem duplicar nem perder o que já foi gravado, e uma rotina de reconciliação recupera sozinha as execuções travadas. Os dados de cada cliente são isolados no próprio banco com row-level security.}
-\item{Sobre essa base funciona um analista de IA que responde perguntas em linguagem natural e cita a origem de cada dado. Antes de a resposta ser entregue, o código compara os números do texto com o resultado das consultas, para conter alucinação. Os mesmos dados podem ser consultados pelo Claude e pelo ChatGPT, por um servidor MCP com OAuth 2.1.}
-\item{Next.js, Bun, Elysia, Drizzle e Cube formam a stack, que roda em Azure Container Apps com Cloudflare na borda. Mais de 2.000 arquivos de teste e um ambiente de staging validam cada versão antes do deploy automático em produção.}
-\item{Nos projetos autônomos são mais de 50 entregas para clientes no Brasil, EUA e Europa, de um assistente de WhatsApp que entende texto, áudio e imagem com Azure OpenAI ao site de um terminal portuário com globo 3D interativo.}
+\item{Mais de 50 projetos entregues para clientes no Brasil, EUA e Europa, diretamente e por agências parceiras, com Next.js, TypeScript, Node.js, Sanity e PostgreSQL. Eles vão de um assistente de WhatsApp que entende texto, áudio e imagem com Azure OpenAI ao site de um terminal portuário com globo 3D interativo.}
+\item{O estúdio nasceu no design gráfico e ainda faz identidade visual e press kits para artistas da música.}
 \resumeItemListEnd
 \resumeSubheading{Engenheiro Full Stack Pleno}{Remoto}{TRACTIAN (IA industrial e IoT)}{Fev 2026 -- Mai 2026}
 \resumeItemListStart
 \item{Responsável no time de Growth pelas principais propriedades web da empresa, tractian.com, Academy, Events e Careers, que atendem um público B2B global em português, inglês e espanhol. A reformulação completa das páginas de indústria em português, em Next.js, aumentou em 15\% a conversão de leads inbound.}
 \item{Além das páginas, cuidei do caminho do dado entre o primeiro acesso e o negócio fechado, integrando PostHog, HubSpot e GA4. Para o RH, essa instrumentação virou um dashboard de carreiras em HogQL que o próprio time consulta.}
 \resumeItemListEnd
-\resumeSubHeadingListEnd
-\clearpage
-\resumeSubHeadingListStart
 \resumeSubheading{Desenvolvedor Full Stack}{Remoto}{NineTwo Performance (agência digital)}{Jan 2025 -- Fev 2026}
 \resumeItemListStart
 \item{Toda a carteira da agência, com mais de 25 contas, migrou de WordPress para Next.js e TypeScript sobre uma infraestrutura que montei do zero, com GitHub, Vercel e CI/CD no Azure. Foram mais de 29 projetos em produção para Brasil, EUA, Europa e América Latina, e a maior parte dos clientes dobrou os leads com o mesmo orçamento.}
@@ -147,6 +143,9 @@
 \item{O NineTwo Insights substituiu exportações espalhadas de Google Ads, Meta e GA4 por um painel único, em que cada cliente vê apenas os próprios dados. O rastreamento dos sites usa um SDK que publiquei no npm.}
 \item{Mais de 20 desses projetos usam Sanity para dar autonomia a quem edita. Em uma rede de academias, o marketing atualiza planos, preços e promoções de cada unidade sem abrir chamado para um desenvolvedor.}
 \resumeItemListEnd
+\resumeSubHeadingListEnd
+\clearpage
+\resumeSubHeadingListStart
 \resumeSubheading{Desenvolvedor Full Stack}{Remoto}{Pesados Web (marketplace de caminhões) $\cdot$ Outsourcing pela NineTwo}{Jun 2025 -- Fev 2026}
 \resumeItemListStart
 \item{Alocado pela NineTwo neste cliente, encontrei um marketplace nacional de veículos pesados preso a um WordPress que limitava busca, pagamentos e ferramentas para o vendedor. Assumi a reconstrução completa da plataforma em Next.js, TypeScript, PostgreSQL e Sanity, com busca por geolocalização, contato protegido e páginas renderizadas no servidor para SEO.}
@@ -155,6 +154,19 @@
 \resumeSubheading{Webmaster}{Remoto}{Donatti Turismo}{Ago 2022 -- Jan 2025}
 \resumeItemListStart
 \item{Site e landing pages da empresa, com conteúdo atualizado direto de uma planilha pela API do Google Sheets, o que dispensava mexer no código a cada mudança. Também cuidei das campanhas em Meta Business e Google Business, alinhadas à sazonalidade do turismo.}
+\resumeItemListEnd
+\resumeSubHeadingListEnd
+\vspace{-5mm}
+
+\section{\textbf{Projetos}}
+\vspace{1mm}
+\resumeSubHeadingListStart
+\resumeSubheading{Relator Digital}{\href{https://relator.digital}{relator.digital}}{SaaS multi-tenant de analytics, produto próprio}{2025 -- Atual}
+\resumeItemListStart
+\item{SaaS que idealizei e desenvolvi, da modelagem do banco à operação em produção. Ele resolve um problema comum em agências: cada canal reporta um número diferente e ninguém consegue ligar investimento em mídia a receita sem planilha. O produto reúne Meta, Google Ads, GA4, Search Console, HubSpot e RD Station em uma única base e gera dashboards e relatórios agendados.}
+\item{O centro do sistema é um pipeline de ingestão próprio, com filas em BullMQ e gravação idempotente em PostgreSQL. Quando a API de um provedor falha, a sincronização retoma do último checkpoint, sem duplicar nem perder o que já foi gravado, e uma rotina de reconciliação recupera sozinha as execuções travadas. Os dados de cada cliente são isolados no próprio banco com row-level security.}
+\item{Sobre essa base funciona um analista de IA que responde perguntas em linguagem natural e cita a origem de cada dado. Antes de a resposta ser entregue, o código compara os números do texto com o resultado das consultas, para conter alucinação. Os mesmos dados podem ser consultados pelo Claude e pelo ChatGPT, por um servidor MCP com OAuth 2.1.}
+\item{Next.js, Bun, Elysia, Drizzle e Cube formam a stack, que roda em Azure Container Apps com Cloudflare na borda. Mais de 2.000 arquivos de teste e um ambiente de staging validam cada versão antes do deploy automático em produção.}
 \resumeItemListEnd
 \resumeSubHeadingListEnd
 \vspace{-5mm}

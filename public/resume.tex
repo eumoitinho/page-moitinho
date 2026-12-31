@@ -25,6 +25,8 @@
 \usepackage[T1]{fontenc}
 \input{glyphtounicode}
 \pdfgentounicode=1
+\input{glyphtounicode}
+\pdfgentounicode=1
 \usepackage[utf8]{inputenc}
 \usepackage[english]{babel}
 \setlength{\multicolsep}{0pt}
@@ -124,22 +126,16 @@
 \item{I also ran paid media on Meta Ads, Google Ads and LinkedIn Ads, from strategy to optimization, meeting Q4 targets within budget and reporting on co-marketing funds (MDF) from Meta and Google. This included media for the OmniChat Connection 2026 event, from audiences to ongoing campaign management.}
 \item{In account-based marketing, I worked with product marketing and customer success on campaigns for large companies, with lists enriched through Driva, to warm up strategic accounts before the sales team reached out.}
 \resumeItemListEnd
-\resumeSubheading{Founder \& Software Engineer}{Remote}{Relator Digital, formerly MSYNC (own SaaS and freelance projects)}{2018 -- Present}
+\resumeSubheading{Freelance Full-stack Developer \& Designer}{Remote}{MSync Creative Studio (own studio)}{2018 -- Present}
 \resumeItemListStart
-\item{Relator Digital is a multi-tenant analytics SaaS I conceived and developed, from database modeling to running it in production. It addresses a common agency problem: every channel reports a different number, and nobody can tie ad spend to revenue without a spreadsheet. The product brings Meta, Google Ads, GA4, Search Console, HubSpot and RD Station into one database and produces dashboards and scheduled reports.}
-\item{At its core is a custom ingestion pipeline with BullMQ queues and idempotent writes to PostgreSQL. When a provider's API fails, the sync resumes from its last checkpoint without duplicating or losing what was already saved, and a reconciliation routine recovers stuck runs on its own. Each client's data is isolated in the database itself with row-level security.}
-\item{On top of that data, an AI analyst answers questions in natural language and cites where each figure came from. Before an answer is delivered, code compares the numbers in the text with the query results to contain hallucinations. Claude and ChatGPT can query the same data through an MCP server with OAuth 2.1.}
-\item{The stack is Next.js, Bun, Elysia, Drizzle and Cube, running on Azure Container Apps with Cloudflare at the edge. More than 2,000 test files and a staging environment validate each version before it deploys to production automatically.}
-\item{Freelance work adds 50+ projects for clients in Brazil, the US and Europe, from a WhatsApp assistant that understands text, audio and images with Azure OpenAI to a port terminal website with an interactive 3D globe.}
+\item{More than 50 projects delivered for clients in Brazil, the US and Europe, directly and through partner agencies, with Next.js, TypeScript, Node.js, Sanity and PostgreSQL. They range from a WhatsApp assistant that understands text, audio and images with Azure OpenAI to a port terminal website with an interactive 3D globe.}
+\item{The studio began with graphic design and still delivers brand identity and press kits for music artists.}
 \resumeItemListEnd
 \resumeSubheading{Mid-level Full Stack Engineer}{Remote}{TRACTIAN (Industrial AI and IoT)}{Feb 2026 -- May 2026}
 \resumeItemListStart
 \item{Responsible within the Growth team for the company's main web properties, tractian.com, Academy, Events and Careers, serving a global B2B audience in Portuguese, English and Spanish. A full revamp of the Portuguese industry pages in Next.js raised inbound lead conversion by 15\%.}
 \item{Beyond the pages, I looked after the data path from first visit to closed deal, integrating PostHog, HubSpot and GA4. For HR, that instrumentation became a careers dashboard in HogQL that the team uses directly.}
 \resumeItemListEnd
-\resumeSubHeadingListEnd
-\clearpage
-\resumeSubHeadingListStart
 \resumeSubheading{Full Stack Developer}{Remote}{NineTwo Performance (digital agency)}{Jan 2025 -- Feb 2026}
 \resumeItemListStart
 \item{The agency's whole portfolio of 25+ accounts moved from WordPress to Next.js and TypeScript on infrastructure I set up from scratch with GitHub, Vercel and CI/CD on Azure. That meant 29+ projects in production for Brazil, the US, Europe and Latin America, and most clients doubled their leads on the same budget.}
@@ -147,6 +143,9 @@
 \item{NineTwo Insights replaced scattered exports from Google Ads, Meta and GA4 with a single dashboard where each client sees only their own data. Site tracking uses an SDK I published to npm.}
 \item{More than 20 of these projects use Sanity to give editors autonomy. At a gym chain, the marketing team updates plans, prices and promotions for each location without filing a request to a developer.}
 \resumeItemListEnd
+\resumeSubHeadingListEnd
+\clearpage
+\resumeSubHeadingListStart
 \resumeSubheading{Full Stack Developer}{Remote}{Pesados Web (truck marketplace) $\cdot$ Outsourcing engagement through NineTwo}{Jun 2025 -- Feb 2026}
 \resumeItemListStart
 \item{Assigned to this client by NineTwo, I found a national heavy-vehicle marketplace held back by a WordPress setup that limited search, payments and seller tools. I took on the full rebuild of the platform with Next.js, TypeScript, PostgreSQL and Sanity, adding geolocation search, protected contacts and server-rendered pages for SEO.}
@@ -155,6 +154,19 @@
 \resumeSubheading{Webmaster}{Remote}{Donatti Turismo}{Aug 2022 -- Jan 2025}
 \resumeItemListStart
 \item{Company website and landing pages, with content updated straight from a spreadsheet through the Google Sheets API, so routine changes needed no code. I also ran campaigns on Meta Business and Google Business, aligned with tourism seasonality.}
+\resumeItemListEnd
+\resumeSubHeadingListEnd
+\vspace{-5mm}
+
+\section{\textbf{Projects}}
+\vspace{1mm}
+\resumeSubHeadingListStart
+\resumeSubheading{Relator Digital}{\href{https://relator.digital}{relator.digital}}{Multi-tenant analytics SaaS, own product}{2025 -- Present}
+\resumeItemListStart
+\item{A SaaS I conceived and developed, from database modeling to running it in production. It addresses a common agency problem: every channel reports a different number, and nobody can tie ad spend to revenue without a spreadsheet. The product brings Meta, Google Ads, GA4, Search Console, HubSpot and RD Station into one database and produces dashboards and scheduled reports.}
+\item{At its core is a custom ingestion pipeline with BullMQ queues and idempotent writes to PostgreSQL. When a provider's API fails, the sync resumes from its last checkpoint without duplicating or losing what was already saved, and a reconciliation routine recovers stuck runs on its own. Each client's data is isolated in the database itself with row-level security.}
+\item{On top of that data, an AI analyst answers questions in natural language and cites where each figure came from. Before an answer is delivered, code compares the numbers in the text with the query results to contain hallucinations. Claude and ChatGPT can query the same data through an MCP server with OAuth 2.1.}
+\item{The stack is Next.js, Bun, Elysia, Drizzle and Cube, running on Azure Container Apps with Cloudflare at the edge. More than 2,000 test files and a staging environment validate each version before it deploys to production automatically.}
 \resumeItemListEnd
 \resumeSubHeadingListEnd
 \vspace{-5mm}

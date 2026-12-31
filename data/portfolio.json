@@ -14,10 +14,10 @@
     "location": "Presidente Venceslau, São Paulo, Brazil",
     "availableForWork": true,
     "currentRole": {
-      "en": "Founder & Software Engineer",
-      "pt": "Fundador e Engenheiro de Software"
+      "en": "Freelance Full-stack Developer & Designer",
+      "pt": "Desenvolvedor Full Stack e Designer Autônomo"
     },
-    "currentCompany": "Relator Digital",
+    "currentCompany": "MSync Creative Studio",
     "currentPeriod": "2018 – Present",
     "photoUrl": "/profile-photo.jpg"
   },
@@ -99,28 +99,24 @@
       "id": "4",
       "year": "2018 – Present",
       "role": {
-        "en": "Founder & Software Engineer",
-        "pt": "Fundador e Engenheiro de Software"
+        "en": "Freelance Full-stack Developer & Designer",
+        "pt": "Desenvolvedor Full Stack e Designer Autônomo"
       },
-      "company": "Relator Digital (formerly MSYNC)",
+      "company": "MSync Creative Studio",
       "location": "Brasil • Remote",
       "description": {
-        "en": "Relator Digital is a multi-tenant analytics SaaS I conceived and developed, from database modeling to running it in production. It addresses a common agency problem: every channel reports a different number, and nobody can tie ad spend to revenue without a spreadsheet. The product brings Meta, Google Ads, GA4, Search Console, HubSpot and RD Station into one database and produces dashboards and scheduled reports.\nAt its core is a custom ingestion pipeline with BullMQ queues and idempotent writes to PostgreSQL. When a provider's API fails, the sync resumes from its last checkpoint without duplicating or losing what was already saved, and a reconciliation routine recovers stuck runs on its own. Each client's data is isolated in the database itself with row-level security.\nOn top of that data, an AI analyst answers questions in natural language and cites where each figure came from. Before an answer is delivered, code compares the numbers in the text with the query results to contain hallucinations. Claude and ChatGPT can query the same data through an MCP server with OAuth 2.1.\nThe stack is Next.js, Bun, Elysia, Drizzle and Cube, running on Azure Container Apps with Cloudflare at the edge. More than 2,000 test files and a staging environment validate each version before it deploys to production automatically.\nFreelance work adds 50+ projects for clients in Brazil, the US and Europe, from a WhatsApp assistant that understands text, audio and images with Azure OpenAI to a port terminal website with an interactive 3D globe.\nThe studio also has a design side, with press kits, EPKs and cover art for artists such as Welker, Berg and Silver Panda.",
-        "pt": "A Relator Digital é um SaaS multi-tenant de analytics que idealizei e desenvolvi, da modelagem do banco à operação em produção. Ele resolve um problema comum em agências: cada canal reporta um número diferente e ninguém consegue ligar investimento em mídia a receita sem planilha. O produto reúne Meta, Google Ads, GA4, Search Console, HubSpot e RD Station em uma única base e gera dashboards e relatórios agendados.\nO centro do sistema é um pipeline de ingestão próprio, com filas em BullMQ e gravação idempotente em PostgreSQL. Quando a API de um provedor falha, a sincronização retoma do último checkpoint, sem duplicar nem perder o que já foi gravado, e uma rotina de reconciliação recupera sozinha as execuções travadas. Os dados de cada cliente são isolados no próprio banco com row-level security.\nSobre essa base funciona um analista de IA que responde perguntas em linguagem natural e cita a origem de cada dado. Antes de a resposta ser entregue, o código compara os números do texto com o resultado das consultas, para conter alucinação. Os mesmos dados podem ser consultados pelo Claude e pelo ChatGPT, por um servidor MCP com OAuth 2.1.\nNext.js, Bun, Elysia, Drizzle e Cube formam a stack, que roda em Azure Container Apps com Cloudflare na borda. Mais de 2.000 arquivos de teste e um ambiente de staging validam cada versão antes do deploy automático em produção.\nNos projetos autônomos são mais de 50 entregas para clientes no Brasil, EUA e Europa, de um assistente de WhatsApp que entende texto, áudio e imagem com Azure OpenAI ao site de um terminal portuário com globo 3D interativo.\nO estúdio também tem um lado de design, com press kits, EPKs e capas para artistas como Welker, Berg e Silver Panda."
+        "en": "More than 50 projects delivered for clients in Brazil, the US and Europe, directly and through partner agencies, with Next.js, TypeScript, Node.js, Sanity and PostgreSQL. They range from a WhatsApp assistant that understands text, audio and images with Azure OpenAI to a port terminal website with an interactive 3D globe.\nThe studio began with graphic design and still delivers brand identity and press kits for music artists.",
+        "pt": "Mais de 50 projetos entregues para clientes no Brasil, EUA e Europa, diretamente e por agências parceiras, com Next.js, TypeScript, Node.js, Sanity e PostgreSQL. Eles vão de um assistente de WhatsApp que entende texto, áudio e imagem com Azure OpenAI ao site de um terminal portuário com globo 3D interativo.\nO estúdio nasceu no design gráfico e ainda faz identidade visual e press kits para artistas da música."
       },
       "tech": [
         "Next.js",
         "TypeScript",
-        "Bun",
-        "Elysia",
+        "Node.js",
+        "Sanity CMS",
         "PostgreSQL",
-        "Drizzle",
-        "BullMQ",
-        "Cube",
-        "Azure",
-        "Cloudflare",
-        "MCP",
-        "Figma"
+        "Azure OpenAI",
+        "Figma",
+        "Adobe Suite"
       ]
     },
     {
@@ -520,7 +516,8 @@
         "/screenshots/relator/crm.webp",
         "/screenshots/relator/relatorio.webp",
         "/screenshots/relator/landing.webp"
-      ]
+      ],
+      "year": "2025"
     },
     {
       "id": "omnichat-connection",
