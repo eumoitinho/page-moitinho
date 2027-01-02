@@ -5,6 +5,7 @@ import { useLanguage } from "@/contexts/language-context"
 import { c } from "@/lib/copy"
 import { LAB_ALSO, LAB_PROJECTS, LAB_ROUTINES, type LabImage, type LabProject } from "@/lib/lab"
 import { pad } from "@/lib/projects"
+import { HousePanelViewer } from "./house-panel"
 import { SilentVideo } from "./silent-video"
 import { ClipReveal, MaskLines, Reveal } from "@/components/motion/primitives"
 
@@ -69,40 +70,19 @@ function Entry({ project, index }: { project: LabProject; index: number }) {
 
 function Panel() {
   const { locale } = useLanguage()
-  const energy = c("labPanelEnergy", locale)
   return (
     <section id="panel" aria-labelledby="lab-panel" className="scroll-mt-16 border-t border-ink pb-[var(--space-xl)] pt-4">
-      <figure>
-        <ClipReveal>
-          {/* The full screen is unreadable on a phone, so phones get the solar card alone. */}
-          <Image src="/lab/panel-solar.webp" alt={energy} width={1414} height={1078} sizes="100vw" className="h-auto w-full bg-paper-2 md:hidden" />
-          <Image src="/lab/panel-energy.webp" alt={energy} width={2400} height={1118} sizes="100vw" className="hidden h-auto w-full bg-paper-2 md:block" />
-        </ClipReveal>
-        <figcaption className="label mt-2 text-ink-3">{energy}</figcaption>
-      </figure>
+      <div className="grid-12 mb-[var(--space-md)] gap-y-4">
+        <h2 id="lab-panel" className="headline col-span-4 text-[length:var(--step-3)] md:col-span-8 lg:col-span-6">
+          {c("labPanel", locale)}
+        </h2>
+        <p className="col-span-4 max-w-[60ch] text-ink-2 md:col-span-8 lg:col-span-5 lg:col-start-8">{c("labPanelBody", locale)}</p>
+      </div>
 
-      <div className="grid-12 mt-[var(--space-lg)] gap-y-[var(--space-md)]">
-        <div className="col-span-4 md:col-span-8 lg:col-span-5">
-          <h2 id="lab-panel" className="headline text-[length:var(--step-3)]">
-            {c("labPanel", locale)}
-          </h2>
-          <Reveal>
-            <p className="mt-6 max-w-[60ch] text-ink-2">{c("labPanelBody", locale)}</p>
-          </Reveal>
-          <figure className="mt-[var(--space-md)]">
-            <ClipReveal>
-              <Image
-                src="/lab/panel-printer.webp"
-                alt={c("labPanelPrinter", locale)}
-                width={1048}
-                height={570}
-                sizes="(min-width: 1024px) 40vw, 100vw"
-                className="h-auto w-full bg-paper-2"
-              />
-            </ClipReveal>
-            <figcaption className="label mt-2 text-ink-3">{c("labPanelPrinter", locale)}</figcaption>
-          </figure>
-        </div>
+      <HousePanelViewer />
+
+      <div className="grid-12 mt-[var(--space-lg)] gap-y-6">
+        <h3 className="headline col-span-4 text-[length:var(--step-2)] md:col-span-8 lg:col-span-5">{c("labRoutines", locale)}</h3>
         <ul className="col-span-4 border-t border-line md:col-span-8 lg:col-span-6 lg:col-start-7">
           {LAB_ROUTINES.map((r) => (
             <li key={r.en} className="border-b border-line py-4 text-[length:var(--step-1)] leading-snug tracking-[-0.01em]">
