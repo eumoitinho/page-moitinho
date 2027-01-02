@@ -14,10 +14,10 @@ export function LabTeaser() {
       <Link href="/lab" className="group grid-12 items-center gap-y-6 border-y border-line py-[var(--space-md)]">
         <div className="col-span-4 md:col-span-4 lg:col-span-5">
           <Image
-            src="/lab/clock-faces.webp"
+            src="/lab/clock-lit.webp"
             alt=""
-            width={838}
-            height={163}
+            width={1040}
+            height={690}
             sizes="(min-width: 1024px) 40vw, (min-width: 768px) 50vw, 100vw"
             className="h-auto w-full"
           />

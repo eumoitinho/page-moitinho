@@ -56,26 +56,26 @@ export const LAB_PROJECTS: LabProject[] = [
   {
     id: "clock",
     title: { en: "A desk clock that listens", pt: "O relógio que escuta" },
-    status: { en: "Assembled, being tuned", pt: "Montado, em ajuste" },
+    status: { en: "On my desk, being tuned", pt: "Na minha mesa, em ajuste" },
     body: {
       en: [
         "It started as an ordinary LED clock that lost the time whenever the power went out. I opened it, mapped the board with a multimeter until I understood how the display was wired, and then replaced the electronics with an ESP32-C3, addressable LEDs and a 3D-printed case.",
-        "Now the time comes from the internet, and the display works as the face of the voice assistant in my office: it changes while the assistant listens, thinks and speaks. The presence sensor still mistakes the desk for a person, so that part is on the bench.",
+        "Now the time comes from the internet, and the display works as the face of the voice assistant in my office: it changes while the assistant listens, thinks and speaks. The presence sensor still mistakes the desk for a person, so that part is still being tuned.",
       ],
       pt: [
         "Começou como um relógio de LED comum, que perdia a hora sempre que ficava sem energia. Abri, mapeei a placa com o multímetro até entender como o display era ligado e troquei a eletrônica por um ESP32-C3, LEDs endereçáveis e uma caixa impressa em 3D.",
-        "Hoje a hora vem da internet e o display virou o rosto do assistente de voz do escritório: ele muda enquanto o assistente ouve, pensa e fala. O sensor de presença ainda confunde a mesa com uma pessoa, então essa parte continua na bancada.",
+        "Hoje a hora vem da internet e o display virou o rosto do assistente de voz do escritório: ele muda enquanto o assistente ouve, pensa e fala. O sensor de presença ainda confunde a mesa com uma pessoa, então essa parte ainda está em ajuste.",
       ],
     },
     parts: ["ESP32-C3", "ESPHome", "Home Assistant", "WS2812", "HC-SR04", "PETG"],
     images: [
       {
-        src: "/lab/clock-inside.webp",
-        width: 1600,
-        height: 1200,
+        src: "/lab/clock-lit.webp",
+        width: 1040,
+        height: 690,
         caption: {
-          en: "The rebuilt clock during assembly: LEDs soldered one by one, with the ESP32-C3 and the sensor below.",
-          pt: "O relógio refeito, durante a montagem: LEDs soldados um a um, com o ESP32-C3 e o sensor embaixo.",
+          en: "The clock on my desk, with the distance sensor in front.",
+          pt: "O relógio na minha mesa, com o sensor de distância na frente.",
         },
       },
       {
@@ -86,11 +86,34 @@ export const LAB_PROJECTS: LabProject[] = [
         caption: { en: "The store-bought clock, opened before any change.", pt: "O relógio comprado, aberto antes de qualquer mudança." },
       },
       {
-        src: "/lab/clock-soldering.webp",
-        width: 1512,
-        height: 1512,
+        src: "/lab/clock-leds.webp",
+        width: 1400,
+        height: 1400,
         half: true,
-        caption: { en: "Two digits up close, solder and all.", pt: "Dois dígitos de perto, com solda e tudo." },
+        caption: {
+          en: "Strips of addressable LEDs cut and laid out as digits.",
+          pt: "Fita de LEDs endereçáveis cortada e montada em forma de dígitos.",
+        },
+      },
+      {
+        src: "/lab/clock-inside.webp",
+        width: 1200,
+        height: 1200,
+        half: true,
+        caption: {
+          en: "The rebuilt clock during assembly: LEDs soldered one by one, with the ESP32-C3 below.",
+          pt: "O relógio refeito, durante a montagem: LEDs soldados um a um, com o ESP32-C3 embaixo.",
+        },
+      },
+      {
+        src: "/lab/clock-test.webp",
+        width: 1400,
+        height: 1400,
+        half: true,
+        caption: {
+          en: "Testing the LEDs, with the reflector lifted.",
+          pt: "LEDs acesos em teste, com o refletor levantado.",
+        },
       },
       {
         src: "/lab/clock-faces.webp",
