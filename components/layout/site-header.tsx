@@ -21,6 +21,7 @@ export function SiteHeader() {
   const pathname = usePathname()
   const [hidden, setHidden] = useState(false)
   const [scrolled, setScrolled] = useState(false)
+  const [pastHero, setPastHero] = useState(false)
   const [menuOpen, setMenuOpen] = useState(false)
   const lastY = useRef(0)
 
@@ -33,6 +34,7 @@ export function SiteHeader() {
       requestAnimationFrame(() => {
         const y = window.scrollY
         setScrolled(y > 8)
+        setPastHero(y > window.innerHeight * 0.75)
         setHidden(y > 160 && y > lastY.current + 4 ? true : y < lastY.current - 4 ? false : (h) => h)
         lastY.current = y
         ticking = false
@@ -55,15 +57,15 @@ export function SiteHeader() {
         <div className="shell grid-12 h-14 items-center">
           <Link
             href="/"
-            className="col-span-3 flex items-center transition-colors hover:text-signal md:col-span-6 lg:col-span-3"
+            className="col-span-3 flex h-14 items-center transition-colors hover:text-signal md:col-span-6 lg:col-span-3"
           >
-            {pathname === "/" ? (
+            {pathname === "/" && !pastHero ? (
               // the home page already opens with the full signature
               <span aria-label="João Moitinho" role="img" className="text-[1.35rem] font-bold leading-none tracking-[-0.05em]">
                 JM.
               </span>
             ) : (
-              <Signature className="h-11 w-auto" />
+              <Signature key={String(pastHero)} className="h-11 w-auto animate-in fade-in duration-500" />
             )}
           </Link>
 

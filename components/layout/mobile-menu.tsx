@@ -55,7 +55,7 @@ export function MobileMenu({ open, onClose }: { open: boolean; onClose: () => vo
           role="dialog"
           aria-modal="true"
           aria-label={c("menu", locale)}
-          className="scheme-invert fixed inset-0 z-[60] flex flex-col"
+          className="scheme-invert fixed inset-0 z-[60] flex flex-col overflow-y-auto overscroll-contain"
           initial={reduce ? { opacity: 0 } : { clipPath: "inset(0 0 100% 0)" }}
           animate={reduce ? { opacity: 1 } : { clipPath: "inset(0 0 0% 0)" }}
           exit={reduce ? { opacity: 0 } : { clipPath: "inset(0 0 100% 0)" }}
@@ -84,9 +84,9 @@ export function MobileMenu({ open, onClose }: { open: boolean; onClose: () => vo
                     <Link
                       href={item.href}
                       onClick={onClose}
-                      className="flex items-baseline justify-between gap-4 py-3"
+                      className="flex items-baseline justify-between gap-4 py-[clamp(0.5rem,1.4svh,0.75rem)]"
                     >
-                      <span className="display text-[length:clamp(2.75rem,13vw,6rem)]">{item[locale]}</span>
+                      <span className="display text-[length:clamp(2rem,min(13vw,6.4svh),6rem)]">{item[locale]}</span>
                                           </Link>
                   </m.div>
                 </li>

@@ -26,18 +26,16 @@ function Connector({ from, to, index }: { from: number; to: number; index: numbe
       <Bus n={to} position="bottom" />
       <m.span
         className="absolute left-1/2 top-0 h-full w-px origin-top bg-ink"
-        initial={reduce ? false : { scaleY: 0 }}
+        initial={{ scaleY: 0 }}
         whileInView={{ scaleY: 1 }}
         viewport={{ once: true, margin: "0px 0px -10% 0px" }}
-        transition={{ duration: 0.5, delay: 0.15 + index * 0.12, ease: [0.16, 1, 0.3, 1] }}
+        transition={reduce ? { duration: 0 } : { duration: 0.5, delay: 0.15 + index * 0.12, ease: [0.16, 1, 0.3, 1] }}
       />
       {/* data pulse travelling down the spine */}
-      {!reduce && (
-        <span
-          className="absolute left-1/2 top-0 size-1.5 -translate-x-1/2 bg-signal motion-safe:animate-[pulse-down_2.4s_var(--ease-in-out)_infinite]"
+      <span
+          className="absolute left-1/2 top-0 size-1.5 -translate-x-1/2 bg-signal motion-reduce:hidden motion-safe:animate-[pulse-down_2.4s_var(--ease-in-out)_infinite]"
           style={{ animationDelay: `${index * 0.35}s` }}
         />
-      )}
     </div>
   )
 }
@@ -63,10 +61,10 @@ export function ArchitectureDiagram({ tiers, caption }: { tiers: Tier[]; caption
               <m.div
                 key={node.label}
                 className="relative border border-ink bg-paper px-[clamp(0.5rem,0.3rem+0.8vw,1rem)] py-3"
-                initial={reduce ? false : { opacity: 0, y: 8 }}
+                initial={{ opacity: 0, y: 8 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, margin: "0px 0px -10% 0px" }}
-                transition={{ duration: 0.5, delay: i * 0.12 + j * 0.04, ease: [0.16, 1, 0.3, 1] }}
+                transition={reduce ? { duration: 0 } : { duration: 0.5, delay: i * 0.12 + j * 0.04, ease: [0.16, 1, 0.3, 1] }}
               >
                 <span className="label block text-ink-3">
                   {String(i + 1).padStart(2, "0")}.{j + 1}

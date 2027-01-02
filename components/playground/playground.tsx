@@ -10,12 +10,12 @@ import type { Project } from "@/types/portfolio"
 
 /* Freeform placement on the 12-col grid. Deliberately off-grid vertically. */
 const LAYOUT = [
-  { cls: "md:col-span-5 lg:col-span-5 lg:col-start-1", aspect: "aspect-[5/4]" },
-  { cls: "md:col-span-3 lg:col-span-4 lg:col-start-8 md:mt-[var(--space-xl)]", aspect: "aspect-[4/5]" },
-  { cls: "md:col-span-3 md:col-start-2 lg:col-span-3 lg:col-start-3 lg:-mt-[var(--space-lg)]", aspect: "aspect-square" },
-  { cls: "md:col-span-4 md:col-start-5 lg:col-span-5 lg:col-start-7 lg:mt-[var(--space-lg)]", aspect: "aspect-[5/4]" },
-  { cls: "md:col-span-5 md:col-start-2 lg:col-span-4 lg:col-start-4 lg:mt-[var(--space-lg)]", aspect: "aspect-[4/3]" },
-  { cls: "md:col-span-3 lg:col-span-3 lg:col-start-9", aspect: "aspect-[4/5]" },
+  { cls: "md:col-span-5 lg:col-span-5 lg:col-start-1", aspect: "md:aspect-[5/4]" },
+  { cls: "md:col-span-3 lg:col-span-4 lg:col-start-8 md:mt-[var(--space-xl)]", aspect: "md:aspect-[4/5]" },
+  { cls: "md:col-span-3 md:col-start-2 lg:col-span-3 lg:col-start-3 lg:-mt-[var(--space-lg)]", aspect: "md:aspect-square" },
+  { cls: "md:col-span-4 md:col-start-5 lg:col-span-5 lg:col-start-7 lg:mt-[var(--space-lg)]", aspect: "md:aspect-[5/4]" },
+  { cls: "md:col-span-5 md:col-start-2 lg:col-span-4 lg:col-start-4 lg:mt-[var(--space-lg)]", aspect: "md:aspect-[4/3]" },
+  { cls: "md:col-span-3 lg:col-span-3 lg:col-start-9", aspect: "md:aspect-[4/5]" },
 ]
 
 function Piece({
@@ -30,7 +30,7 @@ function Piece({
   const title = getLocalizedText(project.title, locale)
 
   return (
-    <figure className={`col-span-4 ${layout.cls}`}>
+    <figure className={`${index === 0 ? "col-span-4" : "col-span-2"} ${layout.cls}`}>
       <a
         href={project.url}
         target="_blank"
@@ -38,8 +38,8 @@ function Piece({
         className="group block"
         data-cursor="Behance ↗"
       >
-        <ClipReveal from="bottom" delay={0.05 * index}>
-          <div className={`relative ${layout.aspect} overflow-hidden bg-paper-2`}>
+        <ClipReveal from="bottom" delay={index % 2 ? 0.08 : 0}>
+          <div className={`relative ${index === 0 ? "aspect-[5/4]" : "aspect-square"} ${layout.aspect} overflow-hidden bg-paper-2`}>
             <Image
               src={project.image}
               alt={title}
@@ -49,8 +49,8 @@ function Piece({
             />
           </div>
         </ClipReveal>
-        <figcaption className="mt-3 grid grid-cols-[1fr_auto] items-baseline gap-x-3">
-          <span className="text-[1.05rem] font-medium leading-snug tracking-[-0.015em]">
+        <figcaption className="mt-3 grid gap-y-1 md:grid-cols-[1fr_auto] items-baseline gap-x-3">
+          <span className="font-medium md:text-[1.05rem] leading-snug tracking-[-0.015em]">
             {title}
           </span>
           <span className="label flex items-center gap-2 text-ink-2">

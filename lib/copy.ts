@@ -8,7 +8,7 @@ const copy = {
     pt: "Interfaces, APIs, dados e agentes de IA. Da arquitetura à produção.",
   },
   viewWork: { en: "View selected work", pt: "Ver trabalhos" },
-  aboutResume: { en: "About & resume", pt: "Sobre & currículo" },
+  aboutResume: { en: "Career & resume", pt: "Carreira e currículo" },
   available: { en: "Open to full-stack roles", pt: "Aberto a vagas full stack" },
 
   selectedWork: { en: "Selected work", pt: "Trabalhos selecionados" },
@@ -44,7 +44,7 @@ const copy = {
 
   capabilities: { en: "What I do", pt: "O que eu faço" },
 
-  about: { en: "About", pt: "Sobre" },
+  career: { en: "Career", pt: "Carreira" },
   aboutLead: {
     en: "I take products from a blank canvas to production.",
     pt: "Levo produtos da tela em branco até a produção.",
@@ -68,8 +68,10 @@ const copy = {
   experience: { en: "Experience", pt: "Experiência" },
   education: { en: "Education", pt: "Formação" },
   certifications: { en: "Certifications", pt: "Certificações" },
-  fullAbout: { en: "Full profile", pt: "Perfil completo" },
-  bio: { en: "Bio: the person behind the work", pt: "Bio: a pessoa por trás do trabalho" },
+  fullAbout: { en: "Full career & resume", pt: "Carreira completa e currículo" },
+  personal: { en: "Personal", pt: "Pessoal" },
+  bio: { en: "Who I am outside work", pt: "Quem eu sou fora do trabalho" },
+  toCareer: { en: "Looking for my career?", pt: "Procurando minha carreira?" },
   present: { en: "Present", pt: "Atual" },
 
   footerLines: {

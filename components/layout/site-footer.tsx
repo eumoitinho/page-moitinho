@@ -63,10 +63,10 @@ export function SiteFooter() {
           <div className="grid-12 gap-y-8 border-t border-line pt-6">
             <div className="col-span-2 md:col-span-2 lg:col-span-3">
               <p className="label mb-3 text-ink-3">{c("elsewhere", locale)}</p>
-              <ul className="space-y-1">
+              <ul className="md:space-y-1">
                 {SOCIALS.map((s) => (
                   <li key={s.name}>
-                    <a href={s.url} target="_blank" rel="noopener noreferrer" className="group inline-flex min-h-8 items-center gap-2">
+                    <a href={s.url} target="_blank" rel="noopener noreferrer" className="group inline-flex min-h-11 md:min-h-8 items-center gap-2">
                       <Roll>{s.name}</Roll>
                       <SwapArrow />
                     </a>
@@ -76,17 +76,17 @@ export function SiteFooter() {
             </div>
             <div className="col-span-2 md:col-span-2 lg:col-span-3">
               <p className="label mb-3 text-ink-3">{c("resume", locale)}</p>
-              <ul className="space-y-1">
+              <ul className="md:space-y-1">
                 {(["en", "pt"] as const).map((l) => (
                   <li key={l}>
-                    <a href={RESUMES[l].href} target="_blank" rel="noopener noreferrer" className="group inline-flex min-h-8 items-center gap-2">
+                    <a href={RESUMES[l].href} target="_blank" rel="noopener noreferrer" className="group inline-flex min-h-11 md:min-h-8 items-center gap-2">
                       <Roll>{RESUMES[l].label}</Roll>
                       <SwapArrow />
                     </a>
                   </li>
                 ))}
                 <li>
-                  <a href={CONTACT.whatsapp} target="_blank" rel="noopener noreferrer" className="group inline-flex min-h-8 items-center gap-2">
+                  <a href={CONTACT.whatsapp} target="_blank" rel="noopener noreferrer" className="group inline-flex min-h-11 md:min-h-8 items-center gap-2">
                     <Roll>WhatsApp</Roll>
                     <SwapArrow />
                   </a>

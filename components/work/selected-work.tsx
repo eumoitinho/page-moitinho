@@ -6,98 +6,54 @@ import { useLanguage } from "@/contexts/language-context"
 import { c } from "@/lib/copy"
 import { getLocalizedText } from "@/lib/localized-text"
 import { ClipReveal, MaskLines, Reveal } from "@/components/motion/primitives"
-import { Roll, SwapArrow } from "@/components/ui-icons"
+import { SwapArrow } from "@/components/ui-icons"
 import { ProjectMedia } from "./project-media"
 import type { Project } from "@/types/portfolio"
 
-function ProjectBlock({ project, index }: { project: Project; index: number }) {
+/**
+ * One card, one link: the picture first, then the name and a line about it.
+ * The first project opens the section full width; the others sit in pairs,
+ * the right column a step lower, like the playground grid.
+ */
+function ProjectCard({ project, index }: { project: Project; index: number }) {
   const { locale } = useLanguage()
   const [hovered, setHovered] = useState(false)
   const title = getLocalizedText(project.title, locale).split(" | ")[0]
   const summary = project.highlight ? getLocalizedText(project.highlight, locale) : getLocalizedText(project.description, locale)
-  const flip = index % 2 === 1
-  const href = `/work/${project.id}`
+  const lead = index === 0
+  const right = !lead && index % 2 === 0
 
   return (
     <article
-      className="group/project grid-12 relative border-t border-line pb-[var(--space-xl)] pt-4"
+      data-cursor={c("viewCase", locale)}
+      className={`group relative col-span-4 ${lead ? "md:col-span-8 lg:col-span-12" : "lg:col-span-6"} ${right ? "md:mt-[var(--space-lg)]" : ""}`}
       onPointerEnter={(e) => e.pointerType === "mouse" && setHovered(true)}
       onPointerLeave={() => setHovered(false)}
     >
-      {/* Metadata rail */}
-      <div className="label col-span-4 mb-[var(--space-md)] grid grid-cols-4 gap-x-[var(--gutter)] text-ink-2 md:col-span-8 md:grid-cols-8 lg:col-span-12 lg:grid-cols-12">
-        <span className="col-span-3 md:col-span-7 lg:col-span-11">{project.type}</span>
-        <span className="col-span-1 text-right">{project.year ?? ""}</span>
-      </div>
+      <ClipReveal delay={right ? 0.1 : 0}>
+        <ProjectMedia
+          id={project.id}
+          src={project.image}
+          gif={project.gifImage}
+          alt=""
+          chrome={false}
+          aspect={lead ? "aspect-[16/9] md:aspect-[2/1]" : "aspect-[16/9]"}
+          hovered={hovered}
+          sizes={lead ? "100vw" : "(min-width: 768px) 50vw, 100vw"}
+        />
+      </ClipReveal>
 
-      {/* Title */}
-      <h3
-        className={`col-span-4 mb-[var(--space-md)] md:col-span-8 lg:col-span-11 ${flip ? "lg:col-start-2" : ""}`}
-      >
-        <Link
-          href={href}
-          className={`headline block outline-offset-8 ${title.length > 14 ? "text-[length:var(--step-3)]" : "text-[length:var(--step-4)]"}`}
-        >
-          <MaskLines
-            onView
-            lines={[
-              <span
-                key="t"
-                className="inline-block transition-[font-weight] duration-500 ease-[var(--ease-out)] group-hover/project:font-[680]"
-              >
-                {title}
-              </span>,
-            ]}
-          />
-        </Link>
-      </h3>
-
-      {/* Media */}
-      <div
-        className={`col-span-4 md:col-span-8 lg:col-span-8 ${flip ? "lg:order-2 lg:col-start-5" : "lg:col-start-1"}`}
-      >
-        <Link href={href} tabIndex={-1} aria-hidden data-cursor={c("viewCase", locale)} className="block">
-          <ClipReveal from={flip ? "right" : "left"}>
-            <ProjectMedia
-              id={project.id}
-              src={project.image}
-              gif={project.gifImage}
-              alt={title}
-              url={project.url}
-              hovered={hovered}
-              sizes="(min-width: 1024px) 64vw, 100vw"
-            />
-          </ClipReveal>
-        </Link>
-      </div>
-
-      {/* Notes */}
-      <Reveal
-        className={`col-span-4 mt-6 flex flex-col gap-6 md:col-span-6 lg:col-span-3 lg:mt-0 lg:self-end ${
-          flip ? "lg:order-1 lg:col-start-1" : "lg:col-start-10"
-        }`}
-      >
-        <p className="text-[length:var(--step-1)] leading-[1.3] tracking-[-0.015em]">{summary}</p>
-
-        <div className="flex flex-wrap items-center gap-x-6 gap-y-2 border-t border-line pt-4">
-          <Link href={href} className="group inline-flex min-h-11 items-center gap-2 font-medium">
-            <Roll>{c("viewCase", locale)}</Roll>
-            <span className="text-signal">
-              <SwapArrow dir="right" />
-            </span>
+      <Reveal delay={right ? 0.2 : 0.1} className={`mt-5 grid grid-cols-[1fr_auto] gap-x-4 gap-y-2.5 ${lead ? "md:grid-cols-[1fr_1fr_auto] md:items-baseline" : ""}`}>
+        <h3 className={`headline ${lead ? "text-[length:var(--step-3)]" : "text-[length:var(--step-2)]"}`}>
+          {/* the link covers the whole card */}
+          <Link href={`/work/${project.id}`} className="after:absolute after:inset-0">
+            {title}
           </Link>
-          {project.url && (
-            <a
-              href={project.url.startsWith("http") ? project.url : `https://${project.url}`}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="group inline-flex min-h-11 items-center gap-2 text-ink-2 hover:text-ink"
-            >
-              <Roll>{c("visitSite", locale)}</Roll>
-              <SwapArrow />
-            </a>
-          )}
-        </div>
+        </h3>
+        <p className={`col-span-2 row-start-2 max-w-[46ch] text-ink-2 ${lead ? "md:col-span-1 md:row-start-auto md:text-[length:var(--step-1)] md:leading-[1.35]" : ""}`}>{summary}</p>
+        <span aria-hidden className={`col-start-2 row-start-1 self-center text-[length:var(--step-1)] text-signal ${lead ? "md:col-start-auto md:row-start-auto" : ""}`}>
+          <SwapArrow dir="right" />
+        </span>
       </Reveal>
     </article>
   )
@@ -114,9 +70,9 @@ export function SelectedWork({ projects, archiveCount }: { projects: Project[]; 
         </h2>
       </div>
 
-      <div>
+      <div className="grid-12 mb-[var(--space-xl)] gap-y-[var(--space-lg)]">
         {projects.map((p, i) => (
-          <ProjectBlock key={p.id} project={p} index={i} />
+          <ProjectCard key={p.id} project={p} index={i} />
         ))}
       </div>
 

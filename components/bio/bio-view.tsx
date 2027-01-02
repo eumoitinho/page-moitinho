@@ -2,7 +2,10 @@
 
 import type React from "react"
 import Image from "next/image"
+import Link from "next/link"
 import { useLanguage } from "@/contexts/language-context"
+import { c } from "@/lib/copy"
+import { SwapArrow } from "@/components/ui-icons"
 import { MaskLines, Reveal } from "@/components/motion/primitives"
 
 /* Personal page — the text is João's own. */
@@ -53,7 +56,7 @@ export function BioView() {
 
   return (
     <article className="shell pb-[var(--space-xl)] pt-[calc(3.5rem+var(--space-lg))]">
-      <p className="label mb-[var(--space-md)] text-ink-3">Bio</p>
+      <p className="label mb-[var(--space-md)] text-ink-3">{c("personal", locale)}</p>
       <h1 className="display text-[length:var(--step-4)]">
         <MaskLines lines={["Moitinho,", locale === "en" ? "not João." : "não João."]} />
       </h1>
@@ -87,6 +90,13 @@ export function BioView() {
         <Para i={8}>
           <Photo src="/bio-elisa.webp" alt={t("Elisa and me", "Elisa e eu")} className={`${LEFT} w-[42%] md:w-44`} aspect="aspect-[4/5]" />
         </Para>
+        <p className="border-t border-line pt-4 text-ink-2">
+          {c("toCareer", locale)}{" "}
+          <Link href="/about" className="group inline-flex min-h-11 items-center gap-2 font-medium text-ink">
+            <span className="link-draw">{c("aboutResume", locale)}</span>
+            <SwapArrow dir="right" />
+          </Link>
+        </p>
       </div>
     </article>
   )

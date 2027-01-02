@@ -58,7 +58,7 @@ export function CaseStudyView({
       {/* Intro */}
       <header className="shell pb-[var(--space-lg)] pt-[calc(3.5rem+var(--space-lg))]">
         <nav aria-label="Breadcrumb" className="label mb-[var(--space-md)] flex items-center gap-2 text-ink-3">
-          <Link href="/work" className="link-draw hover:text-ink">
+          <Link href="/work" className="-my-3 py-3 hover:text-ink">
             {c("allWork", locale)}
           </Link>
           <span aria-hidden>/</span>
@@ -86,7 +86,7 @@ export function CaseStudyView({
               <div className="border-t border-line pt-2">
                 <dt className="label text-ink-3">URL</dt>
                 <dd className="mt-1">
-                  <a href={liveUrl} target="_blank" rel="noopener noreferrer" className="group inline-flex items-center gap-1.5">
+                  <a href={liveUrl} target="_blank" rel="noopener noreferrer" className="group -my-2 inline-flex items-center gap-1.5 py-2">
                     <span className="link-draw">{hostname(liveUrl)}</span>
                     <span className="text-signal">
                       <SwapArrow />

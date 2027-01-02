@@ -19,7 +19,7 @@ export function AboutPage({ data }: { data: PortfolioData }) {
   return (
     <div className="shell pb-[var(--space-xl)] pt-[calc(3.5rem+var(--space-lg))]">
       <h1 className="display text-[length:var(--step-4)]">
-        <MaskLines lines={["João", "Moitinho"]} />
+        <MaskLines lines={[c("career", locale)]} />
       </h1>
 
       <div className="grid-12 mt-[var(--space-lg)] gap-y-[var(--space-md)]">
@@ -60,14 +60,6 @@ export function AboutPage({ data }: { data: PortfolioData }) {
         </div>
       </div>
 
-      <div className="mt-[var(--space-xl)]">
-        <Highlights level="h2" />
-      </div>
-
-      <div className="mt-[var(--space-xl)]">
-        <Capabilities level="h2" />
-      </div>
-
       {/* Full experience */}
       <section aria-labelledby="experience-title" className="grid-12 mt-[var(--space-xl)] gap-y-8">
         <h2 id="experience-title" className="label col-span-4 text-ink-3 md:col-span-8 lg:col-span-3">
@@ -81,11 +73,11 @@ export function AboutPage({ data }: { data: PortfolioData }) {
                 <details className="group/exp">
                   <summary className="grid cursor-pointer list-none grid-cols-[1fr_auto] items-baseline gap-x-4 gap-y-1 py-4 md:grid-cols-[11rem_1fr_1fr_auto] [&::-webkit-details-marker]:hidden">
                     <span className="label col-span-2 text-ink-3 md:col-span-1">{period(e.year)}</span>
-                    <span className="text-[length:var(--step-1)] font-medium tracking-[-0.02em]">{e.company}</span>
-                    <span className="col-start-1 text-ink-2 md:col-start-auto">{getLocalizedText(e.role, locale)}</span>
+                    <span className="col-start-1 row-start-2 text-[length:var(--step-1)] font-medium tracking-[-0.02em] md:col-start-auto md:row-start-auto">{e.company}</span>
+                    <span className="col-start-1 row-start-3 text-ink-2 md:col-start-auto md:row-start-auto">{getLocalizedText(e.role, locale)}</span>
                     <span
                       aria-hidden
-                      className="label row-start-2 self-center text-ink-3 transition-transform duration-300 group-open/exp:rotate-45 md:row-start-auto"
+                      className="label col-start-2 row-start-2 self-center text-ink-3 transition-transform duration-300 group-open/exp:rotate-45 md:col-start-auto md:row-start-auto"
                     >
                       +
                     </span>
@@ -110,6 +102,14 @@ export function AboutPage({ data }: { data: PortfolioData }) {
           })}
         </ol>
       </section>
+
+      <div className="mt-[var(--space-xl)]">
+        <Highlights level="h2" />
+      </div>
+
+      <div className="mt-[var(--space-xl)]">
+        <Capabilities level="h2" />
+      </div>
 
       <div className="grid-12 mt-[var(--space-xl)] gap-y-[var(--space-lg)]">
         <div className="col-span-4 md:col-span-8 lg:col-span-12">
@@ -136,7 +136,7 @@ export function AboutPage({ data }: { data: PortfolioData }) {
               {certifications.map((ct) => (
                 <li key={ct.id} className="grid grid-cols-[1fr_auto] gap-x-4 border-t border-line py-3">
                   {ct.url ? (
-                    <a href={ct.url} target="_blank" rel="noopener noreferrer" className="group inline-flex items-start gap-1.5 font-medium tracking-[-0.015em]">
+                    <a href={ct.url} target="_blank" rel="noopener noreferrer" className="group -my-2 inline-flex items-start gap-1.5 py-2 font-medium tracking-[-0.015em]">
                       <span className="link-draw">{ct.name}</span>
                       <SwapArrow />
                     </a>
