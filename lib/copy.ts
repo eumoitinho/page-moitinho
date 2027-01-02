@@ -34,6 +34,16 @@ const copy = {
     en: "I build these with an ESP32, a soldering iron and a 3D printer. Claude helps me with firmware and 3D models; measuring, soldering, assembling and testing happen on my bench. Some pieces run every day, others are still prototypes, and each one says which.",
     pt: "Faço tudo com ESP32, ferro de solda e impressora 3D. O Claude me ajuda no firmware e nos modelos 3D; medir, soldar, montar e testar acontece na minha bancada. Algumas peças rodam todo dia, outras ainda são protótipo, e cada uma diz em que pé está.",
   },
+  labPanel: { en: "One dashboard for the house", pt: "Um painel para a casa" },
+  labPanelBody: {
+    en: "Almost everything below meets in Home Assistant, in a dashboard made to measure. About thirty automations run behind it. These are some of them.",
+    pt: "Quase tudo o que vem abaixo se encontra no Home Assistant, em um painel feito sob medida. Por trás dele rodam cerca de trinta automações. Estas são algumas.",
+  },
+  labPanelEnergy: {
+    en: "A day of energy: what the solar panels made and an estimate of what each air conditioner used.",
+    pt: "Um dia de energia: o que as placas solares geraram e a estimativa do que cada ar gastou.",
+  },
+  labPanelPrinter: { en: "The 3D printer finishing a part.", pt: "A impressora 3D terminando uma peça." },
   labAlso: { en: "Also around the house", pt: "Também pela casa" },
   labTeaser: {
     en: "At home I automate things: a clock, a feeder for three cats, the light behind the TV.",

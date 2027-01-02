@@ -21,6 +21,15 @@ export interface LabProject {
   images: LabImage[]
 }
 
+/** Real automations from the house. Nothing about gates, cameras, doorbell or who is home. */
+export const LAB_ROUTINES: LocalizedText[] = [
+  { en: "When the solar panels stop for the day, the lights come on. At sunrise they go off.", pt: "Quando as placas solares param no fim do dia, as luzes acendem. No nascer do sol, apagam." },
+  { en: "When the TV turns off, the strip behind it goes back to a warm light.", pt: "Quando a TV desliga, a fita atrás dela volta para uma luz quente." },
+  { en: "Late at night, if something was left on, my phone asks whether to turn it off.", pt: "Tarde da noite, se algo ficou ligado, o celular pergunta se é para desligar." },
+  { en: "While the 3D printer runs, a single notification follows its progress.", pt: "Enquanto a impressora 3D trabalha, um único aviso acompanha o progresso." },
+  { en: "When the assistant listens, thinks or speaks, the clock makes the face.", pt: "Quando o assistente ouve, pensa ou fala, o relógio faz a cara." },
+]
+
 export const LAB_PROJECTS: LabProject[] = [
   {
     id: "litter-box",
@@ -116,6 +125,12 @@ export const LAB_PROJECTS: LabProject[] = [
         half: true,
         caption: { en: "The dark front panel, before closing the case.", pt: "O painel escuro da frente, antes de fechar a caixa." },
       },
+      {
+        src: "/lab/panel-clock.webp",
+        width: 1270,
+        height: 600,
+        caption: { en: "Its screen in the dashboard, where I pick colors, hours and the faces it makes.", pt: "A tela dele no painel, onde escolho as cores, os horários e as caras que ele faz." },
+      },
     ],
   },
   {
@@ -153,6 +168,12 @@ export const LAB_PROJECTS: LabProject[] = [
         height: 1600,
         half: true,
         caption: { en: "One dispenser before assembly, with the microwave turntable motor.", pt: "Um dispenser antes da montagem, com o motor de prato de micro-ondas." },
+      },
+      {
+        src: "/lab/panel-feeder.webp",
+        width: 1400,
+        height: 1050,
+        caption: { en: "Meal times and doses, set from the dashboard.", pt: "Os horários e as doses, ajustados pelo painel." },
       },
     ],
   },
@@ -202,6 +223,12 @@ export const LAB_ALSO: { title: LocalizedText; body: LocalizedText; images?: Lab
           pt: "No lugar dela, na sala.",
         },
       },
+      {
+        src: "/lab/panel-assistant.webp",
+        width: 1400,
+        height: 1050,
+        caption: { en: "Ring color, sounds and microphone, all in the dashboard.", pt: "Cor do anel, sons e microfone, tudo pelo painel." },
+      },
     ],
   },
   {
@@ -230,6 +257,12 @@ export const LAB_ALSO: { title: LocalizedText; body: LocalizedText; images?: Lab
           en: "Another unit, open for the installation.",
           pt: "Outro aparelho, aberto para a instalação.",
         },
+      },
+      {
+        src: "/lab/panel-ac.webp",
+        width: 1278,
+        height: 364,
+        caption: { en: "The same units in the dashboard.", pt: "Os mesmos aparelhos no painel." },
       },
     ],
   },
