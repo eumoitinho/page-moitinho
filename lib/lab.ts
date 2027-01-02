@@ -2,6 +2,8 @@ import type { LocalizedText } from "@/types/portfolio"
 
 export interface LabImage {
   src: string
+  /** Silent loop; `src` is then its poster. */
+  video?: string
   width: number
   height: number
   /** `half` images sit two per row. */
@@ -37,56 +39,30 @@ export const LAB_PROJECTS: LabProject[] = [
     parts: ["ESP32-C3", "ESPHome", "NEMA 17", "A4988", "HX711", "PETG"],
     images: [
       {
-        src: "/lab/litter-first.webp",
-        width: 1200,
+        src: "/lab/litter-first-45.webp",
+        width: 1280,
         height: 1600,
-        half: true,
-        caption: {
-          en: "An earlier version, with lead screws along the rim. I dropped it because it was fragile.",
-          pt: "Uma versão anterior, com fusos na borda. Descartei porque era frágil.",
-        },
+        caption: { en: "An earlier version, with lead screws along the rim. I dropped it because it was fragile.", pt: "Uma versão anterior, com fusos na borda. Descartei porque era frágil." },
       },
       {
-        src: "/lab/litter-first-inside.webp",
-        width: 1200,
+        src: "/lab/litter-first-inside-45.webp",
+        width: 1280,
         height: 1600,
         half: true,
-        caption: {
-          en: "The same version from the front: rake, ramp and grid.",
-          pt: "A mesma versão vista de frente: pente, rampa e grade.",
-        },
+        caption: { en: "The same version from the front: rake, ramp and grid.", pt: "A mesma versão vista de frente: pente, rampa e grade." },
+      },
+      {
+        src: "/lab/litter-electronics-45.webp",
+        width: 1281,
+        height: 1600,
+        half: true,
+        caption: { en: "The electronics in a printed case: ESP32-C3, motor driver and voltage regulator.", pt: "A eletrônica em uma caixa impressa: ESP32-C3, driver do motor e regulador de tensão." },
       },
       {
         src: "/lab/litter-box.webp",
         width: 1492,
         height: 1020,
-        caption: {
-          en: "3D model of the latest version: stepper motor on the carriage (1), grid and divider (2), curved rails (3).",
-          pt: "Modelo 3D da versão mais recente: motor de passo no carrinho (1), grade e divisória (2), trilhos curvos (3).",
-        },
-      },
-      {
-        src: "/lab/litter-electronics.webp",
-        width: 1400,
-        height: 1157,
-        caption: {
-          en: "The electronics in a printed case: ESP32-C3, motor driver and voltage regulator.",
-          pt: "A eletrônica em uma caixa impressa: ESP32-C3, driver do motor e regulador de tensão.",
-        },
-      },
-      {
-        src: "/lab/litter-scale.webp",
-        width: 1600,
-        height: 1600,
-        half: true,
-        caption: { en: "Part of the scale, with two load cells in printed mounts.", pt: "Parte da balança, com duas células de carga em suportes impressos." },
-      },
-      {
-        src: "/lab/litter-failed-print.webp",
-        width: 1600,
-        height: 1600,
-        half: true,
-        caption: { en: "A curved rail that failed on the printer.", pt: "Um trilho curvo que falhou na impressora." },
+        caption: { en: "3D model of the latest version: stepper motor on the carriage (1), grid and divider (2), curved rails (3).", pt: "Modelo 3D da versão mais recente: motor de passo no carrinho (1), grade e divisória (2), trilhos curvos (3)." },
       },
     ],
   },
@@ -107,56 +83,38 @@ export const LAB_PROJECTS: LabProject[] = [
     parts: ["ESP32-C3", "ESPHome", "Home Assistant", "WS2812", "HC-SR04", "PETG"],
     images: [
       {
-        src: "/lab/clock-lit.webp",
-        width: 1040,
-        height: 690,
-        caption: {
-          en: "The clock on my desk, with the distance sensor in front.",
-          pt: "O relógio na minha mesa, com o sensor de distância na frente.",
-        },
+        src: "/lab/clock-desk.webp",
+        width: 1388,
+        height: 1041,
+        caption: { en: "The clock on my desk, with the distance sensor in front.", pt: "O relógio na minha mesa, com o sensor de distância na frente." },
       },
       {
-        src: "/lab/clock-original.webp",
-        width: 1600,
+        src: "/lab/clock-segments.webp",
+        width: 1280,
         height: 1600,
         half: true,
-        caption: { en: "The store-bought clock, opened before any change.", pt: "O relógio comprado, aberto antes de qualquer mudança." },
+        caption: { en: "Testing the digits, lit through the reflector.", pt: "Teste dos dígitos, acesos atrás do refletor." },
       },
       {
-        src: "/lab/clock-leds.webp",
-        width: 1400,
-        height: 1400,
+        src: "/lab/clock-leds-45.webp",
+        width: 1281,
+        height: 1600,
         half: true,
-        caption: {
-          en: "Strips of addressable LEDs cut and laid out as digits.",
-          pt: "Fita de LEDs endereçáveis cortada e montada em forma de dígitos.",
-        },
+        caption: { en: "Strips of addressable LEDs cut and laid out as digits.", pt: "Fita de LEDs endereçáveis cortada e montada em forma de dígitos." },
       },
       {
-        src: "/lab/clock-inside.webp",
-        width: 1200,
-        height: 1200,
+        src: "/lab/clock-bench.webp",
+        width: 1280,
+        height: 1600,
         half: true,
-        caption: {
-          en: "The rebuilt clock during assembly: LEDs soldered one by one, with the ESP32-C3 below.",
-          pt: "O relógio refeito, durante a montagem: LEDs soldados um a um, com o ESP32-C3 embaixo.",
-        },
+        caption: { en: "On the bench: the LED board, the ESP32-C3 and the printed case.", pt: "Na bancada: a placa de LEDs, o ESP32-C3 e a caixa impressa." },
       },
       {
-        src: "/lab/clock-test.webp",
-        width: 1400,
-        height: 1400,
+        src: "/lab/clock-face.webp",
+        width: 1280,
+        height: 1600,
         half: true,
-        caption: {
-          en: "Testing the LEDs, with the reflector lifted.",
-          pt: "LEDs acesos em teste, com o refletor levantado.",
-        },
-      },
-      {
-        src: "/lab/clock-faces.webp",
-        width: 838,
-        height: 163,
-        caption: { en: "Display design: listening, thinking, speaking.", pt: "Desenho do display: ouvindo, pensando, falando." },
+        caption: { en: "The dark front panel, before closing the case.", pt: "O painel escuro da frente, antes de fechar a caixa." },
       },
     ],
   },
@@ -177,42 +135,24 @@ export const LAB_PROJECTS: LabProject[] = [
     parts: ["ESP32-C3", "ESPHome", "Home Assistant", "PETG"],
     images: [
       {
-        src: "/lab/feeder-wall.webp",
-        width: 1400,
-        height: 1709,
-        caption: {
-          en: "Installed on the wall: one dispenser and one bowl per cat, with the control box above.",
-          pt: "Instalado na parede: um dispenser e um pote por gato, com a caixa de controle em cima.",
-        },
+        src: "/lab/feeder-wall-45.webp",
+        width: 1280,
+        height: 1600,
+        caption: { en: "Installed on the wall: one dispenser and one bowl per cat, with the control box above.", pt: "Instalado na parede: um dispenser e um pote por gato, com a caixa de controle em cima." },
       },
       {
-        src: "/lab/feeder-cat.webp",
-        width: 1200,
-        height: 1201,
+        src: "/lab/feeder-cat-45.webp",
+        width: 1279,
+        height: 1600,
         half: true,
-        caption: {
-          en: "Dinner is served.",
-          pt: "Refeição servida.",
-        },
+        caption: { en: "Dinner is served.", pt: "Refeição servida." },
       },
       {
-        src: "/lab/feeder-dispenser.webp",
-        width: 1200,
-        height: 1200,
+        src: "/lab/feeder-dispenser-45.webp",
+        width: 1280,
+        height: 1600,
         half: true,
-        caption: {
-          en: "One dispenser before assembly, with the microwave turntable motor.",
-          pt: "Um dispenser antes da montagem, com o motor de prato de micro-ondas.",
-        },
-      },
-      {
-        src: "/lab/feeder-auger.webp",
-        width: 820,
-        height: 575,
-        caption: {
-          en: "3D model of the auger and its ratchet pawl, in red.",
-          pt: "Modelo 3D da rosca e da lingueta da catraca, em vermelho.",
-        },
+        caption: { en: "One dispenser before assembly, with the microwave turntable motor.", pt: "Um dispenser antes da montagem, com o motor de prato de micro-ondas." },
       },
     ],
   },
@@ -227,24 +167,11 @@ export const LAB_ALSO: { title: LocalizedText; body: LocalizedText; images?: Lab
     },
     images: [
       {
-        src: "/lab/tv-lit.webp",
-        width: 1200,
-        height: 1200,
-        half: true,
-        caption: {
-          en: "The wall taking the color of the scene.",
-          pt: "A parede com a cor da cena.",
-        },
-      },
-      {
-        src: "/lab/tv-strip.webp",
-        width: 1200,
-        height: 1199,
-        half: true,
-        caption: {
-          en: "The strip and its board on the back of the TV.",
-          pt: "A fita e a placa nas costas da TV.",
-        },
+        src: "/lab/tv-poster.webp",
+        video: "/lab/tv.mp4",
+        width: 800,
+        height: 1000,
+        caption: { en: "The wall following the color of each scene.", pt: "A parede acompanhando a cor de cada cena." },
       },
     ],
   },
@@ -256,8 +183,8 @@ export const LAB_ALSO: { title: LocalizedText; body: LocalizedText; images?: Lab
     },
     images: [
       {
-        src: "/lab/assistant-test.webp",
-        width: 900,
+        src: "/lab/assistant-test-45.webp",
+        width: 720,
         height: 900,
         half: true,
         caption: {
@@ -266,9 +193,9 @@ export const LAB_ALSO: { title: LocalizedText; body: LocalizedText; images?: Lab
         },
       },
       {
-        src: "/lab/assistant-room.webp",
-        width: 900,
-        height: 900,
+        src: "/lab/assistant-room-45.webp",
+        width: 760,
+        height: 950,
         half: true,
         caption: {
           en: "In its place in the living room.",
@@ -285,9 +212,9 @@ export const LAB_ALSO: { title: LocalizedText; body: LocalizedText; images?: Lab
     },
     images: [
       {
-        src: "/lab/ac-display.webp",
-        width: 1200,
-        height: 1200,
+        src: "/lab/ac-display-45.webp",
+        width: 1280,
+        height: 1600,
         half: true,
         caption: {
           en: "The display board, with the ESP32 wired in above it.",
@@ -295,9 +222,9 @@ export const LAB_ALSO: { title: LocalizedText; body: LocalizedText; images?: Lab
         },
       },
       {
-        src: "/lab/ac-board.webp",
-        width: 1200,
-        height: 1200,
+        src: "/lab/ac-board-45.webp",
+        width: 1280,
+        height: 1600,
         half: true,
         caption: {
           en: "Another unit, open for the installation.",

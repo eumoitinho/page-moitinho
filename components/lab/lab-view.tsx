@@ -5,21 +5,26 @@ import { useLanguage } from "@/contexts/language-context"
 import { c } from "@/lib/copy"
 import { LAB_ALSO, LAB_PROJECTS, type LabImage, type LabProject } from "@/lib/lab"
 import { pad } from "@/lib/projects"
+import { SilentVideo } from "./silent-video"
 import { ClipReveal, MaskLines, Reveal } from "@/components/motion/primitives"
 
 function Figures({ images }: { images: LabImage[] }) {
   const { locale } = useLanguage()
   return images.map((img) => (
-    <figure key={img.src} className={img.half ? "col-span-1" : "col-span-2"}>
+    <figure key={img.src} className={img.half ? "col-span-1" : img.video ? "col-span-2 max-w-lg" : "col-span-2"}>
       <ClipReveal>
-        <Image
-          src={img.src}
-          alt={img.caption[locale]}
-          width={img.width}
-          height={img.height}
-          sizes={img.half ? "(min-width: 1024px) 24vw, 50vw" : "(min-width: 1024px) 48vw, 100vw"}
-          className="h-auto w-full bg-paper-2"
-        />
+        {img.video ? (
+          <SilentVideo src={img.video} poster={img.src} label={img.caption[locale]} className="aspect-[4/5] w-full bg-paper-2 object-cover" />
+        ) : (
+          <Image
+            src={img.src}
+            alt={img.caption[locale]}
+            width={img.width}
+            height={img.height}
+            sizes={img.half ? "(min-width: 1024px) 24vw, 50vw" : "(min-width: 1024px) 48vw, 100vw"}
+            className="h-auto w-full bg-paper-2"
+          />
+        )}
       </ClipReveal>
       <figcaption className="label mt-2 text-ink-3">{img.caption[locale]}</figcaption>
     </figure>
@@ -34,7 +39,7 @@ function Entry({ project, index }: { project: LabProject; index: number }) {
       aria-labelledby={`lab-${project.id}`}
       className="grid-12 scroll-mt-16 gap-y-[var(--space-md)] border-t border-ink pb-[var(--space-xl)] pt-4"
     >
-      <div className="col-span-4 md:col-span-8 lg:col-span-5">
+      <div className="col-span-4 md:col-span-8 lg:sticky lg:top-20 lg:col-span-5 lg:self-start">
         <p className="label flex justify-between gap-4 text-ink-3">
           <span>{pad(index + 1)}</span>
           <span className="flex items-center gap-2 text-ink-2">
@@ -66,7 +71,7 @@ export function LabView() {
   const { locale } = useLanguage()
   return (
     <div className="shell pb-[var(--space-xl)] pt-[calc(3.5rem+var(--space-lg))]">
-      <p className="label mb-[var(--space-md)] text-ink-3">05. {c("lab", locale)}</p>
+      <p className="label mb-[var(--space-md)] text-ink-3">{c("lab", locale)}</p>
       <h1 className="display text-[length:var(--step-4)]">
         <MaskLines lines={[c("lab", locale)]} />
       </h1>

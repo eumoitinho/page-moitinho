@@ -16,8 +16,9 @@ export const RESUMES = {
 export const NAV = [
   { id: "work", href: "/work", en: "Work", pt: "Trabalhos" },
   { id: "playground", href: "/#playground", en: "Playground", pt: "Playground" },
-  { id: "about", href: "/about", en: "About", pt: "Sobre" },
-  { id: "bio", href: "/bio", en: "Bio", pt: "Bio" },
+  // the work side, then the person: two different pages, so two names that cannot be swapped
+  { id: "about", href: "/about", en: "Career", pt: "Carreira" },
   { id: "lab", href: "/lab", en: "Lab", pt: "Oficina" },
+  { id: "bio", href: "/bio", en: "Personal", pt: "Pessoal" },
   { id: "contact", href: "/contact", en: "Contact", pt: "Contato" },
 ] as const

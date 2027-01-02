@@ -6,9 +6,9 @@ import { AnimatePresence, m, useReducedMotion } from "framer-motion"
 import { useLanguage } from "@/contexts/language-context"
 import { CONTACT, NAV, RESUMES } from "@/lib/site"
 import { c } from "@/lib/copy"
-import { pad } from "@/lib/projects"
 import { EASE_OUT } from "@/components/motion/primitives"
 import { LanguageSwitch, ThemeSwitch } from "./prefs"
+import { Signature } from "./signature"
 import { SOCIALS } from "./socials"
 
 export function MobileMenu({ open, onClose }: { open: boolean; onClose: () => void }) {
@@ -55,14 +55,14 @@ export function MobileMenu({ open, onClose }: { open: boolean; onClose: () => vo
           role="dialog"
           aria-modal="true"
           aria-label={c("menu", locale)}
-          className="scheme-invert fixed inset-0 z-[60] flex flex-col"
+          className="scheme-invert fixed inset-0 z-[60] flex flex-col overflow-y-auto overscroll-contain"
           initial={reduce ? { opacity: 0 } : { clipPath: "inset(0 0 100% 0)" }}
           animate={reduce ? { opacity: 1 } : { clipPath: "inset(0 0 0% 0)" }}
           exit={reduce ? { opacity: 0 } : { clipPath: "inset(0 0 100% 0)" }}
           transition={{ duration: 0.7, ease: [0.77, 0, 0.18, 1] }}
         >
           <div className="shell flex h-14 items-center justify-between">
-            <span className="text-[0.95rem] font-semibold tracking-[-0.03em]">João Moitinho</span>
+            <Signature className="h-11 w-auto" />
             <button ref={closeRef} type="button" onClick={onClose} className="label flex min-h-11 items-center gap-2">
               <span aria-hidden className="relative block size-3">
                 <span className="absolute inset-x-0 top-1/2 h-px rotate-45 bg-current" />
@@ -84,11 +84,10 @@ export function MobileMenu({ open, onClose }: { open: boolean; onClose: () => vo
                     <Link
                       href={item.href}
                       onClick={onClose}
-                      className="flex items-baseline justify-between gap-4 py-3"
+                      className="flex items-baseline justify-between gap-4 py-[clamp(0.5rem,1.4svh,0.75rem)]"
                     >
-                      <span className="display text-[length:clamp(2.75rem,13vw,6rem)]">{item[locale]}</span>
-                      <span className="label text-ink-3">{pad(i)}</span>
-                    </Link>
+                      <span className="display text-[length:clamp(2rem,min(13vw,6.4svh),6rem)]">{item[locale]}</span>
+                                          </Link>
                   </m.div>
                 </li>
               ))}

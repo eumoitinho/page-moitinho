@@ -1,10 +1,8 @@
 "use client"
 
-import { useEffect, useRef, useState, type ReactNode, type CSSProperties } from "react"
+import { useEffect, useRef, useState, type ReactNode } from "react"
 import {
-  animate,
   m,
-  useInView,
   useMotionValue,
   useReducedMotion,
   useSpring,
@@ -20,8 +18,8 @@ const lineParent: Variants = {
   show: (stagger: number) => ({ transition: { staggerChildren: stagger } }),
 }
 const lineChild: Variants = {
-  hidden: { y: "105%" },
-  show: { y: "0%", transition: { duration: 0.8, ease: EASE_OUT } },
+  hidden: { y: "140%" },
+  show: (reduce: boolean) => ({ y: "0%", transition: { duration: reduce ? 0 : 0.8, ease: EASE_OUT } }),
 }
 
 export function MaskLines({
@@ -51,15 +49,15 @@ export function MaskLines({
   return (
     <MotionTag
       className={className}
-      initial={reduce ? false : "hidden"}
-      custom={stagger}
+      initial="hidden"
+      custom={reduce ? 0 : stagger}
       variants={lineParent}
-      transition={{ delayChildren: delay }}
+      transition={{ delayChildren: reduce ? 0 : delay }}
       {...trigger}
     >
       {lines.map((line, i) => (
-        <span key={i} className="block overflow-hidden pb-[0.16em] -mb-[0.16em]">
-          <m.span className={`block ${lineClassName ?? ""}`} variants={lineChild}>
+        <span key={i} className="block overflow-hidden py-[0.16em] -my-[0.16em]">
+          <m.span className={`block ${lineClassName ?? ""}`} variants={lineChild} custom={!!reduce}>
             {line}
           </m.span>
         </span>
@@ -74,7 +72,7 @@ export function Reveal({
   children,
   className,
   delay = 0,
-  y = 24,
+  y = 16,
   as = "div",
 }: {
   children: ReactNode
@@ -88,76 +86,43 @@ export function Reveal({
   return (
     <Comp
       className={className}
-      initial={reduce ? false : { opacity: 0, y }}
+      initial={{ opacity: 0, y }}
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true, margin: "0px 0px -10% 0px" }}
-      transition={{ duration: 0.7, delay, ease: EASE_OUT }}
+      transition={reduce ? { duration: 0 } : { duration: 0.6, delay, ease: EASE_OUT }}
     >
       {children}
     </Comp>
   )
 }
 
-/* ── Clip-path reveal for images ────────────────────────────── */
+/* ── Images: the frame opens while the picture settles into it ─ */
+
+const IMAGE_EASE = [0.65, 0, 0.15, 1] as const
 
 export function ClipReveal({
   children,
   className,
   from = "bottom",
   delay = 0,
-  style,
 }: {
   children: ReactNode
   className?: string
   from?: "bottom" | "left" | "right"
   delay?: number
-  style?: CSSProperties
 }) {
   const reduce = useReducedMotion()
   const hidden =
-    from === "left" ? "inset(0 100% 0 0)" : from === "right" ? "inset(0 0 0 100%)" : "inset(100% 0 0 0)"
+    from === "left" ? "inset(0 101% 0 0)" : from === "right" ? "inset(0 0 0 101%)" : "inset(101% 0 0 0)"
+  const transition = reduce ? { duration: 0 } : { duration: 0.95, delay, ease: IMAGE_EASE }
   return (
-    <m.div
-      className={className}
-      style={style}
-      initial={reduce ? false : { clipPath: hidden }}
-      whileInView={{ clipPath: "inset(0% 0% 0% 0%)" }}
-      viewport={{ once: true, margin: "0px 0px -8% 0px" }}
-      transition={{ duration: 1.05, delay, ease: [0.77, 0, 0.18, 1] }}
-    >
-      {children}
+    <m.div className={className} initial="hidden" whileInView="show" viewport={{ once: true, margin: "0px 0px -8% 0px" }}>
+      <m.div className="overflow-hidden" variants={{ hidden: { clipPath: hidden }, show: { clipPath: "inset(0% 0% 0% 0%)" } }} transition={transition}>
+        <m.div variants={{ hidden: { scale: 1.1 }, show: { scale: 1 } }} transition={reduce ? transition : { ...transition, duration: 1.25 }}>
+          {children}
+        </m.div>
+      </m.div>
     </m.div>
-  )
-}
-
-/* ── Count up once in view ──────────────────────────────────── */
-
-export function CountUp({ to, suffix = "", className }: { to: number; suffix?: string; className?: string }) {
-  const ref = useRef<HTMLSpanElement>(null)
-  const inView = useInView(ref, { once: true, margin: "0px 0px -15% 0px" })
-  const reduce = useReducedMotion()
-
-  useEffect(() => {
-    const el = ref.current
-    if (!el || !inView) return
-    if (reduce) {
-      el.textContent = `${to}${suffix}`
-      return
-    }
-    const controls = animate(0, to, {
-      duration: 1.4,
-      ease: EASE_OUT,
-      onUpdate: (v) => {
-        el.textContent = `${Math.round(v)}${suffix}`
-      },
-    })
-    return () => controls.stop()
-  }, [inView, reduce, to, suffix])
-
-  return (
-    <span ref={ref} className={className}>
-      {`${to}${suffix}`}
-    </span>
   )
 }
 

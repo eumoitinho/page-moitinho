@@ -6,11 +6,10 @@ import { usePathname } from "next/navigation"
 import { useLanguage } from "@/contexts/language-context"
 import { NAV } from "@/lib/site"
 import { c } from "@/lib/copy"
-import { pad } from "@/lib/projects"
 import { Roll } from "@/components/ui-icons"
 import { LanguageSwitch, ThemeSwitch } from "./prefs"
 import { MobileMenu } from "./mobile-menu"
-import { openCommandMenu } from "./command-menu-trigger"
+import { Signature } from "./signature"
 
 function isActive(pathname: string, href: string) {
   if (href.startsWith("/#")) return false
@@ -22,6 +21,7 @@ export function SiteHeader() {
   const pathname = usePathname()
   const [hidden, setHidden] = useState(false)
   const [scrolled, setScrolled] = useState(false)
+  const [pastHero, setPastHero] = useState(false)
   const [menuOpen, setMenuOpen] = useState(false)
   const lastY = useRef(0)
 
@@ -34,6 +34,7 @@ export function SiteHeader() {
       requestAnimationFrame(() => {
         const y = window.scrollY
         setScrolled(y > 8)
+        setPastHero(y > window.innerHeight * 0.75)
         setHidden(y > 160 && y > lastY.current + 4 ? true : y < lastY.current - 4 ? false : (h) => h)
         lastY.current = y
         ticking = false
@@ -56,29 +57,30 @@ export function SiteHeader() {
         <div className="shell grid-12 h-14 items-center">
           <Link
             href="/"
-            className="group col-span-3 flex items-baseline gap-3 md:col-span-6 lg:col-span-3"
+            className="col-span-3 flex h-14 items-center transition-colors hover:text-signal md:col-span-6 lg:col-span-3"
           >
-            <span className="text-[0.95rem] font-semibold tracking-[-0.03em]">
-              <Roll>João Moitinho</Roll>
-            </span>
-            <span className="label hidden text-ink-3 xl:inline">{c("role", locale)}</span>
+            {pathname === "/" && !pastHero ? (
+              // the home page already opens with the full signature
+              <span aria-label="João Moitinho" role="img" className="text-[1.35rem] font-bold leading-none tracking-[-0.05em]">
+                JM.
+              </span>
+            ) : (
+              <Signature key={String(pastHero)} className="h-11 w-auto animate-in fade-in duration-500" />
+            )}
           </Link>
 
           <nav aria-label="Primary" className="hidden lg:col-span-6 lg:block">
             <ul className="flex items-center gap-[clamp(1rem,2.4vw,2.5rem)]">
-              {NAV.map((item, i) => {
+              {NAV.map((item) => {
                 const active = isActive(pathname, item.href)
                 return (
                   <li key={item.id}>
                     <Link
                       href={item.href}
                       aria-current={active ? "page" : undefined}
-                      className="group flex items-baseline gap-1.5 py-2"
+                      className="group flex py-2"
                     >
-                      <span className={`label transition-colors ${active ? "text-signal" : "text-ink-3"}`}>
-                        {pad(i + 1)}
-                      </span>
-                      <span className="text-[0.95rem] font-medium tracking-[-0.02em]">
+                      <span className={`text-[0.95rem] font-medium tracking-[-0.02em] ${active ? "text-signal" : ""}`}>
                         <Roll>{item[locale]}</Roll>
                       </span>
                     </Link>
@@ -89,15 +91,6 @@ export function SiteHeader() {
           </nav>
 
           <div className="col-span-1 flex items-center justify-end gap-5 md:col-span-2 lg:col-span-3">
-            <button
-              type="button"
-              onClick={openCommandMenu}
-              className="label hidden items-center gap-1.5 text-ink-2 transition-colors hover:text-foreground xl:flex"
-              aria-keyshortcuts="Meta+K Control+K"
-            >
-              <kbd className="border border-line px-1.5 py-0.5 font-mono">⌘K</kbd>
-              <span className="sr-only">Open command menu</span>
-            </button>
             <LanguageSwitch className="hidden lg:flex" />
             <ThemeSwitch className="hidden lg:flex" />
             <button
