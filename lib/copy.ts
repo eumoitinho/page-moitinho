@@ -18,6 +18,7 @@ const copy = {
   stack: { en: "Stack", pt: "Stack" },
   type: { en: "Type", pt: "Tipo" },
   viewCase: { en: "View case", pt: "Ver case" },
+  offline: { en: "no longer online", pt: "fora do ar" },
   visitSite: { en: "Visit live site", pt: "Ver site no ar" },
   moreProjects: { en: "more projects in the index", pt: "projetos a mais no índice" },
   seeIndex: { en: "See the full index", pt: "Ver índice completo" },

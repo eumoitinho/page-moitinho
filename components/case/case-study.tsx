@@ -86,12 +86,18 @@ export function CaseStudyView({
               <div className="border-t border-line pt-2">
                 <dt className="label text-ink-3">URL</dt>
                 <dd className="mt-1">
-                  <a href={liveUrl} target="_blank" rel="noopener noreferrer" className="group -my-2 inline-flex items-center gap-1.5 py-2">
-                    <span className="link-draw">{hostname(liveUrl)}</span>
-                    <span className="text-signal">
-                      <SwapArrow />
+                  {project.offline ? (
+                    <span className="text-ink-2">
+                      {hostname(liveUrl)} <span className="text-ink-3">({c("offline", locale)})</span>
                     </span>
-                  </a>
+                  ) : (
+                    <a href={liveUrl} target="_blank" rel="noopener noreferrer" className="group -my-2 inline-flex items-center gap-1.5 py-2">
+                      <span className="link-draw">{hostname(liveUrl)}</span>
+                      <span className="text-signal">
+                        <SwapArrow />
+                      </span>
+                    </a>
+                  )}
                 </dd>
               </div>
             )}
@@ -169,7 +175,7 @@ export function CaseStudyView({
                 }
               >
                 <ClipReveal>
-                  <div className="frame relative aspect-[16/10] overflow-hidden">
+                  <div className="frame relative aspect-[16/9] overflow-hidden">
                     <Image
                       src={src}
                       alt={`${title}, ${c("screens", locale).toLowerCase()} ${i + 1}`}

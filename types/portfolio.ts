@@ -44,7 +44,8 @@ export interface Project {
   description: LocalizedText
   skills: string[]
   highlight?: LocalizedText
-  gifImage?: string
+  /** The site I built is no longer reachable, so its URL is shown without a link. */
+  offline?: boolean
   /** Year or range shown in project metadata. Only set when sourced. */
   year?: string
   /** What I did on the project, e.g. "Sole engineer" or "Design". */
