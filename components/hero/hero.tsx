@@ -17,7 +17,7 @@ export function Hero({ personalInfo }: { personalInfo: PersonalInfo }) {
     >
       <div className="shell flex min-h-[100svh] flex-col pb-[var(--space-md)] pt-[calc(3.5rem+var(--space-sm))]">
         <div className="my-auto py-[var(--space-md)] md:pl-[6%]">
-          <SignatureHero className="h-auto w-[min(100%,calc((100svh-20rem)*1.8))]" />
+          <SignatureHero className="h-auto w-[min(100%,calc((100svh-20rem)*1.76))]" />
         </div>
 
         <div className="grid-12 items-end gap-y-6">
