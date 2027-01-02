@@ -3,8 +3,9 @@
 import Image from "next/image"
 import { useLanguage } from "@/contexts/language-context"
 import { c } from "@/lib/copy"
-import { LAB_ALSO, LAB_PROJECTS, type LabImage, type LabProject } from "@/lib/lab"
+import { LAB_ALSO, LAB_PROJECTS, LAB_ROUTINES, type LabImage, type LabProject } from "@/lib/lab"
 import { pad } from "@/lib/projects"
+import { HousePanelViewer } from "./house-panel"
 import { SilentVideo } from "./silent-video"
 import { ClipReveal, MaskLines, Reveal } from "@/components/motion/primitives"
 
@@ -67,6 +68,33 @@ function Entry({ project, index }: { project: LabProject; index: number }) {
   )
 }
 
+function Panel() {
+  const { locale } = useLanguage()
+  return (
+    <section id="panel" aria-labelledby="lab-panel" className="scroll-mt-16 border-t border-ink pb-[var(--space-xl)] pt-4">
+      <div className="grid-12 mb-[var(--space-md)] gap-y-4">
+        <h2 id="lab-panel" className="headline col-span-4 text-[length:var(--step-3)] md:col-span-8 lg:col-span-6">
+          {c("labPanel", locale)}
+        </h2>
+        <p className="col-span-4 max-w-[60ch] text-ink-2 md:col-span-8 lg:col-span-5 lg:col-start-8">{c("labPanelBody", locale)}</p>
+      </div>
+
+      <HousePanelViewer />
+
+      <div className="grid-12 mt-[var(--space-lg)] gap-y-6">
+        <h3 className="headline col-span-4 text-[length:var(--step-2)] md:col-span-8 lg:col-span-5">{c("labRoutines", locale)}</h3>
+        <ul className="col-span-4 border-t border-line md:col-span-8 lg:col-span-6 lg:col-start-7">
+          {LAB_ROUTINES.map((r) => (
+            <li key={r.en} className="border-b border-line py-4 text-[length:var(--step-1)] leading-snug tracking-[-0.01em]">
+              {r[locale]}
+            </li>
+          ))}
+        </ul>
+      </div>
+    </section>
+  )
+}
+
 export function LabView() {
   const { locale } = useLanguage()
   return (
@@ -79,6 +107,8 @@ export function LabView() {
         <p className="headline col-span-4 text-[length:var(--step-2)] md:col-span-8 lg:col-span-6">{c("labLead", locale)}</p>
         <p className="col-span-4 text-ink-2 md:col-span-6 lg:col-span-5 lg:col-start-8">{c("labNote", locale)}</p>
       </div>
+
+      <Panel />
 
       {LAB_PROJECTS.map((p, i) => (
         <Entry key={p.id} project={p} index={i} />
@@ -95,7 +125,7 @@ export function LabView() {
               <div>
                 <p className="text-ink-2">{item.body[locale]}</p>
                 {item.images && (
-                  <div className="mt-6 grid grid-cols-2 gap-x-[var(--gutter)]">
+                  <div className="mt-6 grid grid-cols-2 gap-x-[var(--gutter)] gap-y-[var(--space-md)]">
                     <Figures images={item.images} />
                   </div>
                 )}

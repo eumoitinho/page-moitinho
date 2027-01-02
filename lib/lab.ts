@@ -11,7 +11,7 @@ export interface LabImage {
   caption: LocalizedText
 }
 
-/** Home automation hobby projects shown on /lab. Keep statuses honest and leave out addresses, networks, gates and locks. */
+/** Home automation hobby projects shown on /lab. Keep statuses honest; leave out the address, passwords, Wi-Fi names and other people's faces or plates. */
 export interface LabProject {
   id: string
   title: LocalizedText
@@ -20,6 +20,16 @@ export interface LabProject {
   parts: string[]
   images: LabImage[]
 }
+
+/** Real automations from the house. */
+export const LAB_ROUTINES: LocalizedText[] = [
+  { en: "When someone rings, AI describes who is at the gate and the photo lands on my phone.", pt: "Quando a campainha toca, uma IA descreve quem está no portão e a foto chega no celular." },
+  { en: "When the solar panels stop for the day, the lights come on. At sunrise they go off.", pt: "Quando as placas solares param no fim do dia, as luzes acendem. No nascer do sol, apagam." },
+  { en: "When the TV turns off, the strip behind it goes back to a warm light.", pt: "Quando a TV desliga, a fita atrás dela volta para uma luz quente." },
+  { en: "Late at night, if something was left on, my phone asks whether to turn it off.", pt: "Tarde da noite, se algo ficou ligado, o celular pergunta se é para desligar." },
+  { en: "While the 3D printer runs, a single notification follows its progress.", pt: "Enquanto a impressora 3D trabalha, um único aviso acompanha o progresso." },
+  { en: "When the assistant listens, thinks or speaks, the clock makes the face.", pt: "Quando o assistente ouve, pensa ou fala, o relógio faz a cara." },
+]
 
 export const LAB_PROJECTS: LabProject[] = [
   {
@@ -116,6 +126,12 @@ export const LAB_PROJECTS: LabProject[] = [
         half: true,
         caption: { en: "The dark front panel, before closing the case.", pt: "O painel escuro da frente, antes de fechar a caixa." },
       },
+      {
+        src: "/lab/panel-clock.webp",
+        width: 1270,
+        height: 600,
+        caption: { en: "Its screen in the dashboard, where I pick colors, hours and the faces it makes.", pt: "A tela dele no painel, onde escolho as cores, os horários e as caras que ele faz." },
+      },
     ],
   },
   {
@@ -153,6 +169,36 @@ export const LAB_PROJECTS: LabProject[] = [
         height: 1600,
         half: true,
         caption: { en: "One dispenser before assembly, with the microwave turntable motor.", pt: "Um dispenser antes da montagem, com o motor de prato de micro-ondas." },
+      },
+      {
+        src: "/lab/panel-feeder-full.webp",
+        width: 1140,
+        height: 836,
+        caption: { en: "All six meals in the dashboard: time and doses. The last two are off.", pt: "As seis refeições no painel, com horário e doses. As duas últimas estão desligadas." },
+      },
+    ],
+  },
+  {
+    id: "gate",
+    title: { en: "Gate and doorbell", pt: "Portão e campainha" },
+    status: { en: "In daily use, dog sensor in testing", pt: "Em uso diário, sensor da Lola em teste" },
+    body: {
+      en: [
+        "One ESP32 drives the garage gate, and a sensor on the motor confirms it has closed. If it stays open for two minutes, I get a warning. Another ESP32 lives inside the intercom handset and hears the ring through the buzzer. The camera takes a photo, AI describes who is there, and both arrive in the same notification.",
+        "Lola, the dog, is part of it too. AI checks the garage through the camera, and the house warns me if the gate opens while she is loose. The sensor on her own little gate still loses its radio link, so that part is in testing.",
+      ],
+      pt: [
+        "Um ESP32 aciona o portão da garagem, e um sensor no motor confirma que ele fechou. Se fica aberto por dois minutos, recebo um aviso. Outro ESP32 mora dentro do monofone do interfone e percebe o toque pelo buzzer. A câmera tira uma foto, uma IA descreve quem está ali e os dois chegam no mesmo aviso.",
+        "A Lola, minha cachorra, também entra na conta. Uma IA confere a garagem pela câmera, e a casa me avisa se o portão abrir com ela solta. O sensor do portãozinho dela ainda perde o sinal de rádio, então essa parte está em teste.",
+      ],
+    },
+    parts: ["ESP32-C3", "ESPHome", "Home Assistant", "4N35"],
+    images: [
+      {
+        src: "/lab/panel-gate.webp",
+        width: 1334,
+        height: 897,
+        caption: { en: "The gate camera in the dashboard, warning that Lola is loose.", pt: "A câmera do portão no painel, avisando que a Lola está solta." },
       },
     ],
   },
@@ -202,6 +248,12 @@ export const LAB_ALSO: { title: LocalizedText; body: LocalizedText; images?: Lab
           pt: "No lugar dela, na sala.",
         },
       },
+      {
+        src: "/lab/panel-assistant.webp",
+        width: 1400,
+        height: 1050,
+        caption: { en: "Ring color, sounds and microphone, all in the dashboard.", pt: "Cor do anel, sons e microfone, tudo pelo painel." },
+      },
     ],
   },
   {
@@ -230,6 +282,27 @@ export const LAB_ALSO: { title: LocalizedText; body: LocalizedText; images?: Lab
           en: "Another unit, open for the installation.",
           pt: "Outro aparelho, aberto para a instalação.",
         },
+      },
+      {
+        src: "/lab/panel-ac.webp",
+        width: 1278,
+        height: 364,
+        caption: { en: "The same units in the dashboard.", pt: "Os mesmos aparelhos no painel." },
+      },
+    ],
+  },
+  {
+    title: { en: "The network", pt: "A rede" },
+    body: {
+      en: "A mini PC with Proxmox runs Home Assistant, Pi-hole and the metrics history. Four Wi-Fi points carry the boards, and a page of its own shows who is connected where, how strong the signal is and what dropped.",
+      pt: "Um mini PC com Proxmox roda o Home Assistant, o Pi-hole e o histórico de métricas. Quatro pontos de Wi-Fi atendem as placas, e uma página própria mostra quem está ligado em qual, com que sinal e o que caiu.",
+    },
+    images: [
+      {
+        src: "/lab/panel-network.webp",
+        width: 1290,
+        height: 608,
+        caption: { en: "The live map. Red means off or out of reach.", pt: "O mapa ao vivo. Vermelho é desligado ou fora de alcance." },
       },
     ],
   },

@@ -34,6 +34,16 @@ const copy = {
     en: "I build these with an ESP32, a soldering iron and a 3D printer. Claude helps me with firmware and 3D models; measuring, soldering, assembling and testing happen on my bench. Some pieces run every day, others are still prototypes, and each one says which.",
     pt: "Faço tudo com ESP32, ferro de solda e impressora 3D. O Claude me ajuda no firmware e nos modelos 3D; medir, soldar, montar e testar acontece na minha bancada. Algumas peças rodam todo dia, outras ainda são protótipo, e cada uma diz em que pé está.",
   },
+  labPanel: { en: "The house in two dashboards", pt: "A casa em dois painéis" },
+  labPanelBody: {
+    en: "I run the house from Home Assistant, in two dashboards made to measure. These are their real screens, tab by tab. They are in Portuguese, captured on the night of January 1, 2027, with the clock offline and the solar inverter disconnected.",
+    pt: "Controlo a casa pelo Home Assistant, em dois painéis feitos sob medida. Estas são as telas reais, aba por aba, capturadas na noite de 1º de janeiro de 2027, com o relógio fora do ar e o inversor solar desconectado.",
+  },
+  labPanelPick: { en: "Dashboard", pt: "Painel" },
+  labPanelTabs: { en: "Tabs", pt: "Abas" },
+  labPanelPan: { en: "Swipe sideways to see the whole screen.", pt: "Arraste para o lado para ver a tela toda." },
+  labPanelOpen: { en: "Open full size", pt: "Abrir em tamanho real" },
+  labRoutines: { en: "About thirty automations run behind it. Some of them:", pt: "Por trás rodam cerca de trinta automações. Algumas delas:" },
   labAlso: { en: "Also around the house", pt: "Também pela casa" },
   labTeaser: {
     en: "At home I automate things: a clock, a feeder for three cats, the light behind the TV.",
