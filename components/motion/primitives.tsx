@@ -2,9 +2,7 @@
 
 import { useEffect, useRef, useState, type ReactNode, type CSSProperties } from "react"
 import {
-  animate,
   m,
-  useInView,
   useMotionValue,
   useReducedMotion,
   useSpring,
@@ -20,7 +18,7 @@ const lineParent: Variants = {
   show: (stagger: number) => ({ transition: { staggerChildren: stagger } }),
 }
 const lineChild: Variants = {
-  hidden: { y: "105%" },
+  hidden: { y: "140%" },
   show: { y: "0%", transition: { duration: 0.8, ease: EASE_OUT } },
 }
 
@@ -58,7 +56,7 @@ export function MaskLines({
       {...trigger}
     >
       {lines.map((line, i) => (
-        <span key={i} className="block overflow-hidden pb-[0.16em] -mb-[0.16em]">
+        <span key={i} className="block overflow-hidden py-[0.16em] -my-[0.16em]">
           <m.span className={`block ${lineClassName ?? ""}`} variants={lineChild}>
             {line}
           </m.span>
@@ -132,34 +130,6 @@ export function ClipReveal({
 
 /* ── Count up once in view ──────────────────────────────────── */
 
-export function CountUp({ to, suffix = "", className }: { to: number; suffix?: string; className?: string }) {
-  const ref = useRef<HTMLSpanElement>(null)
-  const inView = useInView(ref, { once: true, margin: "0px 0px -15% 0px" })
-  const reduce = useReducedMotion()
-
-  useEffect(() => {
-    const el = ref.current
-    if (!el || !inView) return
-    if (reduce) {
-      el.textContent = `${to}${suffix}`
-      return
-    }
-    const controls = animate(0, to, {
-      duration: 1.4,
-      ease: EASE_OUT,
-      onUpdate: (v) => {
-        el.textContent = `${Math.round(v)}${suffix}`
-      },
-    })
-    return () => controls.stop()
-  }, [inView, reduce, to, suffix])
-
-  return (
-    <span ref={ref} className={className}>
-      {`${to}${suffix}`}
-    </span>
-  )
-}
 
 /* ── Magnetic pull, very subtle, fine pointers only ─────────── */
 

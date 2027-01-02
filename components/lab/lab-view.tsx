@@ -66,7 +66,7 @@ export function LabView() {
   const { locale } = useLanguage()
   return (
     <div className="shell pb-[var(--space-xl)] pt-[calc(3.5rem+var(--space-lg))]">
-      <p className="label mb-[var(--space-md)] text-ink-3">05. {c("lab", locale)}</p>
+      <p className="label mb-[var(--space-md)] text-ink-3">{c("lab", locale)}</p>
       <h1 className="display text-[length:var(--step-4)]">
         <MaskLines lines={[c("lab", locale)]} />
       </h1>

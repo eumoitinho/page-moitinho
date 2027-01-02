@@ -7,8 +7,11 @@ export function isPlayground(project: Project) {
   return DESIGN_CATEGORIES.has(project.category) || project.url.includes("behance.net")
 }
 
+const SELECTED_LIMIT = 5
+
+/** Short list for the home page. The other featured projects stay in the index. */
 export function getSelected(projects: Project[]) {
-  return projects.filter((p) => p.featured && !isPlayground(p))
+  return projects.filter((p) => p.featured && !isPlayground(p)).slice(0, SELECTED_LIMIT)
 }
 
 export function getPlayground(projects: Project[]) {

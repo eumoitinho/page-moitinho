@@ -7,19 +7,17 @@ import { getLocalizedText } from "@/lib/localized-text"
 import { RESUMES } from "@/lib/site"
 import { ClipReveal, MaskLines, Reveal } from "@/components/motion/primitives"
 import { Roll, SwapArrow } from "@/components/ui-icons"
-import { AboutLinks, Capabilities, Highlights, Now, Numbers, Recognition, Toolkit } from "./about-parts"
+import { AboutLinks, Capabilities, Highlights, Recognition } from "./about-parts"
 import type { PortfolioData } from "@/types/portfolio"
 
 export function AboutPage({ data }: { data: PortfolioData }) {
   const { locale } = useLanguage()
   const { personalInfo, experiences, education, certifications } = data
-  const current = experiences.find((e) => e.year.endsWith("Present")) ?? experiences[0]
   const body = c("aboutBody", locale)
   const period = (s: string) => s.replace(/Present/g, c("present", locale))
 
   return (
     <div className="shell pb-[var(--space-xl)] pt-[calc(3.5rem+var(--space-lg))]">
-      <p className="label mb-[var(--space-md)] text-ink-3">03. {c("about", locale)}</p>
       <h1 className="display text-[length:var(--step-4)]">
         <MaskLines lines={["João", "Moitinho"]} />
       </h1>
@@ -38,10 +36,7 @@ export function AboutPage({ data }: { data: PortfolioData }) {
               />
             </div>
           </ClipReveal>
-          <p className="label mt-2 flex justify-between text-ink-3">
-            <span>{c("role", locale)}</span>
-            <span>{personalInfo.location}</span>
-          </p>
+          <p className="label mt-2 text-ink-3">{personalInfo.location}</p>
         </div>
 
         <div className="col-span-4 flex flex-col gap-6 md:col-span-5 lg:col-span-6 lg:col-start-6">
@@ -61,19 +56,9 @@ export function AboutPage({ data }: { data: PortfolioData }) {
               </a>
             ))}
           </div>
-          <AboutLinks />
+          <AboutLinks profile={false} />
         </div>
       </div>
-
-      <div className="mt-[var(--space-xl)]">
-        <Numbers />
-      </div>
-
-      {current && (
-        <div className="mt-[var(--space-xl)]">
-          <Now experience={current} level="h2" />
-        </div>
-      )}
 
       <div className="mt-[var(--space-xl)]">
         <Highlights level="h2" />
@@ -127,10 +112,7 @@ export function AboutPage({ data }: { data: PortfolioData }) {
       </section>
 
       <div className="grid-12 mt-[var(--space-xl)] gap-y-[var(--space-lg)]">
-        <div className="col-span-4 md:col-span-4 lg:col-span-6">
-          <Toolkit level="h2" />
-        </div>
-        <div className="col-span-4 md:col-span-4 lg:col-span-6">
+        <div className="col-span-4 md:col-span-8 lg:col-span-12">
           <Recognition level="h2" />
         </div>
         {education?.length > 0 && (

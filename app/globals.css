@@ -410,7 +410,7 @@
   /* Sized by width and height so four lines never overflow a 13" laptop. */
   .hero-type {
     --hero-col: calc((100% + var(--gutter)) / 12);
-    font-size: clamp(3rem, min(12.4vw, (100svh - 15rem) / 3.55), 14.5rem);
+    font-size: clamp(3rem, min(10.4vw, (100svh - 17rem) / 3.55), 12rem);
   }
   @media (max-width: 767px) {
     /* short uppercase lines in a condensed cut: width allows far more than 12vw */
@@ -423,38 +423,6 @@
     .hero-type {
       font-size: clamp(3rem, min(15vw, (100svh - 15rem) / 3.55), 10rem);
     }
-  }
-  .spec-layer {
-    /* opaque paper: inside the frame the finished type is replaced by its wireframe */
-    background-color: var(--paper);
-    color: transparent;
-    -webkit-text-stroke: 1px var(--signal);
-    background-image:
-      linear-gradient(to right, color-mix(in oklab, var(--signal) 22%, transparent) 1px, transparent 1px);
-    background-size: calc((100% + var(--gutter)) / 12) 100%;
-  }
-  .spec-line {
-    position: relative;
-    outline: 1px dashed color-mix(in oklab, var(--signal) 55%, transparent);
-    outline-offset: -1px;
-  }
-  .spec-line::after {
-    /* baseline */
-    content: "";
-    position: absolute;
-    left: 0;
-    right: 0;
-    bottom: 0.13em;
-    border-bottom: 1px solid color-mix(in oklab, var(--signal) 70%, transparent);
-  }
-  .spec-line::before {
-    /* cap height */
-    content: "";
-    position: absolute;
-    left: 0;
-    right: 0;
-    top: 0.1em;
-    border-top: 1px dotted color-mix(in oklab, var(--signal) 55%, transparent);
   }
 }
 

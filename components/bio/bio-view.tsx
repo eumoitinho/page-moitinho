@@ -44,7 +44,7 @@ export function BioView() {
 
   return (
     <article className="shell pb-[var(--space-xl)] pt-[calc(3.5rem+var(--space-lg))]">
-      <p className="label mb-[var(--space-md)] text-ink-3">04. Bio</p>
+      <p className="label mb-[var(--space-md)] text-ink-3">Bio</p>
       <h1 className="display text-[length:var(--step-4)]">
         <MaskLines lines={["Moitinho,", locale === "en" ? "not João." : "não João."]} />
       </h1>
