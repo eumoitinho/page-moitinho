@@ -57,7 +57,14 @@ export function SiteHeader() {
             href="/"
             className="col-span-3 flex items-center transition-colors hover:text-signal md:col-span-6 lg:col-span-3"
           >
-            <Signature className="h-9 w-auto" />
+            {pathname === "/" ? (
+              // the home page already opens with the full signature
+              <span aria-label="João Moitinho" role="img" className="text-[1.35rem] font-bold leading-none tracking-[-0.05em]">
+                JM.
+              </span>
+            ) : (
+              <Signature className="h-11 w-auto" />
+            )}
           </Link>
 
           <nav aria-label="Primary" className="hidden lg:col-span-6 lg:block">

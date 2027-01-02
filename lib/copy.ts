@@ -3,10 +3,6 @@ import type { Locale } from "./i18n"
 /** UI copy for the public site. Content (projects, experience) lives in data/portfolio.json. */
 const copy = {
   role: { en: "Full-stack Software Engineer", pt: "Engenheiro de Software Full Stack" },
-  heroLines: {
-    en: ["I design", "& ship", "digital", "products."],
-    pt: ["Desenho", "& lanço", "produtos", "digitais."],
-  },
   heroSub: {
     en: "Interfaces, APIs, data and AI agents. From architecture to production.",
     pt: "Interfaces, APIs, dados e agentes de IA. Da arquitetura à produção.",

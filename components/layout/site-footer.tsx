@@ -102,7 +102,7 @@ export function SiteFooter() {
           </div>
 
           <div className="mt-[var(--space-lg)] flex flex-col gap-2 overflow-hidden md:flex-row md:items-end md:justify-between">
-            <Signature className="h-auto w-[min(100%,34rem)]" />
+            <Signature weight={16} className="h-auto w-[min(70%,22rem)]" />
             <p className="label text-ink-3 md:pb-2 md:text-right">
               © {year}
             </p>

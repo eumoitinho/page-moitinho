@@ -408,21 +408,27 @@
    ───────────────────────────────────────────────────────────── */
 @layer components {
   /* Sized by width and height so four lines never overflow a 13" laptop. */
-  .hero-type {
-    --hero-col: calc((100% + var(--gutter)) / 12);
-    font-size: clamp(3rem, min(10.4vw, (100svh - 17rem) / 3.55), 12rem);
-  }
-  @media (max-width: 767px) {
-    /* short uppercase lines in a condensed cut: width allows far more than 12vw */
-    .hero-type {
-      --hero-col: calc(100% / 28);
-      font-size: clamp(3rem, min(19vw, (100svh - 15rem) / 3.55), 9rem);
+
+  /* Signature on the home page, written once in stroke order */
+  @media (prefers-reduced-motion: no-preference) {
+    .signature-stroke {
+      stroke-dasharray: 1 1;
+      animation: write var(--dur) linear var(--at) both;
     }
   }
-  @media (min-width: 768px) and (max-width: 1023px) {
-    .hero-type {
-      font-size: clamp(3rem, min(15vw, (100svh - 15rem) / 3.55), 10rem);
-    }
+}
+
+@keyframes write {
+  from {
+    stroke-dashoffset: 1;
+    opacity: 0;
+  }
+  1% {
+    opacity: 1;
+  }
+  to {
+    stroke-dashoffset: 0;
+    opacity: 1;
   }
 }
 

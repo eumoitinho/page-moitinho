@@ -62,7 +62,7 @@ export function MobileMenu({ open, onClose }: { open: boolean; onClose: () => vo
           transition={{ duration: 0.7, ease: [0.77, 0, 0.18, 1] }}
         >
           <div className="shell flex h-14 items-center justify-between">
-            <Signature className="h-9 w-auto" />
+            <Signature className="h-11 w-auto" />
             <button ref={closeRef} type="button" onClick={onClose} className="label flex min-h-11 items-center gap-2">
               <span aria-hidden className="relative block size-3">
                 <span className="absolute inset-x-0 top-1/2 h-px rotate-45 bg-current" />
