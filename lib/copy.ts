@@ -51,6 +51,22 @@ const copy = {
   },
   moreOnBehance: { en: "More on Behance", pt: "Mais no Behance" },
 
+  lab: { en: "Lab", pt: "Oficina" },
+  labLead: {
+    en: "Home automation is my hobby. The house is where software has to move motors, survive bad Wi-Fi and get along with cats.",
+    pt: "Automação residencial é o meu hobby. Em casa, o software precisa mover motor, aguentar Wi-Fi ruim e conviver com gatos.",
+  },
+  labNote: {
+    en: "I build these with an ESP32, a soldering iron and a 3D printer. Claude helps me with firmware and 3D models; measuring, soldering, assembling and testing happen on my bench. Some pieces run every day, others are still prototypes, and each one says which.",
+    pt: "Faço tudo com ESP32, ferro de solda e impressora 3D. O Claude me ajuda no firmware e nos modelos 3D; medir, soldar, montar e testar acontece na minha bancada. Algumas peças rodam todo dia, outras ainda são protótipo, e cada uma diz em que pé está.",
+  },
+  labAlso: { en: "Also around the house", pt: "Também pela casa" },
+  labTeaser: {
+    en: "Away from work, I automate the house: a self-cleaning litter box, a clock that reacts to voice, a feeder for three cats.",
+    pt: "Fora do trabalho, automatizo a casa: uma caixa de areia que se limpa, um relógio que reage à voz, um comedouro para três gatos.",
+  },
+  labSee: { en: "See the lab", pt: "Ver a oficina" },
+
   numbers: { en: "In numbers", pt: "Em números" },
   numProjects: { en: "Projects shipped", pt: "Projetos entregues" },
   numEngineering: { en: "Years building software", pt: "Anos construindo software" },
