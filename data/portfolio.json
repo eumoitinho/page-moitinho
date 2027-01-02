@@ -401,7 +401,7 @@
         "en": "Relator Digital",
         "pt": "Relator Digital"
       },
-      "image": "/screenshots/relator/midia-paga.webp",
+      "image": "/screenshots/covers/relator-digital.webp",
       "url": "https://relator.digital",
       "category": "PRODUCT",
       "type": "AI analytics SaaS",
@@ -515,9 +515,435 @@
         "/screenshots/relator/dashboard.webp",
         "/screenshots/relator/crm.webp",
         "/screenshots/relator/relatorio.webp",
-        "/screenshots/relator/landing.webp"
+        "/screenshots/covers/relator-landing-2027.webp"
       ],
       "year": "2025"
+    },
+    {
+      "id": "omnichat-site",
+      "title": {
+        "en": "omni.chat, the new website",
+        "pt": "omni.chat, o novo site"
+      },
+      "image": "/screenshots/covers/omnichat-site-produto.webp",
+      "url": "https://omni.chat",
+      "category": "WEB DEVELOPMENT",
+      "type": "Website migration · Design system",
+      "featured": true,
+      "description": {
+        "en": "OmniChat's website, rebuilt from WordPress to Next.js and Sanity. It went live in December 2026 with more than 200 pages.",
+        "pt": "O site da OmniChat, reconstruído de WordPress para Next.js e Sanity. Entrou no ar em dezembro de 2026 com mais de 200 páginas."
+      },
+      "highlight": {
+        "en": "OmniChat's website moved from WordPress to Next.js and Sanity, with 200+ pages on one design system",
+        "pt": "O site da OmniChat saiu do WordPress para Next.js e Sanity, com mais de 200 páginas em um só design system"
+      },
+      "skills": [
+        "Next.js",
+        "Sanity CMS",
+        "TypeScript",
+        "Tailwind CSS",
+        "PostHog",
+        "Google Cloud",
+        "Terraform"
+      ],
+      "year": "2026",
+      "role": {
+        "en": "Growth Web & AI Analyst. From architecture to deployment",
+        "pt": "Growth Web & AI Analyst. Da arquitetura ao deploy"
+      },
+      "areas": [
+        "Frontend",
+        "Design system",
+        "CMS",
+        "SEO",
+        "Analytics"
+      ],
+      "caseStudy": {
+        "context": {
+          "en": "omni.chat is the public website of OmniChat, a conversational commerce platform for WhatsApp. It ran on WordPress.",
+          "pt": "O omni.chat é o site público da OmniChat, plataforma de comércio conversacional no WhatsApp. Ele rodava em WordPress."
+        },
+        "owned": {
+          "en": "The migration end to end, from architecture to deployment, and the SEO strategy, tracked in Google Search Console.",
+          "pt": "A migração de ponta a ponta, da arquitetura ao deploy, e a estratégia de SEO, acompanhada pelo Google Search Console."
+        },
+        "engineering": {
+          "en": "Pages in Next.js with content in Sanity and a design system in code, with its own tokens and automated linting, so every new page starts out on brand. Changes came from visitor behavior seen in PostHog recordings and were validated in A/B tests. The infrastructure runs on Google Cloud and is versioned in Terraform.",
+          "pt": "Páginas em Next.js com conteúdo no Sanity e um design system em código, com tokens próprios e lint automatizado, para que toda página nova já nasça dentro da marca. As mudanças partiram do comportamento do visitante, visto em gravações do PostHog, e foram validadas em testes A/B. A infraestrutura fica no Google Cloud, versionada em Terraform."
+        },
+        "outcome": {
+          "en": "Live since December 2026 with 200+ pages. The winning demo-capture test became the permanent solution on five pages.",
+          "pt": "No ar desde dezembro de 2026 com mais de 200 páginas. O teste vencedor de captura de demo virou a solução permanente em cinco páginas."
+        },
+        "architecture": [
+          [
+            {
+              "label": "Sanity",
+              "detail": "content"
+            }
+          ],
+          [
+            {
+              "label": "Next.js",
+              "detail": "200+ pages · design system"
+            }
+          ],
+          [
+            {
+              "label": "PostHog",
+              "detail": "recordings · A/B"
+            },
+            {
+              "label": "HubSpot",
+              "detail": "leads"
+            },
+            {
+              "label": "GA4"
+            }
+          ],
+          [
+            {
+              "label": "Google Cloud",
+              "detail": "Terraform"
+            }
+          ]
+        ]
+      },
+      "comparison": {
+        "before": {
+          "image": "/screenshots/covers/omnichat-site-antes.webp",
+          "label": {
+            "en": "Before, October 2026",
+            "pt": "Antes, outubro de 2026"
+          }
+        },
+        "after": {
+          "image": "/screenshots/covers/omnichat-site-hero.webp",
+          "label": {
+            "en": "After, January 2027",
+            "pt": "Depois, janeiro de 2027"
+          }
+        },
+        "changes": [
+          {
+            "aspect": {
+              "en": "Opening",
+              "pt": "Abertura"
+            },
+            "before": {
+              "en": "A long headline over a background video",
+              "pt": "Uma frase longa sobre um vídeo de fundo"
+            },
+            "after": {
+              "en": "A short headline that types itself, followed by scenes of the product in use",
+              "pt": "Uma frase curta que se escreve na tela, seguida de cenas do produto em uso"
+            }
+          },
+          {
+            "aspect": {
+              "en": "Menu",
+              "pt": "Menu"
+            },
+            "before": {
+              "en": "Products, Solutions, Plans, Company, Content",
+              "pt": "Produtos, Soluções, Planos, Empresa, Conteúdo"
+            },
+            "after": {
+              "en": "Products, Customers, Plans, Content",
+              "pt": "Produtos, Clientes, Planos, Conteúdo"
+            }
+          },
+          {
+            "aspect": {
+              "en": "Technology",
+              "pt": "Tecnologia"
+            },
+            "before": {
+              "en": "WordPress",
+              "pt": "WordPress"
+            },
+            "after": {
+              "en": "Next.js, Sanity and a design system in code",
+              "pt": "Next.js, Sanity e um design system em código"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "26",
+      "title": {
+        "en": "Pesados Web",
+        "pt": "Pesados Web"
+      },
+      "image": "/screenshots/covers/pesados-web-2027.webp",
+      "url": "https://pesadosweb.com.br",
+      "category": "WEB DEVELOPMENT",
+      "type": "Classifieds Platform",
+      "featured": true,
+      "highlight": {
+        "en": "Brazil's largest truck classifieds since 2021, co-founded with MMA legend Wanderlei Silva",
+        "pt": "Maior classificados de caminhões do Brasil desde 2021, co-fundado com Wanderlei Silva"
+      },
+      "description": {
+        "en": "Brazil's largest truck classifieds platform since 2021. Rebuilt from scratch with Next.js 14 (App Router), PostgreSQL + Drizzle ORM, Asaas checkout (PIX/boleto/card), geolocation search, protected contacts, seller dashboard and admin panel. Co-founded with Wanderlei Silva.",
+        "pt": "Maior classificados de caminhões do Brasil desde 2021. Reconstruído do zero com Next.js 14 (App Router), PostgreSQL + Drizzle ORM, checkout Asaas (PIX/boleto/cartão), busca por geolocalização, contato protegido, dashboard do vendedor e painel admin. Co-fundado com Wanderlei Silva."
+      },
+      "skills": [
+        "Next.js 14",
+        "TypeScript",
+        "PostgreSQL",
+        "Drizzle ORM",
+        "Asaas",
+        "Sanity CMS",
+        "Azure"
+      ],
+      "year": "2025",
+      "role": {
+        "en": "Full stack developer, outsourced via NineTwo",
+        "pt": "Desenvolvedor full stack, outsourcing pela NineTwo"
+      },
+      "areas": [
+        "Product",
+        "Frontend",
+        "Backend",
+        "Infrastructure"
+      ],
+      "caseStudy": {
+        "context": {
+          "en": "Brazil's largest heavy-vehicles classifieds platform, online since 2021 and co-founded with Wanderlei Silva.",
+          "pt": "O maior classificados de veículos pesados do Brasil, no ar desde 2021 e co-fundado com Wanderlei Silva."
+        },
+        "problem": {
+          "en": "The platform ran on a WordPress setup hosted on Hostinger, which limited search, payments, seller tooling and long-term maintainability.",
+          "pt": "A plataforma rodava em WordPress hospedado na Hostinger, o que limitava busca, pagamentos, ferramentas para vendedores e a manutenção no longo prazo."
+        },
+        "owned": {
+          "en": "The complete technical rebuild, end to end: architecture, planning, development, testing and deployment, including database modeling, checkout, seller dashboard, admin panel and automation scripts for listing workflows.",
+          "pt": "A reconstrução técnica completa, de ponta a ponta: arquitetura, planejamento, desenvolvimento, testes e deploy, incluindo modelagem de banco, checkout, dashboard do vendedor, painel admin e scripts de automação para o fluxo de anúncios."
+        },
+        "engineering": {
+          "en": "Next.js 14 App Router with SSR/ISR for SEO, PostgreSQL with Drizzle ORM, Sanity CMS for content, Asaas checkout (PIX, boleto and card), geolocation search and protected seller contacts. Infrastructure built from scratch with CI/CD pipelines and Azure Container Registry.",
+          "pt": "Next.js 14 App Router com SSR/ISR para SEO, PostgreSQL com Drizzle ORM, Sanity CMS para conteúdo, checkout Asaas (PIX, boleto e cartão), busca por geolocalização e contato protegido do vendedor. Infraestrutura construída do zero com pipelines de CI/CD e Azure Container Registry."
+        },
+        "architecture": [
+          [
+            {
+              "label": "Browser"
+            }
+          ],
+          [
+            {
+              "label": "Next.js 14",
+              "detail": "App Router · SSR/ISR"
+            }
+          ],
+          [
+            {
+              "label": "PostgreSQL",
+              "detail": "Drizzle ORM"
+            },
+            {
+              "label": "Sanity CMS",
+              "detail": "content"
+            },
+            {
+              "label": "Asaas",
+              "detail": "PIX · boleto · card"
+            }
+          ],
+          [
+            {
+              "label": "Azure",
+              "detail": "ACR · CI/CD"
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "id": "tractian-industries",
+      "title": {
+        "en": "Tractian Industry Pages",
+        "pt": "Páginas de Indústria da Tractian"
+      },
+      "image": "/screenshots/covers/tractian-automotiva.webp",
+      "url": "https://tractian.com/industria/usinas-e-agricola",
+      "category": "WEB DEVELOPMENT",
+      "type": "Multilingual Industry Pages",
+      "featured": true,
+      "highlight": {
+        "en": "Industry category pages for Tractian delivered in pt-BR, en-US and es-MX across multiple sectors",
+        "pt": "Páginas de categoria de indústria da Tractian entregues em pt-BR, en-US e es-MX para múltiplos setores"
+      },
+      "description": {
+        "en": "Built and shipped Tractian's industry category pages for energy/agriculture, automotive, and mining. The implementation covered multilingual delivery for Brazil, United States, and Mexico locales (pt-BR, en-US, es-MX), maintaining consistent SEO structure, conversion-oriented content flow, and localized messaging. Reference pages: https://tractian.com/industria/usinas-e-agricola, https://tractian.com/industria/automotiva, https://tractian.com/industria/setor-mineracao.",
+        "pt": "Desenvolvi e publiquei as páginas de categoria de indústria da Tractian para usinas/agro, automotivo e mineração. A implementação cobriu entrega multilíngue para Brasil, Estados Unidos e México (pt-BR, en-US, es-MX), mantendo estrutura de SEO consistente, fluxo de conteúdo orientado à conversão e mensagens localizadas. Páginas de referência: https://tractian.com/industria/usinas-e-agricola, https://tractian.com/industria/automotiva, https://tractian.com/industria/setor-mineracao."
+      },
+      "skills": [
+        "Next.js",
+        "TypeScript",
+        "Internationalization",
+        "SEO",
+        "Landing Pages",
+        "Content Architecture"
+      ],
+      "year": "2026",
+      "role": {
+        "en": "Mid-level Full Stack Engineer",
+        "pt": "Engenheiro Full Stack Pleno"
+      },
+      "areas": [
+        "Frontend",
+        "SEO",
+        "i18n",
+        "CRO"
+      ],
+      "gallery": [
+        "/screenshots/covers/tractian-papel-e-celulose.webp",
+        "/screenshots/covers/tractian-usinas.webp"
+      ],
+      "caseStudy": {
+        "context": {
+          "en": "On TRACTIAN's Growth team I owned core public web properties, tractian.com, Academy, Events and Careers, serving global B2B traffic.",
+          "pt": "No time de Growth da TRACTIAN fui responsável pelas principais propriedades web públicas, tractian.com, Academy, Events e Careers, com tráfego B2B global."
+        },
+        "owned": {
+          "en": "Industry category pages for energy/agriculture, automotive, mining, pulp & paper and chemical, delivered in pt-BR, en-US and es-MX with a consistent SEO structure and conversion-oriented content flow.",
+          "pt": "Páginas de categoria por indústria para usinas/agro, automotivo, mineração, papel e celulose e química, entregues em pt-BR, en-US e es-MX com estrutura de SEO consistente e fluxo de conteúdo orientado à conversão."
+        },
+        "engineering": {
+          "en": "A/B tests and CRO experiments with PostHog, a lead-to-deal analytics pipeline across PostHog, HubSpot and GA4, and multi-source content delivery across Ghost, Strapi, Builder.io and Airtable.",
+          "pt": "Testes A/B e experimentos de CRO com PostHog, pipeline de analytics lead-to-deal entre PostHog, HubSpot e GA4 e entrega de conteúdo multi-fonte via Ghost, Strapi, Builder.io e Airtable."
+        },
+        "outcome": {
+          "en": "+15% conversion rate on inbound leads from industry pages after a full revamp of all PT pages.",
+          "pt": "+15% na taxa de conversão de leads inbound das páginas de indústria após o revamp completo de todas as páginas em PT."
+        },
+        "architecture": [
+          [
+            {
+              "label": "pt-BR"
+            },
+            {
+              "label": "en-US"
+            },
+            {
+              "label": "es-MX"
+            }
+          ],
+          [
+            {
+              "label": "Next.js",
+              "detail": "industry templates"
+            }
+          ],
+          [
+            {
+              "label": "PostHog",
+              "detail": "A/B · CRO"
+            },
+            {
+              "label": "HubSpot",
+              "detail": "lead-to-deal"
+            },
+            {
+              "label": "GA4"
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "id": "drumlab",
+      "title": {
+        "en": "DrumLab",
+        "pt": "DrumLab"
+      },
+      "image": "/screenshots/covers/drumlab.webp",
+      "gallery": [
+        "/screenshots/drumlab/home.webp"
+      ],
+      "url": "https://escoladobatera.moitinho.dev",
+      "category": "PRODUCT",
+      "type": "Side project · Music practice app",
+      "featured": true,
+      "role": {
+        "en": "Personal project. Product, design and engineering",
+        "pt": "Projeto pessoal. Produto, design e engenharia"
+      },
+      "areas": [
+        "Product",
+        "Interface",
+        "Frontend",
+        "Audio"
+      ],
+      "description": {
+        "en": "A practice app for drummers, built for my own practice: paste a YouTube or Spotify link or upload a score, and the tempo is detected, the rudiments appear hand by hand and the microphone counts your strokes.",
+        "pt": "Um app de prática para bateristas, feito para a minha própria prática: cole um link do YouTube ou do Spotify ou suba uma partitura, e o andamento é detectado, os rudimentos aparecem mão a mão e o microfone conta suas batidas."
+      },
+      "highlight": {
+        "en": "Music, score and metronome in the same time, with microphone assessment",
+        "pt": "Música, partitura e metrônomo no mesmo tempo, com avaliação pelo microfone"
+      },
+      "skills": [
+        "Next.js",
+        "TypeScript",
+        "Clerk"
+      ],
+      "caseStudy": {
+        "context": {
+          "en": "I play drums. Practicing means juggling a metronome app, a song on another tab and a score on paper, and none of them know about each other.",
+          "pt": "Eu toco bateria. Praticar significa alternar entre um app de metrônomo, a música em outra aba e a partitura no papel, e nenhum deles conversa com o outro."
+        },
+        "owned": {
+          "en": "Everything. A practice screen with YouTube, Spotify and score inputs; a metronome from tap tempo to halving and doubling, with time signatures (4/4, 3/4, 2/4, 6/8) and subdivisions from quarter notes to sextuplets; rudiments shown as R and L per beat; and separate student and teacher areas.",
+          "pt": "Tudo. Uma tela de prática com entradas de YouTube, Spotify e partitura; um metrônomo com tap tempo, dividir e dobrar, fórmulas de compasso (4/4, 3/4, 2/4, 6/8) e subdivisões de semínima a sextina; rudimentos mostrados como R e L em cada tempo; e áreas separadas para aluno e professor."
+        },
+        "engineering": {
+          "en": "A Next.js app. The microphone assessment records one count-in bar and then eight measured bars of your playing. Clerk handles the student and teacher accounts.",
+          "pt": "Um app em Next.js. A avaliação por microfone grava um compasso de contagem e depois oito compassos da sua execução. O Clerk cuida das contas de aluno e professor."
+        },
+        "architecture": [
+          [
+            {
+              "label": "YouTube"
+            },
+            {
+              "label": "Spotify"
+            },
+            {
+              "label": "Score"
+            }
+          ],
+          [
+            {
+              "label": "Tempo detection"
+            }
+          ],
+          [
+            {
+              "label": "Metronome",
+              "detail": "tap · ÷2 ×2 · subdivisions"
+            },
+            {
+              "label": "Rudiments",
+              "detail": "R / L grid"
+            }
+          ],
+          [
+            {
+              "label": "Mic assessment",
+              "detail": "1 + 8 bars"
+            },
+            {
+              "label": "Student · Teacher",
+              "detail": "Clerk"
+            }
+          ]
+        ]
+      }
     },
     {
       "id": "omnichat-connection",
@@ -525,7 +951,7 @@
         "en": "OmniChat Connection 2026",
         "pt": "OmniChat Connection 2026"
       },
-      "image": "/screenshots/connection/hero.webp",
+      "image": "/screenshots/covers/omnichat-connection-2027.webp",
       "gallery": [
         "/screenshots/connection/palestrantes.webp",
         "/screenshots/connection/trilhas.webp",
@@ -621,287 +1047,12 @@
       }
     },
     {
-      "id": "26",
-      "title": {
-        "en": "Pesados Web",
-        "pt": "Pesados Web"
-      },
-      "image": "/screenshots/pesados_static.png",
-      "gifImage": "/screenshots/pesados_scroll.gif",
-      "url": "https://pesadosweb.com.br",
-      "category": "WEB DEVELOPMENT",
-      "type": "Classifieds Platform",
-      "featured": true,
-      "highlight": {
-        "en": "Brazil's largest truck classifieds since 2021, co-founded with MMA legend Wanderlei Silva",
-        "pt": "Maior classificados de caminhões do Brasil desde 2021, co-fundado com Wanderlei Silva"
-      },
-      "description": {
-        "en": "Brazil's largest truck classifieds platform since 2021. Rebuilt from scratch with Next.js 14 (App Router), PostgreSQL + Drizzle ORM, Asaas checkout (PIX/boleto/card), geolocation search, protected contacts, seller dashboard and admin panel. Co-founded with Wanderlei Silva.",
-        "pt": "Maior classificados de caminhões do Brasil desde 2021. Reconstruído do zero com Next.js 14 (App Router), PostgreSQL + Drizzle ORM, checkout Asaas (PIX/boleto/cartão), busca por geolocalização, contato protegido, dashboard do vendedor e painel admin. Co-fundado com Wanderlei Silva."
-      },
-      "skills": [
-        "Next.js 14",
-        "TypeScript",
-        "PostgreSQL",
-        "Drizzle ORM",
-        "Asaas",
-        "Sanity CMS",
-        "Azure"
-      ],
-      "year": "2025",
-      "role": {
-        "en": "Full stack developer, outsourced via NineTwo",
-        "pt": "Desenvolvedor full stack, outsourcing pela NineTwo"
-      },
-      "areas": [
-        "Product",
-        "Frontend",
-        "Backend",
-        "Infrastructure"
-      ],
-      "caseStudy": {
-        "context": {
-          "en": "Brazil's largest heavy-vehicles classifieds platform, online since 2021 and co-founded with Wanderlei Silva.",
-          "pt": "O maior classificados de veículos pesados do Brasil, no ar desde 2021 e co-fundado com Wanderlei Silva."
-        },
-        "problem": {
-          "en": "The platform ran on a WordPress setup hosted on Hostinger, which limited search, payments, seller tooling and long-term maintainability.",
-          "pt": "A plataforma rodava em WordPress hospedado na Hostinger, o que limitava busca, pagamentos, ferramentas para vendedores e a manutenção no longo prazo."
-        },
-        "owned": {
-          "en": "The complete technical rebuild, end to end: architecture, planning, development, testing and deployment, including database modeling, checkout, seller dashboard, admin panel and automation scripts for listing workflows.",
-          "pt": "A reconstrução técnica completa, de ponta a ponta: arquitetura, planejamento, desenvolvimento, testes e deploy, incluindo modelagem de banco, checkout, dashboard do vendedor, painel admin e scripts de automação para o fluxo de anúncios."
-        },
-        "engineering": {
-          "en": "Next.js 14 App Router with SSR/ISR for SEO, PostgreSQL with Drizzle ORM, Sanity CMS for content, Asaas checkout (PIX, boleto and card), geolocation search and protected seller contacts. Infrastructure built from scratch with CI/CD pipelines and Azure Container Registry.",
-          "pt": "Next.js 14 App Router com SSR/ISR para SEO, PostgreSQL com Drizzle ORM, Sanity CMS para conteúdo, checkout Asaas (PIX, boleto e cartão), busca por geolocalização e contato protegido do vendedor. Infraestrutura construída do zero com pipelines de CI/CD e Azure Container Registry."
-        },
-        "architecture": [
-          [
-            {
-              "label": "Browser"
-            }
-          ],
-          [
-            {
-              "label": "Next.js 14",
-              "detail": "App Router · SSR/ISR"
-            }
-          ],
-          [
-            {
-              "label": "PostgreSQL",
-              "detail": "Drizzle ORM"
-            },
-            {
-              "label": "Sanity CMS",
-              "detail": "content"
-            },
-            {
-              "label": "Asaas",
-              "detail": "PIX · boleto · card"
-            }
-          ],
-          [
-            {
-              "label": "Azure",
-              "detail": "ACR · CI/CD"
-            }
-          ]
-        ]
-      }
-    },
-    {
-      "id": "tractian-industries",
-      "title": {
-        "en": "Tractian Industry Pages",
-        "pt": "Páginas de Indústria da Tractian"
-      },
-      "image": "/screenshots/tractian.png",
-      "url": "https://tractian.com/industria/usinas-e-agricola",
-      "category": "WEB DEVELOPMENT",
-      "type": "Multilingual Industry Pages",
-      "featured": true,
-      "highlight": {
-        "en": "Industry category pages for Tractian delivered in pt-BR, en-US and es-MX across multiple sectors",
-        "pt": "Páginas de categoria de indústria da Tractian entregues em pt-BR, en-US e es-MX para múltiplos setores"
-      },
-      "description": {
-        "en": "Built and shipped Tractian's industry category pages for energy/agriculture, automotive, and mining. The implementation covered multilingual delivery for Brazil, United States, and Mexico locales (pt-BR, en-US, es-MX), maintaining consistent SEO structure, conversion-oriented content flow, and localized messaging. Reference pages: https://tractian.com/industria/usinas-e-agricola, https://tractian.com/industria/automotiva, https://tractian.com/industria/setor-mineracao.",
-        "pt": "Desenvolvi e publiquei as páginas de categoria de indústria da Tractian para usinas/agro, automotivo e mineração. A implementação cobriu entrega multilíngue para Brasil, Estados Unidos e México (pt-BR, en-US, es-MX), mantendo estrutura de SEO consistente, fluxo de conteúdo orientado à conversão e mensagens localizadas. Páginas de referência: https://tractian.com/industria/usinas-e-agricola, https://tractian.com/industria/automotiva, https://tractian.com/industria/setor-mineracao."
-      },
-      "skills": [
-        "Next.js",
-        "TypeScript",
-        "Internationalization",
-        "SEO",
-        "Landing Pages",
-        "Content Architecture"
-      ],
-      "year": "2026",
-      "role": {
-        "en": "Mid-level Full Stack Engineer",
-        "pt": "Engenheiro Full Stack Pleno"
-      },
-      "areas": [
-        "Frontend",
-        "SEO",
-        "i18n",
-        "CRO"
-      ],
-      "gallery": [
-        "/screenshots/Screenshot 2026-05-07 at 16.15.18.png",
-        "/screenshots/Screenshot 2026-05-07 at 16.16.06.png"
-      ],
-      "caseStudy": {
-        "context": {
-          "en": "On TRACTIAN's Growth team I owned core public web properties, tractian.com, Academy, Events and Careers, serving global B2B traffic.",
-          "pt": "No time de Growth da TRACTIAN fui responsável pelas principais propriedades web públicas, tractian.com, Academy, Events e Careers, com tráfego B2B global."
-        },
-        "owned": {
-          "en": "Industry category pages for energy/agriculture, automotive, mining, pulp & paper and chemical, delivered in pt-BR, en-US and es-MX with a consistent SEO structure and conversion-oriented content flow.",
-          "pt": "Páginas de categoria por indústria para usinas/agro, automotivo, mineração, papel e celulose e química, entregues em pt-BR, en-US e es-MX com estrutura de SEO consistente e fluxo de conteúdo orientado à conversão."
-        },
-        "engineering": {
-          "en": "A/B tests and CRO experiments with PostHog, a lead-to-deal analytics pipeline across PostHog, HubSpot and GA4, and multi-source content delivery across Ghost, Strapi, Builder.io and Airtable.",
-          "pt": "Testes A/B e experimentos de CRO com PostHog, pipeline de analytics lead-to-deal entre PostHog, HubSpot e GA4 e entrega de conteúdo multi-fonte via Ghost, Strapi, Builder.io e Airtable."
-        },
-        "outcome": {
-          "en": "+15% conversion rate on inbound leads from industry pages after a full revamp of all PT pages.",
-          "pt": "+15% na taxa de conversão de leads inbound das páginas de indústria após o revamp completo de todas as páginas em PT."
-        },
-        "architecture": [
-          [
-            {
-              "label": "pt-BR"
-            },
-            {
-              "label": "en-US"
-            },
-            {
-              "label": "es-MX"
-            }
-          ],
-          [
-            {
-              "label": "Next.js",
-              "detail": "industry templates"
-            }
-          ],
-          [
-            {
-              "label": "PostHog",
-              "detail": "A/B · CRO"
-            },
-            {
-              "label": "HubSpot",
-              "detail": "lead-to-deal"
-            },
-            {
-              "label": "GA4"
-            }
-          ]
-        ]
-      }
-    },
-    {
-      "id": "drumlab",
-      "title": {
-        "en": "DrumLab",
-        "pt": "DrumLab"
-      },
-      "image": "/screenshots/drumlab/practice.webp",
-      "gallery": [
-        "/screenshots/drumlab/home.webp"
-      ],
-      "url": "https://escoladobatera.moitinho.dev",
-      "category": "PRODUCT",
-      "type": "Side project · Music practice app",
-      "featured": true,
-      "role": {
-        "en": "Personal project. Product, design and engineering",
-        "pt": "Projeto pessoal. Produto, design e engenharia"
-      },
-      "areas": [
-        "Product",
-        "Interface",
-        "Frontend",
-        "Audio"
-      ],
-      "description": {
-        "en": "A practice app for drummers, built for my own practice: paste a YouTube or Spotify link or upload a score, and the tempo is detected, the rudiments appear hand by hand and the microphone counts your strokes.",
-        "pt": "Um app de prática para bateristas, feito para a minha própria prática: cole um link do YouTube ou do Spotify ou suba uma partitura, e o andamento é detectado, os rudimentos aparecem mão a mão e o microfone conta suas batidas."
-      },
-      "highlight": {
-        "en": "Music, score and metronome in the same time, with microphone assessment",
-        "pt": "Música, partitura e metrônomo no mesmo tempo, com avaliação pelo microfone"
-      },
-      "skills": [
-        "Next.js",
-        "TypeScript",
-        "Clerk"
-      ],
-      "caseStudy": {
-        "context": {
-          "en": "I play drums. Practicing means juggling a metronome app, a song on another tab and a score on paper, and none of them know about each other.",
-          "pt": "Eu toco bateria. Praticar significa alternar entre um app de metrônomo, a música em outra aba e a partitura no papel, e nenhum deles conversa com o outro."
-        },
-        "owned": {
-          "en": "Everything. A practice screen with YouTube, Spotify and score inputs; a metronome from tap tempo to halving and doubling, with time signatures (4/4, 3/4, 2/4, 6/8) and subdivisions from quarter notes to sextuplets; rudiments shown as R and L per beat; and separate student and teacher areas.",
-          "pt": "Tudo. Uma tela de prática com entradas de YouTube, Spotify e partitura; um metrônomo com tap tempo, dividir e dobrar, fórmulas de compasso (4/4, 3/4, 2/4, 6/8) e subdivisões de semínima a sextina; rudimentos mostrados como R e L em cada tempo; e áreas separadas para aluno e professor."
-        },
-        "engineering": {
-          "en": "A Next.js app. The microphone assessment records one count-in bar and then eight measured bars of your playing. Clerk handles the student and teacher accounts.",
-          "pt": "Um app em Next.js. A avaliação por microfone grava um compasso de contagem e depois oito compassos da sua execução. O Clerk cuida das contas de aluno e professor."
-        },
-        "architecture": [
-          [
-            {
-              "label": "YouTube"
-            },
-            {
-              "label": "Spotify"
-            },
-            {
-              "label": "Score"
-            }
-          ],
-          [
-            {
-              "label": "Tempo detection"
-            }
-          ],
-          [
-            {
-              "label": "Metronome",
-              "detail": "tap · ÷2 ×2 · subdivisions"
-            },
-            {
-              "label": "Rudiments",
-              "detail": "R / L grid"
-            }
-          ],
-          [
-            {
-              "label": "Mic assessment",
-              "detail": "1 + 8 bars"
-            },
-            {
-              "label": "Student · Teacher",
-              "detail": "Clerk"
-            }
-          ]
-        ]
-      }
-    },
-    {
       "id": "clinimais",
       "title": {
         "en": "Clinimais",
         "pt": "Clinimais"
       },
-      "image": "/screenshots/clinimais.png",
+      "image": "/screenshots/covers/clinimais-2027.webp",
       "url": "https://clinimais.com",
       "category": "WEB DEVELOPMENT",
       "type": "Telemedicine Platform",
@@ -1001,8 +1152,7 @@
         "en": "NineTwo Insights",
         "pt": "NineTwo Insights"
       },
-      "image": "/screenshots/28_frontend_1.png",
-      "gifImage": "/screenshots/ninetwo_scroll.gif",
+      "image": "/screenshots/covers/ninetwo-insights.webp",
       "url": "https://insights.ninetwo.com.br",
       "category": "WEB DEVELOPMENT",
       "type": "Multi-tenant SaaS",
@@ -1094,7 +1244,8 @@
           "en": "Architecture and delivery, end to end: the workspace model, data source management, role-based access, cross-channel dashboards and the tracking SDK.",
           "pt": "Arquitetura e entrega de ponta a ponta: o modelo de workspaces, a gestão de fontes de dados, o controle de acesso por papéis, os dashboards entre canais e o SDK de rastreamento."
         }
-      }
+      },
+      "offline": true
     },
     {
       "id": "malu-eco-lodge",
@@ -1102,7 +1253,7 @@
         "en": "Malu Eco Lodge",
         "pt": "Malu Eco Lodge"
       },
-      "image": "/screenshots/malu/hero.webp",
+      "image": "/screenshots/covers/malu-eco-lodge-2027.webp",
       "gallery": [
         "/screenshots/malu/estrutura.webp",
         "/screenshots/malu/quartos.webp",
@@ -1163,8 +1314,7 @@
         "en": "Live Academia",
         "pt": "Live Academia"
       },
-      "image": "/screenshots/24_liveacademia.png",
-      "gifImage": "/screenshots/live_scroll.gif",
+      "image": "/screenshots/covers/live-academia-2027.webp",
       "url": "https://liveacademia.m2z.com.br",
       "category": "WEB DEVELOPMENT",
       "type": "Fitness / Headless CMS",
@@ -1240,8 +1390,7 @@
         "en": "Silver Panda",
         "pt": "Silver Panda"
       },
-      "image": "/screenshots/29_silverpanda.png",
-      "gifImage": "/screenshots/silverpanda_scroll.gif",
+      "image": "/screenshots/covers/silver-panda.webp",
       "url": "https://silverpanda.moitinho.dev",
       "category": "WEB DEVELOPMENT",
       "type": "Music / Digital Presskit",
@@ -1311,7 +1460,8 @@
             }
           ]
         ]
-      }
+      },
+      "offline": true
     },
     {
       "id": "23",
@@ -1319,8 +1469,7 @@
         "en": "RWTV",
         "pt": "RWTV"
       },
-      "image": "/screenshots/18_rede_web_tv.png",
-      "gifImage": "/screenshots/rwtv_scroll.gif",
+      "image": "/screenshots/covers/rwtv.webp",
       "url": "https://rede-web-k47rgdvab-m2z.vercel.app",
       "category": "WEB DEVELOPMENT",
       "type": "News Platform",
@@ -1384,7 +1533,8 @@
             }
           ]
         ]
-      }
+      },
+      "offline": true
     },
     {
       "id": "20",
@@ -1392,8 +1542,7 @@
         "en": "Roberto Navarro | Transforme sua Mentalidade",
         "pt": "Roberto Navarro | Transforme sua Mentalidade"
       },
-      "image": "/screenshots/15_robertonavarro.png",
-      "gifImage": "/screenshots/navarro_scroll.gif",
+      "image": "/screenshots/covers/roberto-navarro-2027.webp",
       "url": "https://robertonavarrooficial.com.br",
       "category": "WEB DEVELOPMENT",
       "type": "Financial Coaching / Education",
@@ -1467,7 +1616,7 @@
         "en": "G.O UP Company",
         "pt": "G.O UP Company"
       },
-      "image": "/screenshots/30_goup.png.png",
+      "image": "/screenshots/covers/goup.webp",
       "url": "https://site-goup.vercel.app/",
       "category": "WEB DEVELOPMENT",
       "type": "Marketing / Tech",
@@ -1722,7 +1871,7 @@
         "en": "Motin Films - Filmes de alto impacto",
         "pt": "Motin Films - Filmes de alto impacto"
       },
-      "image": "/screenshots/01_motin_site.png",
+      "image": "/screenshots/covers/motin-films.webp",
       "url": "https://motinfilms.com.br",
       "category": "WEB DEVELOPMENT",
       "type": "Film Production / Audiovisual",
@@ -1783,7 +1932,7 @@
         "en": "Metal Carbon Hub",
         "pt": "Metal Carbon Hub"
       },
-      "image": "/screenshots/02_metalcarbon.png",
+      "image": "/screenshots/covers/metal-carbon-hub.webp",
       "url": "https://metalcarbonhub.com.br",
       "category": "WEB DEVELOPMENT",
       "type": "Recycling / Sustainability",
@@ -1825,7 +1974,7 @@
         "en": "Autosocorro Nobre",
         "pt": "Autosocorro Nobre"
       },
-      "image": "/screenshots/03_autosocorro.png",
+      "image": "/screenshots/covers/autosocorro-nobre.webp",
       "url": "https://autosocorronobre.com.br",
       "category": "WEB DEVELOPMENT",
       "type": "Automotive Services / Towing",
@@ -1867,7 +2016,7 @@
         "en": "Skin Care Esthetic Beauty",
         "pt": "Skin Care Esthetic Beauty"
       },
-      "image": "/screenshots/04_skincare_site_kgvu.png",
+      "image": "/screenshots/covers/skin-care-esthetic.webp",
       "url": "https://skincareestheticbeauty.com",
       "category": "WEB DEVELOPMENT",
       "type": "Beauty / Aesthetics",
@@ -1902,7 +2051,8 @@
           "en": "Next.js with an e-commerce flow.",
           "pt": "Next.js com fluxo de e-commerce."
         }
-      }
+      },
+      "offline": true
     },
     {
       "id": "10",
@@ -1910,7 +2060,7 @@
         "en": "Porto Itapoá - Gateway da América Latina",
         "pt": "Porto Itapoá - Gateway da América Latina"
       },
-      "image": "/screenshots/05_portoitapoa.png",
+      "image": "/screenshots/covers/porto-itapoa.webp",
       "url": "https://portoitapoa.catalisti.com.br",
       "category": "WEB DEVELOPMENT",
       "type": "Ports / Logistics",
@@ -1959,7 +2109,8 @@
             }
           ]
         ]
-      }
+      },
+      "offline": true
     },
     {
       "id": "11",
@@ -1967,7 +2118,7 @@
         "en": "Provedor Conect - Internet Fibra Óptica",
         "pt": "Provedor Conect - Internet Fibra Óptica"
       },
-      "image": "/screenshots/06_provedor_conect.png",
+      "image": "/screenshots/covers/provedor-conect.webp",
       "url": "https://provedorconect.com.br",
       "category": "WEB DEVELOPMENT",
       "type": "Telecommunications / ISP",
@@ -2009,7 +2160,7 @@
         "en": "Protege - Liderança e inovação em proteção contra incêndios",
         "pt": "Protege - Liderança e inovação em proteção contra incêndios"
       },
-      "image": "/screenshots/07_protege.png",
+      "image": "/screenshots/covers/protege-2027.webp",
       "url": "https://protege.ind.br",
       "category": "WEB DEVELOPMENT",
       "type": "Fire Safety / Industrial",
@@ -2051,7 +2202,7 @@
         "en": "DI.RAY",
         "pt": "DI.RAY"
       },
-      "image": "/screenshots/08_diray_site.png",
+      "image": "/screenshots/covers/di-ray.webp",
       "url": "https://diray.com.br",
       "category": "WEB DEVELOPMENT",
       "type": "HR / People Management",
@@ -2085,7 +2236,8 @@
           "en": "Next.js with WhatsApp as the contact channel.",
           "pt": "Next.js com WhatsApp como canal de contato."
         }
-      }
+      },
+      "offline": true
     },
     {
       "id": "14",
@@ -2093,7 +2245,7 @@
         "en": "Aquila Fund FCR - Investimentos de Valor em Portugal",
         "pt": "Aquila Fund FCR - Investimentos de Valor em Portugal"
       },
-      "image": "/screenshots/09_aquilafcrsite.png",
+      "image": "/screenshots/covers/aquila-fund.webp",
       "url": "https://aquilafcr.com",
       "category": "WEB DEVELOPMENT",
       "type": "Investment / Finance",
@@ -2135,7 +2287,7 @@
         "en": "24H Turismo Corporate - Gestão de Viagens Corporativas",
         "pt": "24H Turismo Corporate - Gestão de Viagens Corporativas"
       },
-      "image": "/screenshots/10_24h3.png",
+      "image": "/screenshots/covers/24h-turismo.webp",
       "url": "https://24h.tur.br",
       "category": "WEB DEVELOPMENT",
       "type": "Travel / Corporate Tourism",
@@ -2177,7 +2329,7 @@
         "en": "Catalisti Holding - Ecossistema Martech",
         "pt": "Catalisti Holding - Ecossistema Martech"
       },
-      "image": "/screenshots/11_catalisti_site.png",
+      "image": "/screenshots/covers/catalisti.webp",
       "url": "https://catalisti.com.br",
       "category": "WEB DEVELOPMENT",
       "type": "Marketing Technology",
@@ -2219,7 +2371,7 @@
         "en": "Instituto Avance - Cursos de Ultrassom com Dr. Joney",
         "pt": "Instituto Avance - Cursos de Ultrassom com Dr. Joney"
       },
-      "image": "/screenshots/12_v0_instituto_avance_project.png",
+      "image": "/screenshots/covers/instituto-avance.webp",
       "url": "https://avanceemsaude.com.br",
       "category": "WEB DEVELOPMENT",
       "type": "Healthcare Education",
@@ -2253,7 +2405,8 @@
           "en": "Next.js, prototyped with v0.",
           "pt": "Next.js, prototipado com v0."
         }
-      }
+      },
+      "offline": true
     },
     {
       "id": "18",
@@ -2261,7 +2414,7 @@
         "en": "LJ Santos - Sustainable Industrial Solutions",
         "pt": "LJ Santos - Sustainable Industrial Solutions"
       },
-      "image": "/screenshots/13_site_ljsantos.png",
+      "image": "/screenshots/covers/lj-santos.webp",
       "url": "https://ljsantos.com",
       "category": "WEB DEVELOPMENT",
       "type": "Industrial / Manufacturing",
@@ -2327,7 +2480,7 @@
         "en": "ServiçosJá - Marketplace de Serviços",
         "pt": "ServiçosJá - Marketplace de Serviços"
       },
-      "image": "/screenshots/14_v0_marketplace_platform.png",
+      "image": "/screenshots/covers/servicos-ja.webp",
       "url": "https://pedrobarros.catalisti.com.br",
       "category": "WEB DEVELOPMENT",
       "type": "Marketplace / Services",
@@ -2362,7 +2515,8 @@
           "en": "Next.js, prototyped with v0.",
           "pt": "Next.js, prototipado com v0."
         }
-      }
+      },
+      "offline": true
     },
     {
       "id": "21",
@@ -2370,7 +2524,7 @@
         "en": "MacBar Spa by Helen",
         "pt": "MacBar Spa by Helen"
       },
-      "image": "/screenshots/16_macbar_spa.png",
+      "image": "/screenshots/covers/macbar-spa-2027.webp",
       "url": "https://macbarspa.com",
       "category": "WEB DEVELOPMENT",
       "type": "Spa / Wellness",
@@ -2412,7 +2566,7 @@
         "en": "VTelco - Simplifique sua rede",
         "pt": "VTelco - Simplifique sua rede"
       },
-      "image": "/screenshots/01_motin_site.png",
+      "image": "/screenshots/covers/vtelco-2025.webp",
       "url": "https://vtelco.com.br/olt-control",
       "category": "WEB DEVELOPMENT",
       "type": "Telecommunications / Software",
@@ -2447,7 +2601,8 @@
           "en": "Next.js.",
           "pt": "Next.js."
         }
-      }
+      },
+      "offline": true
     },
     {
       "id": "24",
@@ -2455,7 +2610,7 @@
         "en": "Infiniti Grass - Grama Sintética Esportiva dos Campeões",
         "pt": "Infiniti Grass - Grama Sintética Esportiva dos Campeões"
       },
-      "image": "/screenshots/19_infiniti_grass_lp.png",
+      "image": "/screenshots/covers/infiniti-grass-2027.webp",
       "url": "https://infinitigrass.m2z.com.br",
       "category": "WEB DEVELOPMENT",
       "type": "Sports / Turf Manufacturing",
@@ -2517,7 +2672,7 @@
         "en": "Aurion Partners | Estratégia em Movimento",
         "pt": "Aurion Partners | Estratégia em Movimento"
       },
-      "image": "/screenshots/20_aurion.png",
+      "image": "/screenshots/covers/aurion-partners-2027.webp",
       "url": "https://aurion.m2z.com.br",
       "category": "WEB DEVELOPMENT",
       "type": "Consulting / Strategy",
@@ -2559,7 +2714,7 @@
         "en": "Althion",
         "pt": "Althion"
       },
-      "image": "/screenshots/22_althion.png",
+      "image": "/screenshots/covers/althion-2027.webp",
       "url": "https://althion.m2z.com.br",
       "category": "WEB DEVELOPMENT",
       "type": "Pharmaceutical / Industrial Automation",
@@ -2620,7 +2775,7 @@
         "en": "NEOOMMA Engenharia - Ambientes corporativos",
         "pt": "NEOOMMA Engenharia - Ambientes corporativos"
       },
-      "image": "/screenshots/23_omma-lps.png",
+      "image": "/screenshots/covers/neoomma-lp-2027.webp",
       "url": "https://lp.omma.com.br",
       "category": "WEB DEVELOPMENT",
       "type": "Engineering / Construction",
@@ -2662,7 +2817,7 @@
         "en": "CVC Assaí Tatuapé - Eurotrip",
         "pt": "CVC Assaí Tatuapé - Eurotrip"
       },
-      "image": "/screenshots/25_cvc-assai-tatuape.png",
+      "image": "/screenshots/covers/cvc-eurotrip-2027.webp",
       "url": "https://cvc.m2z.com.br",
       "category": "WEB DEVELOPMENT",
       "type": "Travel / Tourism",
@@ -2704,7 +2859,7 @@
         "en": "OMMA Engenharia",
         "pt": "OMMA Engenharia"
       },
-      "image": "/screenshots/26_omma2.png",
+      "image": "/screenshots/covers/neoomma-2027.webp",
       "url": "https://www.omma.com.br",
       "category": "WEB DEVELOPMENT",
       "type": "Engineering / Construction",
@@ -2766,7 +2921,7 @@
         "en": "Bang Toys - Veículos Elétricos Infantis | Distribuidora Líder no Brasil",
         "pt": "Bang Toys - Veículos Elétricos Infantis | Distribuidora Líder no Brasil"
       },
-      "image": "/screenshots/27_bangtoys.png",
+      "image": "/screenshots/covers/bang-toys.webp",
       "url": "https://bangtoys.m2z.com.br",
       "category": "WEB DEVELOPMENT",
       "type": "Toys / E-commerce",

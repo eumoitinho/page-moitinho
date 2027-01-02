@@ -44,7 +44,8 @@ export interface Project {
   description: LocalizedText
   skills: string[]
   highlight?: LocalizedText
-  gifImage?: string
+  /** The site I built is no longer reachable, so its URL is shown without a link. */
+  offline?: boolean
   /** Year or range shown in project metadata. Only set when sourced. */
   year?: string
   /** What I did on the project, e.g. "Sole engineer" or "Design". */
@@ -53,7 +54,15 @@ export interface Project {
   areas?: string[]
   /** Extra screenshots shown in the case study. */
   gallery?: string[]
+  /** Previous version of a rebuilt site next to the new one. */
+  comparison?: Comparison
   caseStudy?: CaseStudy
+}
+
+export interface Comparison {
+  before: { image: string; label: LocalizedText }
+  after: { image: string; label: LocalizedText }
+  changes: { aspect: LocalizedText; before: LocalizedText; after: LocalizedText }[]
 }
 
 export interface CaseStudy {

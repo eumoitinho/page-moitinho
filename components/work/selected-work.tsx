@@ -34,7 +34,6 @@ function ProjectCard({ project, index }: { project: Project; index: number }) {
         <ProjectMedia
           id={project.id}
           src={project.image}
-          gif={project.gifImage}
           alt=""
           chrome={false}
           aspect={lead ? "aspect-[16/9] md:aspect-[2/1]" : "aspect-[16/9]"}
