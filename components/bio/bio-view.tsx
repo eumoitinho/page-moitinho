@@ -3,7 +3,7 @@
 import type React from "react"
 import Image from "next/image"
 import { useLanguage } from "@/contexts/language-context"
-import { ClipReveal, MaskLines, Reveal } from "@/components/motion/primitives"
+import { MaskLines, Reveal } from "@/components/motion/primitives"
 
 /* Personal page — the text is João's own. */
 const P = [
@@ -12,47 +12,43 @@ const P = [
   { en: "I dedicated this space to talk about analog things, away from technology. To express myself and encourage myself to live good moments with my parents, siblings, and friends, and to have done all of that far from this screen where I write this, and where you read it too.", pt: "Dediquei esse espaço para falar de coisas analógicas, sem tecnologia. Para poder expressar e me encorajar a viver momentos legais com meus pais, irmãos e amigos e poder ter feito isso longe desse ambiente onde eu escrevo isso, e onde você também lê." },
   { en: "Don't mistake this desire for discouragement with my profession. I love what I do, but precisely because everything I mentioned above is my purpose. Without it, I wouldn't love anything at all.", pt: "Não confunda esse desejo com desânimo pela minha profissão. Eu amo o que faço, mas justamente porque tenho tudo que disse acima como propósito. Sem isso, eu não amaria nada." },
   { en: "I'm very analytical, but also sentimental. I try to combine reason and emotion. My engineer side makes decisions based on optimization, performance, efficiency, and output. My emotional side can be the complete opposite of that.", pt: "Sou muito analítico, mas também sentimental. Tento combinar razão e emoção. Meu lado engenheiro toma decisões baseadas em otimização, performance, economia e rendimento. Já o lado emotivo pode ser totalmente o contrário disso." },
-  { en: "I carry my passions close to my chest, sometimes when she asks for affection and lies on top of me, and sometimes when she wants to play fetch and jumps up with her paws on my chest. Those are, respectively, Lola (12 years old) and Ágata (2 years old). And now with the presence of Frederico (1 year old) and Filó, the newest member. I love you all.", pt: "Levo minhas paixões no peito às vezes quando pede carinho e deita em cima de mim, e às vezes quando quer brincar de bolinha e pula alto com as patas no meu peito. Essas são, respectivamente, Lola (12 anos) e Ágata (2 anos). E agora com a presença do Frederico (1 ano) e da Filó, a nova integrante. Eu amo vocês." },
-  { en: "Close to my chest, but also in my mind, because they are part of the purpose. My family.", pt: "Levo no peito, mas também na cabeça, pois fazem parte do propósito. Minha família." },
+  { en: "I carry my passions close to my chest, sometimes when she asks for affection and lies on top of me, and sometimes when she wants to play fetch and jumps up with her paws on my chest. Those are, respectively, Lola (12 years old) and Ágata (2 years old).", pt: "Levo minhas paixões no peito às vezes quando pede carinho e deita em cima de mim, e às vezes quando quer brincar de bolinha e pula alto com as patas no meu peito. Essas são, respectivamente, Lola (12 anos) e Ágata (2 anos)." },
+  { en: "And now with the presence of Frederico (1 year old) and Filó, the newest member. I love you all.", pt: "E agora com a presença do Frederico (1 ano) e da Filó, a nova integrante. Eu amo vocês." },
+  { en: "Close to my chest, but also in my mind, because they are part of the purpose. They are Cícero, Kátia, Marina, Judite and Bruno. My family.", pt: "Levo no peito, mas também na cabeça, pois fazem parte do propósito. São eles: Cícero, Kátia, Marina, Judite e Bruno. Minha família." },
   { en: "Elisa is my girlfriend and part of my journey. She inspires me, gives me confidence and makes me feel capable of achieving anything.", pt: "A Elisa é minha namorada e faz parte da minha trajetória. Ela me inspira, me dá confiança e me faz sentir capaz de realizar qualquer coisa." },
 ]
 
-const HALF = "(min-width: 768px) 45vw, 100vw"
+/* Everyone he names gets the same highlight, wherever the name falls in the text. */
+const NAMES = /(Lola|Ágata|Frederico|Filó|Cícero|Kátia|Marina|Judite|Bruno|Elisa)/
 
-function Photo({ src, alt, caption, className = "", aspect = "aspect-[4/3]", sizes }: { src: string; alt: string; caption?: string; className?: string; aspect?: string; sizes: string }) {
+function Para({ i, children }: { i: number; children?: React.ReactNode }) {
+  const { locale } = useLanguage()
+  return (
+    <Reveal className="flow-root">
+      {children}
+      <p className="text-[length:var(--step-1)] leading-[1.5] tracking-[-0.012em]">
+        {P[i][locale].split(NAMES).map((part, n) => (n % 2 ? <strong key={n} className="headline text-[1.3em] leading-none">{part}</strong> : part))}
+      </p>
+    </Reveal>
+  )
+}
+
+function Photo({ src, alt, caption, className = "", aspect = "aspect-[3/4]" }: { src: string; alt: string; caption?: string; className?: string; aspect?: string }) {
   return (
     <figure className={className}>
-      <ClipReveal>
-        <div className={`relative ${aspect} overflow-hidden bg-paper-2`}>
-          <Image src={src} alt={alt} fill sizes={sizes} className="object-cover" />
-        </div>
-      </ClipReveal>
+      <div className={`relative ${aspect} overflow-hidden bg-paper-2`}>
+        <Image src={src} alt={alt} fill sizes="(min-width: 768px) 17rem, 45vw" className="object-cover" />
+      </div>
       {caption && <figcaption className="label mt-2 text-ink-3">{caption}</figcaption>}
     </figure>
   )
 }
 
-/** Everyone on this page gets the same treatment: the name first, then the photos. */
-function Name({ id, children }: { id: string; children: React.ReactNode }) {
-  return (
-    <h2 id={id} className="headline mb-[var(--space-sm)] text-[length:var(--step-3)]">
-      {children}
-    </h2>
-  )
-}
-
-function Para({ i, className = "" }: { i: number; className?: string }) {
-  const { locale } = useLanguage()
-  return (
-    <Reveal className={className}>
-      <p className="text-[length:var(--step-1)] leading-[1.5] tracking-[-0.012em]">{P[i][locale]}</p>
-    </Reveal>
-  )
-}
+const RIGHT = "float-right mb-2 ml-5 mt-1.5 md:ml-8"
+const LEFT = "float-left mb-2 mr-5 mt-1.5 md:mr-8"
 
 export function BioView() {
   const { locale } = useLanguage()
-  const sky = locale === "en" ? "Looking at the night sky" : "Olhando o céu à noite"
   const t = (en: string, pt: string) => (locale === "en" ? en : pt)
 
   return (
@@ -62,56 +58,36 @@ export function BioView() {
         <MaskLines lines={["Moitinho,", locale === "en" ? "not João." : "não João."]} />
       </h1>
 
-      <div className="grid-12 mt-[var(--space-lg)] gap-y-[var(--space-md)]">
-        <Para i={0} className="col-span-4 md:col-span-6 lg:col-span-6 lg:col-start-4" />
-        <Para i={1} className="col-span-4 md:col-span-6 lg:col-span-6 lg:col-start-4" />
-        <Photo src="/bio-sky.jpg" alt={sky} caption={sky} className="col-span-4 md:col-span-8 lg:col-span-10 lg:col-start-2" aspect="aspect-[16/9]" sizes="(min-width: 1024px) 80vw, 100vw" />
-        <Para i={2} className="col-span-4 md:col-span-6 lg:col-span-5 lg:col-start-2" />
-        <Para i={3} className="col-span-4 md:col-span-6 lg:col-span-5 lg:col-start-7 lg:mt-[var(--space-lg)]" />
-        <Para i={4} className="col-span-4 md:col-span-6 lg:col-span-6 lg:col-start-4" />
-        <Para i={5} className="col-span-4 md:col-span-6 lg:col-span-6 lg:col-start-4" />
-      </div>
-
-      <div className="grid-12 mt-[var(--space-lg)] gap-y-[var(--space-lg)]">
-        <section aria-labelledby="lola" className="col-span-4 md:col-span-4 lg:col-span-5 lg:col-start-2">
-          <Name id="lola">Lola</Name>
-          <Photo src="/bio-agata.jpg" alt={t("Lola and me asleep", "Lola e eu dormindo")} aspect="aspect-square" sizes={HALF} />
-        </section>
-        <section aria-labelledby="agata" className="col-span-4 md:col-span-4 lg:col-span-5">
-          <Name id="agata">Ágata</Name>
-          <Photo src="/bio-lola.jpg" alt="Ágata" aspect="aspect-square" sizes={HALF} />
-        </section>
-        <section aria-labelledby="fred" className="col-span-4 md:col-span-8 lg:col-span-10 lg:col-start-2">
-          <Name id="fred">Fred</Name>
-          <div className="grid grid-cols-2 gap-[var(--gutter)]">
-            <Photo src="/bio-dogs.jpg" alt={t("Fred as a kitten", "Fred ainda neném")} caption={t("As a baby", "Neném")} aspect="aspect-square" sizes={HALF} />
-            <Photo src="/bio-fred.webp" alt={t("Fred at 1 year old", "Fred com 1 ano")} caption={t("Now, 1 year old", "Agora, com 1 ano")} aspect="aspect-square" sizes={HALF} />
+      <div className="mx-auto mt-[var(--space-lg)] max-w-[46rem] space-y-[var(--space-md)]">
+        <Para i={0} />
+        <Para i={1}>
+          <Photo src="/bio-sky.jpg" alt={t("The night sky", "O céu à noite")} className={`${RIGHT} w-[38%] md:w-40`} aspect="aspect-square" />
+        </Para>
+        <Para i={2} />
+        <Para i={3} />
+        <Para i={4} />
+        <Para i={5}>
+          <div className="mb-4 grid grid-cols-2 gap-3 md:float-right md:mb-2 md:ml-8 md:mt-1.5 md:w-[21rem]">
+            <Photo src="/bio-agata.jpg" alt={t("Lola and me asleep", "Lola e eu dormindo")} caption="Lola" />
+            <Photo src="/bio-lola.jpg" alt="Ágata" caption="Ágata" />
           </div>
-        </section>
-        <section aria-labelledby="filo" className="col-span-4 md:col-span-8 lg:col-span-10 lg:col-start-2">
-          <Name id="filo">Filó</Name>
-          <div className="grid grid-cols-2 gap-[var(--gutter)]">
-            <Photo src="/bio-filo.webp" alt={t("Filó hugging her toys", "Filó abraçada nos brinquedos")} caption={t("The newest member", "A nova integrante")} aspect="aspect-square" sizes={HALF} />
-            <Photo src="/bio-agata-filo.webp" alt={t("Ágata and Filó in a box", "Ágata e Filó na caixa")} caption={t("With Ágata", "Com a Ágata")} aspect="aspect-square" sizes={HALF} />
-          </div>
-        </section>
-      </div>
-
-      <section aria-labelledby="family" className="grid-12 mt-[var(--space-xl)] items-end gap-y-[var(--space-md)]">
-        <Photo src="/bio-family.jpg" alt={t("My family", "Minha família")} className="col-span-4 md:col-span-4 lg:order-2 lg:col-span-5" aspect="aspect-[12/11]" sizes={HALF} />
-        <div className="col-span-4 md:col-span-4 lg:order-1 lg:col-span-5 lg:col-start-2">
-          <Name id="family">{t("Cícero, Kátia, Marina, Judite and Bruno", "Cícero, Kátia, Marina, Judite e Bruno")}</Name>
+        </Para>
+        <div className="space-y-4">
           <Para i={6} />
+          <div className="grid grid-cols-2 gap-3 md:grid-cols-4">
+            <Photo src="/bio-dogs.jpg" alt={t("Fred as a kitten", "Fred ainda neném")} caption={t("Fred, as a baby", "Fred neném")} />
+            <Photo src="/bio-fred.webp" alt={t("Fred at 1 year old", "Fred com 1 ano")} caption={t("Fred, now", "Fred agora")} />
+            <Photo src="/bio-filo.webp" alt={t("Filó hugging her toys", "Filó abraçada nos brinquedos")} caption="Filó" />
+            <Photo src="/bio-agata-filo.webp" alt={t("Ágata and Filó in a box", "Ágata e Filó na caixa")} caption={t("Ágata and Filó", "Ágata e Filó")} />
+          </div>
         </div>
-      </section>
-
-      <section aria-labelledby="elisa" className="grid-12 mt-[var(--space-xl)] items-end gap-y-[var(--space-md)]">
-        <Photo src="/bio-elisa.webp" alt={t("Elisa and me", "Elisa e eu")} className="col-span-4 md:col-span-4 lg:col-span-5 lg:col-start-2" aspect="aspect-[4/5]" sizes={HALF} />
-        <div className="col-span-4 md:col-span-4 lg:col-span-5 lg:col-start-7">
-          <Name id="elisa">Elisa</Name>
-          <Para i={7} />
-        </div>
-      </section>
+        <Para i={7}>
+          <Photo src="/bio-family.jpg" alt={t("My family", "Minha família")} className={`${RIGHT} w-[46%] md:w-56`} aspect="aspect-[12/11]" />
+        </Para>
+        <Para i={8}>
+          <Photo src="/bio-elisa.webp" alt={t("Elisa and me", "Elisa e eu")} className={`${LEFT} w-[42%] md:w-44`} aspect="aspect-[4/5]" />
+        </Para>
+      </div>
     </article>
   )
 }
