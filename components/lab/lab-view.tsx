@@ -3,9 +3,28 @@
 import Image from "next/image"
 import { useLanguage } from "@/contexts/language-context"
 import { c } from "@/lib/copy"
-import { LAB_ALSO, LAB_PROJECTS, type LabProject } from "@/lib/lab"
+import { LAB_ALSO, LAB_PROJECTS, type LabImage, type LabProject } from "@/lib/lab"
 import { pad } from "@/lib/projects"
 import { ClipReveal, MaskLines, Reveal } from "@/components/motion/primitives"
+
+function Figures({ images }: { images: LabImage[] }) {
+  const { locale } = useLanguage()
+  return images.map((img) => (
+    <figure key={img.src} className={img.half ? "col-span-1" : "col-span-2"}>
+      <ClipReveal>
+        <Image
+          src={img.src}
+          alt={img.caption[locale]}
+          width={img.width}
+          height={img.height}
+          sizes={img.half ? "(min-width: 1024px) 24vw, 50vw" : "(min-width: 1024px) 48vw, 100vw"}
+          className="h-auto w-full bg-paper-2"
+        />
+      </ClipReveal>
+      <figcaption className="label mt-2 text-ink-3">{img.caption[locale]}</figcaption>
+    </figure>
+  ))
+}
 
 function Entry({ project, index }: { project: LabProject; index: number }) {
   const { locale } = useLanguage()
@@ -37,21 +56,7 @@ function Entry({ project, index }: { project: LabProject; index: number }) {
       </div>
 
       <div className="col-span-4 grid grid-cols-2 content-start gap-x-[var(--gutter)] gap-y-[var(--space-md)] md:col-span-8 lg:col-span-6 lg:col-start-7">
-        {project.images.map((img) => (
-          <figure key={img.src} className={img.half ? "col-span-1" : "col-span-2"}>
-            <ClipReveal>
-              <Image
-                src={img.src}
-                alt={img.caption[locale]}
-                width={img.width}
-                height={img.height}
-                sizes={img.half ? "(min-width: 1024px) 24vw, 50vw" : "(min-width: 1024px) 48vw, 100vw"}
-                className="h-auto w-full bg-paper-2"
-              />
-            </ClipReveal>
-            <figcaption className="label mt-2 text-ink-3">{img.caption[locale]}</figcaption>
-          </figure>
-        ))}
+        <Figures images={project.images} />
       </div>
     </section>
   )
@@ -82,7 +87,14 @@ export function LabView() {
           {LAB_ALSO.map((item) => (
             <li key={item.title.en} className="grid gap-x-[var(--gutter)] gap-y-2 border-b border-line py-4 md:grid-cols-[1fr_2fr]">
               <h3 className="text-[length:var(--step-1)] font-medium tracking-[-0.02em]">{item.title[locale]}</h3>
-              <p className="text-ink-2">{item.body[locale]}</p>
+              <div>
+                <p className="text-ink-2">{item.body[locale]}</p>
+                {item.images && (
+                  <div className="mt-6 grid grid-cols-2 gap-x-[var(--gutter)]">
+                    <Figures images={item.images} />
+                  </div>
+                )}
+              </div>
             </li>
           ))}
         </ul>

@@ -1,5 +1,14 @@
 import type { LocalizedText } from "@/types/portfolio"
 
+export interface LabImage {
+  src: string
+  width: number
+  height: number
+  /** `half` images sit two per row. */
+  half?: boolean
+  caption: LocalizedText
+}
+
 /** Home automation hobby projects shown on /lab. Keep statuses honest and leave out addresses, networks, gates and locks. */
 export interface LabProject {
   id: string
@@ -7,8 +16,7 @@ export interface LabProject {
   status: LocalizedText
   body: { en: string[]; pt: string[] }
   parts: string[]
-  /** `half` images sit two per row. */
-  images: { src: string; width: number; height: number; half?: boolean; caption: LocalizedText }[]
+  images: LabImage[]
 }
 
 export const LAB_PROJECTS: LabProject[] = [
@@ -29,12 +37,41 @@ export const LAB_PROJECTS: LabProject[] = [
     parts: ["ESP32-C3", "ESPHome", "NEMA 17", "A4988", "HX711", "PETG"],
     images: [
       {
+        src: "/lab/litter-first.webp",
+        width: 1200,
+        height: 1600,
+        half: true,
+        caption: {
+          en: "An earlier version, with lead screws along the rim. I dropped it because it was fragile.",
+          pt: "Uma versão anterior, com fusos na borda. Descartei porque era frágil.",
+        },
+      },
+      {
+        src: "/lab/litter-first-inside.webp",
+        width: 1200,
+        height: 1600,
+        half: true,
+        caption: {
+          en: "The same version from the front: rake, ramp and grid.",
+          pt: "A mesma versão vista de frente: pente, rampa e grade.",
+        },
+      },
+      {
         src: "/lab/litter-box.webp",
         width: 1492,
         height: 1020,
         caption: {
           en: "3D model of the latest version: stepper motor on the carriage (1), grid and divider (2), curved rails (3).",
           pt: "Modelo 3D da versão mais recente: motor de passo no carrinho (1), grade e divisória (2), trilhos curvos (3).",
+        },
+      },
+      {
+        src: "/lab/litter-electronics.webp",
+        width: 1400,
+        height: 1157,
+        caption: {
+          en: "The electronics in a printed case: ESP32-C3, motor driver and voltage regulator.",
+          pt: "A eletrônica em uma caixa impressa: ESP32-C3, driver do motor e regulador de tensão.",
         },
       },
       {
@@ -140,6 +177,35 @@ export const LAB_PROJECTS: LabProject[] = [
     parts: ["ESP32-C3", "ESPHome", "Home Assistant", "PETG"],
     images: [
       {
+        src: "/lab/feeder-wall.webp",
+        width: 1400,
+        height: 1709,
+        caption: {
+          en: "Installed on the wall: one dispenser and one bowl per cat, with the control box above.",
+          pt: "Instalado na parede: um dispenser e um pote por gato, com a caixa de controle em cima.",
+        },
+      },
+      {
+        src: "/lab/feeder-cat.webp",
+        width: 1200,
+        height: 1201,
+        half: true,
+        caption: {
+          en: "Dinner is served.",
+          pt: "Refeição servida.",
+        },
+      },
+      {
+        src: "/lab/feeder-dispenser.webp",
+        width: 1200,
+        height: 1200,
+        half: true,
+        caption: {
+          en: "One dispenser before assembly, with the microwave turntable motor.",
+          pt: "Um dispenser antes da montagem, com o motor de prato de micro-ondas.",
+        },
+      },
+      {
         src: "/lab/feeder-auger.webp",
         width: 820,
         height: 575,
@@ -152,13 +218,64 @@ export const LAB_PROJECTS: LabProject[] = [
   },
 ]
 
-export const LAB_ALSO: { title: LocalizedText; body: LocalizedText }[] = [
+export const LAB_ALSO: { title: LocalizedText; body: LocalizedText; images?: LabImage[] }[] = [
+  {
+    title: { en: "Light behind the TV", pt: "Luz atrás da TV" },
+    body: {
+      en: "An LED strip that follows the colors on the screen: HyperHDR reads the picture and an ESP32 running WLED lights the wall. It still drops off often and has to be unplugged. I suspect the voltage sags in bright scenes, not yet confirmed.",
+      pt: "Uma fita de LED que acompanha as cores da tela: o HyperHDR lê a imagem e um ESP32 com WLED acende a parede. Ainda cai com frequência e precisa sair da tomada. Suspeito de queda de tensão em cenas claras, ainda sem confirmação.",
+    },
+    images: [
+      {
+        src: "/lab/tv-lit.webp",
+        width: 1200,
+        height: 1200,
+        half: true,
+        caption: {
+          en: "The wall taking the color of the scene.",
+          pt: "A parede com a cor da cena.",
+        },
+      },
+      {
+        src: "/lab/tv-strip.webp",
+        width: 1200,
+        height: 1199,
+        half: true,
+        caption: {
+          en: "The strip and its board on the back of the TV.",
+          pt: "A fita e a placa nas costas da TV.",
+        },
+      },
+    ],
+  },
   {
     title: { en: "Voice assistant", pt: "Assistente de voz" },
     body: {
       en: "A speaker built around an ESP32-S3, with the wake word detected on the chip and Home Assistant doing the rest. It lives in the living room and is still learning to hear over the TV.",
       pt: "Uma caixa de som montada em torno de um ESP32-S3, com a palavra de ativação detectada no próprio chip e o Home Assistant cuidando do resto. Fica na sala e ainda está aprendendo a ouvir com a TV ligada.",
     },
+    images: [
+      {
+        src: "/lab/assistant-test.webp",
+        width: 900,
+        height: 900,
+        half: true,
+        caption: {
+          en: "Testing the light ring before closing the case.",
+          pt: "Teste do anel de luz antes de fechar a caixa.",
+        },
+      },
+      {
+        src: "/lab/assistant-room.webp",
+        width: 900,
+        height: 900,
+        half: true,
+        caption: {
+          en: "In its place in the living room.",
+          pt: "No lugar dela, na sala.",
+        },
+      },
+    ],
   },
   {
     title: { en: "Air conditioners", pt: "Ares-condicionados" },
@@ -166,6 +283,28 @@ export const LAB_ALSO: { title: LocalizedText; body: LocalizedText }[] = [
       en: "Regular units brought into Home Assistant by wire: the ESP32 plugs into the display connector and sends the command straight down the receiver line, with no infrared LED.",
       pt: "Aparelhos comuns levados para o Home Assistant por fio: o ESP32 entra no conector do display e manda o comando direto na linha do receptor, sem LED infravermelho.",
     },
+    images: [
+      {
+        src: "/lab/ac-display.webp",
+        width: 1200,
+        height: 1200,
+        half: true,
+        caption: {
+          en: "The display board, with the ESP32 wired in above it.",
+          pt: "A placa do display, com o ESP32 ligado no caminho do fio.",
+        },
+      },
+      {
+        src: "/lab/ac-board.webp",
+        width: 1200,
+        height: 1200,
+        half: true,
+        caption: {
+          en: "Another unit, open for the installation.",
+          pt: "Outro aparelho, aberto para a instalação.",
+        },
+      },
+    ],
   },
   {
     title: { en: "OpenMicroE", pt: "OpenMicroE" },
