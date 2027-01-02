@@ -54,7 +54,15 @@ export interface Project {
   areas?: string[]
   /** Extra screenshots shown in the case study. */
   gallery?: string[]
+  /** Previous version of a rebuilt site next to the new one. */
+  comparison?: Comparison
   caseStudy?: CaseStudy
+}
+
+export interface Comparison {
+  before: { image: string; label: LocalizedText }
+  after: { image: string; label: LocalizedText }
+  changes: { aspect: LocalizedText; before: LocalizedText; after: LocalizedText }[]
 }
 
 export interface CaseStudy {

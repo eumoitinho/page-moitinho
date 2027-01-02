@@ -10,6 +10,7 @@ import { ClipReveal, MaskLines, Reveal } from "@/components/motion/primitives"
 import { SwapArrow } from "@/components/ui-icons"
 import { ProjectMedia } from "@/components/work/project-media"
 import { ArchitectureDiagram } from "./architecture-diagram"
+import { BeforeAfter } from "./before-after"
 import type { LocalizedText, Project } from "@/types/portfolio"
 
 type Section = { key: CopyKey; text?: LocalizedText; kind?: "architecture" | "outcome" }
@@ -157,6 +158,8 @@ export function CaseStudyView({
           </ul>
         </section>
       </div>
+
+      {project.comparison && <BeforeAfter comparison={project.comparison} title={title} />}
 
       {/* Gallery */}
       {project.gallery && project.gallery.length > 0 && (

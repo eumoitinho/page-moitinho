@@ -559,9 +559,6 @@
         "SEO",
         "Analytics"
       ],
-      "gallery": [
-        "/screenshots/covers/omnichat-site-hero.webp"
-      ],
       "caseStudy": {
         "context": {
           "en": "omni.chat is the public website of OmniChat, a conversational commerce platform for WhatsApp. It ran on WordPress.",
@@ -612,6 +609,66 @@
             }
           ]
         ]
+      },
+      "comparison": {
+        "before": {
+          "image": "/screenshots/covers/omnichat-site-antes.webp",
+          "label": {
+            "en": "Before, October 2026",
+            "pt": "Antes, outubro de 2026"
+          }
+        },
+        "after": {
+          "image": "/screenshots/covers/omnichat-site-hero.webp",
+          "label": {
+            "en": "After, January 2027",
+            "pt": "Depois, janeiro de 2027"
+          }
+        },
+        "changes": [
+          {
+            "aspect": {
+              "en": "Opening",
+              "pt": "Abertura"
+            },
+            "before": {
+              "en": "A long headline over a background video",
+              "pt": "Uma frase longa sobre um vídeo de fundo"
+            },
+            "after": {
+              "en": "A short headline that types itself, followed by scenes of the product in use",
+              "pt": "Uma frase curta que se escreve na tela, seguida de cenas do produto em uso"
+            }
+          },
+          {
+            "aspect": {
+              "en": "Menu",
+              "pt": "Menu"
+            },
+            "before": {
+              "en": "Products, Solutions, Plans, Company, Content",
+              "pt": "Produtos, Soluções, Planos, Empresa, Conteúdo"
+            },
+            "after": {
+              "en": "Products, Customers, Plans, Content",
+              "pt": "Produtos, Clientes, Planos, Conteúdo"
+            }
+          },
+          {
+            "aspect": {
+              "en": "Technology",
+              "pt": "Tecnologia"
+            },
+            "before": {
+              "en": "WordPress",
+              "pt": "WordPress"
+            },
+            "after": {
+              "en": "Next.js, Sanity and a design system in code",
+              "pt": "Next.js, Sanity e um design system em código"
+            }
+          }
+        ]
       }
     },
     {
@@ -620,7 +677,7 @@
         "en": "Pesados Web",
         "pt": "Pesados Web"
       },
-      "image": "/screenshots/covers/pesados-web.webp",
+      "image": "/screenshots/covers/pesados-web-2027.webp",
       "url": "https://pesadosweb.com.br",
       "category": "WEB DEVELOPMENT",
       "type": "Classifieds Platform",
@@ -2467,7 +2524,7 @@
         "en": "MacBar Spa by Helen",
         "pt": "MacBar Spa by Helen"
       },
-      "image": "/screenshots/covers/macbar-spa.webp",
+      "image": "/screenshots/covers/macbar-spa-2027.webp",
       "url": "https://macbarspa.com",
       "category": "WEB DEVELOPMENT",
       "type": "Spa / Wellness",
@@ -2509,7 +2566,7 @@
         "en": "VTelco - Simplifique sua rede",
         "pt": "VTelco - Simplifique sua rede"
       },
-      "image": "/screenshots/covers/vtelco.webp",
+      "image": "/screenshots/covers/vtelco-2025.webp",
       "url": "https://vtelco.com.br/olt-control",
       "category": "WEB DEVELOPMENT",
       "type": "Telecommunications / Software",
@@ -2760,7 +2817,7 @@
         "en": "CVC Assaí Tatuapé - Eurotrip",
         "pt": "CVC Assaí Tatuapé - Eurotrip"
       },
-      "image": "/screenshots/covers/cvc-eurotrip.webp",
+      "image": "/screenshots/covers/cvc-eurotrip-2027.webp",
       "url": "https://cvc.m2z.com.br",
       "category": "WEB DEVELOPMENT",
       "type": "Travel / Tourism",
