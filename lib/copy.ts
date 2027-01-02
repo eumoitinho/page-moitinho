@@ -36,8 +36,8 @@ const copy = {
   },
   labAlso: { en: "Also around the house", pt: "Também pela casa" },
   labTeaser: {
-    en: "At home I automate things: a litter box, a clock, a feeder for three cats.",
-    pt: "Em casa, automatizo coisas: uma caixa de areia, um relógio, um comedouro para três gatos.",
+    en: "At home I automate things: a clock, a feeder for three cats, the light behind the TV.",
+    pt: "Em casa, automatizo coisas: um relógio, um comedouro para três gatos, a luz atrás da TV.",
   },
   labSee: { en: "See the lab", pt: "Ver a oficina" },
 
